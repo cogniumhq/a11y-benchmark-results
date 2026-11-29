@@ -73,10 +73,22 @@ Conformis at `main` on the same lane, corpus revision and host.
 `2026-11-09-v0.1.0-latest-browser-served-conformis-main` runs Cognium Conformis
 at `main` (`d4eb53a`, `a11y/html@1.8.0`, `tech/html-aria@1.4.0`) on that same
 214-page lane and corpus revision. It is compared with the 2026-11-02 main
-run. Its known-defect page reach is 63 of 110 **at corpus revision
-`469486a4`** (run of 9 Nov 2026, this lane and scope only). The same evening's
-re-run of the six direct tools matched the 2026-11-02 columns on every case and
-is not a separate bundle.
+run. Its known-defect page reach, 63 of 110 **at corpus revision `469486a4`**, is that run's own figure (this lane and scope only); earlier
+bundles keep their own figures as published. The same evening's re-run of the
+six direct tools matched the 2026-11-02 columns on every case and is not a
+separate bundle.
+
+`2026-11-24-v0.1.0-latest-browser-served-conformis-main` runs Cognium Conformis
+at `main` (`6de5c4e8`, `a11y/html@1.9.0`, `tech/html-aria@1.4.0`) on the same
+214-page case list, but against corpus `30e5f3ea` rather than `469486a4`. Each
+case is classified from the corpus the run used, so the denominators move with
+it: 107 known defects and 107 corrected controls, not 110 and 104. Its report
+compares with the 2026-11-09 main run and names the one corrected control this
+run reports a finding on. Its known-defect page reach is 71 of 107 (run of
+24 Nov 2026, this lane and scope only), with 99 of 183 declared criteria
+matched, 106 of 107 corrected controls clean and no run errors. It is not a like-for-like gain over 63 of 110: the
+two runs classify cases from different corpus revisions, and the report sets
+the two side by side rather than subtracting one from the other.
 
 `2026-11-29-v0.1.0-latest-browser-served-conformis-main` runs Cognium Conformis
 at `main` (`14791ef1`, `a11y/html@1.10.0`, `tech/html-aria@1.4.1`) on the same
