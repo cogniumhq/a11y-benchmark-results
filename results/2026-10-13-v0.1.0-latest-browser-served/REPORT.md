@@ -27,7 +27,7 @@ In the expanded entry-page lane, Cognium Conformis detected 71/189 declared targ
 | Expanded target-assertion recall | 71/189 (38%) | Broad entry-page coverage across multi-criterion fixtures |
 | Known-defect page reach | 47/110 (43%) | Pages with at least one declared criterion detected |
 | Corrected-control guardrail | 104/104 | No corrected control was reported for its declared target criterion |
-| Distinct WCAG criteria detected | 17/54 | Breadth across the declared criterion set |
+| Distinct WCAG criteria detected | 17/54 (31%) | Breadth across the declared criterion set |
 | Conformis-only target assertions | 13 | Incremental detection beyond the other measured configurations |
 | Dynamic-state execution | 0 declared flows | This run measured loaded entry pages, not interaction-state coverage |
 
@@ -64,7 +64,7 @@ Cognium Conformis had the highest target-assertion count in this lane with 71/18
 
 | Tool | Metric family | Pages with findings | Native findings | Completed | Errors |
 |---|---|---:|---:|---:|---:|
-| Nu Html Checker | specialized markup signal | 44/214 | 98 | 214/214 | 0 |
+| Nu Html Checker | specialized markup signal | 44/214 (21%) | 98 | 214/214 | 0 |
 
 Specialized signals are not WCAG criterion-recall results and do not contribute to the criterion-mapped union. They are published to compare the tool’s actual signal family without inventing WCAG mappings.
 

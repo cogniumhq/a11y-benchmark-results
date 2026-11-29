@@ -511,7 +511,7 @@ function renderReport(bundle, metrics) {
       `| Expanded target-assertion recall | ${cogniumMetrics.expected_criteria_matched}/${cogniumMetrics.expected_criteria} (${pct(cogniumMetrics.expected_criteria_matched, cogniumMetrics.expected_criteria)}) | Broad entry-page coverage across multi-criterion fixtures |`,
       `| Known-defect page reach | ${cogniumMetrics.defect_cases_target_detected}/${cogniumMetrics.defect_cases} (${pct(cogniumMetrics.defect_cases_target_detected, cogniumMetrics.defect_cases)}) | Pages with at least one declared criterion detected |`,
       `| Corrected-control guardrail | ${cogniumMetrics.controls_target_clean}/${cogniumMetrics.control_cases} | No corrected control was reported for its declared target criterion |`,
-      `| Distinct WCAG criteria detected | ${cogniumDistinctCriteria.size}/${expectedDistinctCriteria.size} | Breadth across the declared criterion set |`,
+      `| Distinct WCAG criteria detected | ${cogniumDistinctCriteria.size}/${expectedDistinctCriteria.size} (${pct(cogniumDistinctCriteria.size, expectedDistinctCriteria.size)}) | Breadth across the declared criterion set |`,
       `| Conformis-only target assertions | ${cogniumUniqueAssertions} | Incremental detection beyond the other measured configurations |`,
       '| Dynamic-state execution | 0 declared flows | This run measured loaded entry pages, not interaction-state coverage |',
       '',
@@ -551,7 +551,7 @@ function renderReport(bundle, metrics) {
       '|---|---|---:|---:|---:|---:|',
       ...specialistToolIds.map((id) => {
         const item = metrics.tools[id];
-        return `| ${item.name} | ${item.metric_family} | ${item.signal_pages_with_findings}/${item.cases} | ${item.signal_findings} | ${item.completed}/${item.cases} | ${item.errors} |`;
+        return `| ${item.name} | ${item.metric_family} | ${item.signal_pages_with_findings}/${item.cases} (${pct(item.signal_pages_with_findings, item.cases)}) | ${item.signal_findings} | ${item.completed}/${item.cases} | ${item.errors} |`;
       }),
       '',
       'Specialized signals are not WCAG criterion-recall results and do not contribute to the criterion-mapped union. They are published to compare the tool’s actual signal family without inventing WCAG mappings.',

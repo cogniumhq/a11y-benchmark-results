@@ -36,7 +36,7 @@ The 7-product criterion-mapped union detected the declared target criterion on 9
 
 | Tool | Metric family | Pages with findings | Native findings | Completed | Errors |
 |---|---|---:|---:|---:|---:|
-| Nu Html Checker | specialized markup signal | 9/36 | 25 | 36/36 | 0 |
+| Nu Html Checker | specialized markup signal | 9/36 (25%) | 25 | 36/36 | 0 |
 
 Specialized signals are not WCAG criterion-recall results and do not contribute to the criterion-mapped union. They are published to compare the tool’s actual signal family without inventing WCAG mappings.
 
