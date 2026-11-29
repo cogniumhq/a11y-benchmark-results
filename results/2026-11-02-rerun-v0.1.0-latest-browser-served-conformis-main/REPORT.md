@@ -26,7 +26,7 @@ Each row compares a product in this run with its column in `2026-11-02-rerun-v0.
 
 | Tool | Known-defect cases target-detected (Conformis 28f9e14d → this run) | Declared criteria matched | Corrected controls target-clean | Errors | Cases that differ |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 47/110 → 57/110 | 71/189 → 84/189 | 104/104 → 104/104 | 0 → 0 | 30 |
+| Cognium Conformis | 47/110 (43%) → 57/110 (52%) | 71/189 (38%) → 84/189 (44%) | 104/104 (100%) → 104/104 (100%) | 0 → 0 | 30 |
 
 Every corrected control stayed target-clean. Criterion credit follows the pack's own control-to-criterion mapping: for example `AX-15/1.4.11-forced` deviates under both 1.4.11 and 1.3.1, which is how `journey-consent-broken` and `surface-chatbot_transcript` gain 1.3.1.
 

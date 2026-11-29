@@ -297,7 +297,9 @@ function renderRerunReport(bundle, metrics) {
       const label = comparison.tools[thisId].label === baseline.tools[baseId].label
         ? comparison.tools[thisId].label
         : `${baseline.tools[baseId].label} → ${comparison.tools[thisId].label}`;
-      return `| ${label} | ${before.pages}/${before.defects} → ${after.pages}/${after.defects} | ${before.matched}/${before.criteria} → ${after.matched}/${after.criteria} | ${before.clean}/${before.controls} → ${after.clean}/${after.controls} | ${before.errors} → ${after.errors} | ${changed.get(thisId).size} |`;
+      // the same `fraction()` the "This run" table uses, so a reader comparing the two tables is
+      // not asked to divide in their head — and so both tables round identically (#14 follow-up)
+      return `| ${label} | ${fraction(before.pages, before.defects)} → ${fraction(after.pages, after.defects)} | ${fraction(before.matched, before.criteria)} → ${fraction(after.matched, after.criteria)} | ${fraction(before.clean, before.controls)} → ${fraction(after.clean, after.controls)} | ${before.errors} → ${after.errors} | ${changed.get(thisId).size} |`;
     }),
     '',
     rerun.comparison_note,

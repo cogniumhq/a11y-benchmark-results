@@ -26,7 +26,7 @@ Each row compares a product in this run with its column in `2026-11-02-rerun-v0.
 
 | Tool | Known-defect cases target-detected (Conformis 7fa92329 → this run) | Declared criteria matched | Corrected controls target-clean | Errors | Cases that differ |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 57/110 → 63/110 | 84/189 → 82/189 | 104/104 → 104/104 | 0 → 0 | 26 |
+| Cognium Conformis | 57/110 (52%) → 63/110 (57%) | 84/189 (44%) → 82/189 (43%) | 104/104 (100%) → 104/104 (100%) | 0 → 0 | 26 |
 
 Six more known-defect cases are detected and two fewer declared criteria match. Every corrected control stayed target-clean. `AX-05/4.1.2` no longer fires: nine pages stay detected on 2.1.1, and `patterns-accordion` loses its only declared match.
 
