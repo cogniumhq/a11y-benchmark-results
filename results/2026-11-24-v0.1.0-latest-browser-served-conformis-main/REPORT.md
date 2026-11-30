@@ -67,7 +67,7 @@ The lane has 107 corrected controls. A control is target-clean when the tool rep
 
 | Tool | Known-defect cases target-detected | Declared criteria matched | Corrected controls target-clean | Completed | Errors |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 71/107 (66%) | 99/183 (54%) | 106/107 | 214/214 | 0 |
+| Cognium Conformis | 71/107 (66%) | 99/183 (54%) | 106/107 (99%) | 214/214 | 0 |
 
 ### Reference scorer
 

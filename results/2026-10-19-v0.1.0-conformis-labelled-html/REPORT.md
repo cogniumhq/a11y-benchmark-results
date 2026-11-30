@@ -32,7 +32,7 @@ Corpus cases with no bench row: 20. Bench rows that are not corpus cases: 57. In
 
 | Known-defect criteria detected | 82/171 (48%) |
 | Known-defect pages with at least one declared criterion detected | 61/113 (54%) |
-| Corrected controls target-clean | 120/121 |
+| Corrected controls target-clean | 120/121 (99%) |
 | Completed / errors | 234/234 completed, 0 errors |
 
 “Target-clean” means only that Conformis did not report the corrected control's declared criterion. It does not establish conformance. `cannot-tell` is preserved when no mapped finding exists. It is never converted into pass.

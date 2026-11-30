@@ -145,7 +145,7 @@ function renderConformisLabelledReport(bundle, metrics) {
     '',
     `| Known-defect criteria detected | ${tool.expected_criteria_matched}/${tool.expected_criteria} (${pct(tool.expected_criteria_matched, tool.expected_criteria)}) |`,
     `| Known-defect pages with at least one declared criterion detected | ${tool.defect_cases_target_detected}/${tool.defect_cases} (${pct(tool.defect_cases_target_detected, tool.defect_cases)}) |`,
-    `| Corrected controls target-clean | ${tool.controls_target_clean}/${tool.control_cases} |`,
+    `| Corrected controls target-clean | ${tool.controls_target_clean}/${tool.control_cases} (${pct(tool.controls_target_clean, tool.control_cases)}) |`,
     `| Completed / errors | ${tool.completed}/${tool.cases} completed, ${tool.errors} errors |`,
     '',
     '“Target-clean” means only that Conformis did not report the corrected control\'s declared criterion. It does not establish conformance. `cannot-tell` is preserved when no mapped finding exists. It is never converted into pass.',
@@ -334,7 +334,7 @@ function renderRerunReport(bundle, metrics) {
     '|---|---:|---:|---:|---:|---:|',
     ...criterionToolIds.map((id) => {
       const item = metrics.tools[id];
-      return `| ${item.name} | ${fraction(item.defect_cases_target_detected, item.defect_cases)} | ${fraction(item.expected_criteria_matched, item.expected_criteria)} | ${item.controls_target_clean}/${item.control_cases} | ${item.completed}/${item.cases} | ${item.errors} |`;
+      return `| ${item.name} | ${fraction(item.defect_cases_target_detected, item.defect_cases)} | ${fraction(item.expected_criteria_matched, item.expected_criteria)} | ${item.controls_target_clean}/${item.control_cases} (${pct(item.controls_target_clean, item.control_cases)}) | ${item.completed}/${item.cases} | ${item.errors} |`;
     }),
     '');
   if (criterionToolIds.length > 1) {
