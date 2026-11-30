@@ -26,13 +26,13 @@ Each row compares a product in this run with its column in `2026-10-13-v0.1.0-la
 
 | Tool | Known-defect cases target-detected (2026-10-13 → this run) | Declared criteria matched | Corrected controls target-clean | Errors | Cases that differ |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 47/110 → 47/110 | 71/189 → 71/189 | 104/104 → 104/104 | 0 → 0 | 2 |
-| axe-core | 15/110 → 15/110 | 15/189 → 15/189 | 104/104 → 104/104 | 0 → 0 | 0 |
-| Pa11y / HTML_CodeSniffer | 11/110 → 11/110 | 11/189 → 11/189 | 103/104 → 103/104 | 0 → 0 | 0 |
-| IBM Equal Access | 30/110 → 30/110 | 31/189 → 31/189 | 104/104 → 104/104 | 0 → 0 | 0 |
-| Lighthouse accessibility | 15/110 → 15/110 | 15/189 → 15/189 | 104/104 → 104/104 | 0 → 0 | 0 |
-| Siteimprove Alfa | 20/110 → 20/110 | 20/189 → 20/189 | 103/104 → 103/104 | 0 → 0 | 0 |
-| QualWeb | 38/110 → 38/110 | 59/189 → 59/189 | 102/104 → 102/104 | 0 → 0 | 0 |
+| Cognium Conformis | 47/110 (43%) → 47/110 (43%) | 71/189 (38%) → 71/189 (38%) | 104/104 (100%) → 104/104 (100%) | 0 → 0 | 2 |
+| axe-core | 15/110 (14%) → 15/110 (14%) | 15/189 (8%) → 15/189 (8%) | 104/104 (100%) → 104/104 (100%) | 0 → 0 | 0 |
+| Pa11y / HTML_CodeSniffer | 11/110 (10%) → 11/110 (10%) | 11/189 (6%) → 11/189 (6%) | 103/104 (99%) → 103/104 (99%) | 0 → 0 | 0 |
+| IBM Equal Access | 30/110 (27%) → 30/110 (27%) | 31/189 (16%) → 31/189 (16%) | 104/104 (100%) → 104/104 (100%) | 0 → 0 | 0 |
+| Lighthouse accessibility | 15/110 (14%) → 15/110 (14%) | 15/189 (8%) → 15/189 (8%) | 104/104 (100%) → 104/104 (100%) | 0 → 0 | 0 |
+| Siteimprove Alfa | 20/110 (18%) → 20/110 (18%) | 20/189 (11%) → 20/189 (11%) | 103/104 (99%) → 103/104 (99%) | 0 → 0 | 0 |
+| QualWeb | 38/110 (35%) → 38/110 (35%) | 59/189 (31%) → 59/189 (31%) | 102/104 (98%) → 102/104 (98%) | 0 → 0 | 0 |
 
 All seven configurations give the same lane metrics as on 2026-10-13. Six give the same outcome on every one of the 214 cases. Cognium Conformis differs on two cases, listed below; neither changes a metric. Below the case level, one QualWeb native finding differs: on `static-anim_no_reduced_motion` the contrast rule `act-rules:QW-ACT-R37` (1.4.3, not the declared 2.2.2) fired in this run and not on 2026-10-13; that cell was `o` in both runs.
 
@@ -63,13 +63,13 @@ The lane has 104 corrected controls. A control is target-clean when the tool rep
 
 | Tool | Known-defect cases target-detected | Declared criteria matched | Corrected controls target-clean | Completed | Errors |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 47/110 (43%) | 71/189 (38%) | 104/104 | 214/214 | 0 |
-| axe-core | 15/110 (14%) | 15/189 (8%) | 104/104 | 214/214 | 0 |
-| Pa11y / HTML_CodeSniffer | 11/110 (10%) | 11/189 (6%) | 103/104 | 214/214 | 0 |
-| IBM Equal Access | 30/110 (27%) | 31/189 (16%) | 104/104 | 214/214 | 0 |
-| Lighthouse accessibility | 15/110 (14%) | 15/189 (8%) | 104/104 | 214/214 | 0 |
-| Siteimprove Alfa | 20/110 (18%) | 20/189 (11%) | 103/104 | 214/214 | 0 |
-| QualWeb | 38/110 (35%) | 59/189 (31%) | 102/104 | 214/214 | 0 |
+| Cognium Conformis | 47/110 (43%) | 71/189 (38%) | 104/104 (100%) | 214/214 | 0 |
+| axe-core | 15/110 (14%) | 15/189 (8%) | 104/104 (100%) | 214/214 | 0 |
+| Pa11y / HTML_CodeSniffer | 11/110 (10%) | 11/189 (6%) | 103/104 (99%) | 214/214 | 0 |
+| IBM Equal Access | 30/110 (27%) | 31/189 (16%) | 104/104 (100%) | 214/214 | 0 |
+| Lighthouse accessibility | 15/110 (14%) | 15/189 (8%) | 104/104 (100%) | 214/214 | 0 |
+| Siteimprove Alfa | 20/110 (18%) | 20/189 (11%) | 103/104 (99%) | 214/214 | 0 |
+| QualWeb | 38/110 (35%) | 59/189 (31%) | 102/104 (98%) | 214/214 | 0 |
 
 The union of these 7 configurations detected a declared criterion on 50/110 (45%) known-defect cases. Lighthouse is axe-derived and Pa11y wraps HTML_CodeSniffer, so the union is not a count of independent engines.
 

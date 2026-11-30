@@ -145,7 +145,7 @@ function renderConformisLabelledReport(bundle, metrics) {
     '',
     `| Known-defect criteria detected | ${tool.expected_criteria_matched}/${tool.expected_criteria} (${pct(tool.expected_criteria_matched, tool.expected_criteria)}) |`,
     `| Known-defect pages with at least one declared criterion detected | ${tool.defect_cases_target_detected}/${tool.defect_cases} (${pct(tool.defect_cases_target_detected, tool.defect_cases)}) |`,
-    `| Corrected controls target-clean | ${tool.controls_target_clean}/${tool.control_cases} |`,
+    `| Corrected controls target-clean | ${tool.controls_target_clean}/${tool.control_cases} (${pct(tool.controls_target_clean, tool.control_cases)}) |`,
     `| Completed / errors | ${tool.completed}/${tool.cases} completed, ${tool.errors} errors |`,
     '',
     '“Target-clean” means only that Conformis did not report the corrected control\'s declared criterion. It does not establish conformance. `cannot-tell` is preserved when no mapped finding exists. It is never converted into pass.',
@@ -297,7 +297,9 @@ function renderRerunReport(bundle, metrics) {
       const label = comparison.tools[thisId].label === baseline.tools[baseId].label
         ? comparison.tools[thisId].label
         : `${baseline.tools[baseId].label} → ${comparison.tools[thisId].label}`;
-      return `| ${label} | ${before.pages}/${before.defects} → ${after.pages}/${after.defects} | ${before.matched}/${before.criteria} → ${after.matched}/${after.criteria} | ${before.clean}/${before.controls} → ${after.clean}/${after.controls} | ${before.errors} → ${after.errors} | ${changed.get(thisId).size} |`;
+      // the same `fraction()` the "This run" table uses, so a reader comparing the two tables is
+      // not asked to divide in their head — and so both tables round identically (#14 follow-up)
+      return `| ${label} | ${fraction(before.pages, before.defects)} → ${fraction(after.pages, after.defects)} | ${fraction(before.matched, before.criteria)} → ${fraction(after.matched, after.criteria)} | ${fraction(before.clean, before.controls)} → ${fraction(after.clean, after.controls)} | ${before.errors} → ${after.errors} | ${changed.get(thisId).size} |`;
     }),
     '',
     rerun.comparison_note,
@@ -332,7 +334,7 @@ function renderRerunReport(bundle, metrics) {
     '|---|---:|---:|---:|---:|---:|',
     ...criterionToolIds.map((id) => {
       const item = metrics.tools[id];
-      return `| ${item.name} | ${fraction(item.defect_cases_target_detected, item.defect_cases)} | ${fraction(item.expected_criteria_matched, item.expected_criteria)} | ${item.controls_target_clean}/${item.control_cases} | ${item.completed}/${item.cases} | ${item.errors} |`;
+      return `| ${item.name} | ${fraction(item.defect_cases_target_detected, item.defect_cases)} | ${fraction(item.expected_criteria_matched, item.expected_criteria)} | ${item.controls_target_clean}/${item.control_cases} (${pct(item.controls_target_clean, item.control_cases)}) | ${item.completed}/${item.cases} | ${item.errors} |`;
     }),
     '');
   if (criterionToolIds.length > 1) {
@@ -509,7 +511,7 @@ function renderReport(bundle, metrics) {
       `| Expanded target-assertion recall | ${cogniumMetrics.expected_criteria_matched}/${cogniumMetrics.expected_criteria} (${pct(cogniumMetrics.expected_criteria_matched, cogniumMetrics.expected_criteria)}) | Broad entry-page coverage across multi-criterion fixtures |`,
       `| Known-defect page reach | ${cogniumMetrics.defect_cases_target_detected}/${cogniumMetrics.defect_cases} (${pct(cogniumMetrics.defect_cases_target_detected, cogniumMetrics.defect_cases)}) | Pages with at least one declared criterion detected |`,
       `| Corrected-control guardrail | ${cogniumMetrics.controls_target_clean}/${cogniumMetrics.control_cases} | No corrected control was reported for its declared target criterion |`,
-      `| Distinct WCAG criteria detected | ${cogniumDistinctCriteria.size}/${expectedDistinctCriteria.size} | Breadth across the declared criterion set |`,
+      `| Distinct WCAG criteria detected | ${cogniumDistinctCriteria.size}/${expectedDistinctCriteria.size} (${pct(cogniumDistinctCriteria.size, expectedDistinctCriteria.size)}) | Breadth across the declared criterion set |`,
       `| Conformis-only target assertions | ${cogniumUniqueAssertions} | Incremental detection beyond the other measured configurations |`,
       '| Dynamic-state execution | 0 declared flows | This run measured loaded entry pages, not interaction-state coverage |',
       '',
@@ -549,7 +551,7 @@ function renderReport(bundle, metrics) {
       '|---|---|---:|---:|---:|---:|',
       ...specialistToolIds.map((id) => {
         const item = metrics.tools[id];
-        return `| ${item.name} | ${item.metric_family} | ${item.signal_pages_with_findings}/${item.cases} | ${item.signal_findings} | ${item.completed}/${item.cases} | ${item.errors} |`;
+        return `| ${item.name} | ${item.metric_family} | ${item.signal_pages_with_findings}/${item.cases} (${pct(item.signal_pages_with_findings, item.cases)}) | ${item.signal_findings} | ${item.completed}/${item.cases} | ${item.errors} |`;
       }),
       '',
       'Specialized signals are not WCAG criterion-recall results and do not contribute to the criterion-mapped union. They are published to compare the tool’s actual signal family without inventing WCAG mappings.',
