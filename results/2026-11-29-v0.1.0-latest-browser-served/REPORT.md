@@ -188,13 +188,13 @@ The lane has 107 corrected controls. A control is target-clean when the tool rep
 
 | Tool | Known-defect cases target-detected | Declared criteria matched | Corrected controls target-clean | Completed | Errors |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 75/107 (70%) | 104/183 (57%) | 106/107 | 214/214 | 0 |
-| axe-core | 15/107 (14%) | 15/183 (8%) | 107/107 | 214/214 | 0 |
-| Pa11y / HTML_CodeSniffer | 11/107 (10%) | 11/183 (6%) | 106/107 | 214/214 | 0 |
-| IBM Equal Access | 30/107 (28%) | 31/183 (17%) | 107/107 | 214/214 | 0 |
-| Lighthouse accessibility | 15/107 (14%) | 15/183 (8%) | 107/107 | 214/214 | 0 |
-| Siteimprove Alfa | 21/107 (20%) | 21/183 (11%) | 106/107 | 214/214 | 0 |
-| QualWeb | 38/107 (36%) | 59/183 (32%) | 105/107 | 214/214 | 0 |
+| Cognium Conformis | 75/107 (70%) | 104/183 (57%) | 106/107 (99%) | 214/214 | 0 |
+| axe-core | 15/107 (14%) | 15/183 (8%) | 107/107 (100%) | 214/214 | 0 |
+| Pa11y / HTML_CodeSniffer | 11/107 (10%) | 11/183 (6%) | 106/107 (99%) | 214/214 | 0 |
+| IBM Equal Access | 30/107 (28%) | 31/183 (17%) | 107/107 (100%) | 214/214 | 0 |
+| Lighthouse accessibility | 15/107 (14%) | 15/183 (8%) | 107/107 (100%) | 214/214 | 0 |
+| Siteimprove Alfa | 21/107 (20%) | 21/183 (11%) | 106/107 (99%) | 214/214 | 0 |
+| QualWeb | 38/107 (36%) | 59/183 (32%) | 105/107 (98%) | 214/214 | 0 |
 
 The union of these 7 configurations detected a declared criterion on 75/107 (70%) known-defect cases. Lighthouse is axe-derived and Pa11y wraps HTML_CodeSniffer, so the union is not a count of independent engines.
 
