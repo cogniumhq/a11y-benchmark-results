@@ -1,0 +1,83 @@
+{
+  "format": "cognium-a11y-benchmark-publication",
+  "format_version": "1.0.0",
+  "id": "2026-11-29-v0.1.0-latest-browser-served",
+  "classification": "maintainer-authored",
+  "run_local_date": "2026-11-29",
+  "timezone": "America/Los_Angeles",
+  "supersedes": null,
+  "corpus": {
+    "repository": "cogniumhq/a11y-benchmark",
+    "version": "v0.1.0",
+    "revision": "30e5f3eaaa59ad4ecf3011b7fb397e233c26a878",
+    "manifest_sha256": "sha256:6ec8c1b092945c9b86c586f338019eed3bf63a6e6ba983a75ed05cc7e5ca8c84"
+  },
+  "harness": {
+    "repository": "cogniumhq/a11y-benchmark",
+    "path": "comparison",
+    "revision": "30e5f3eaaa59ad4ecf3011b7fb397e233c26a878",
+    "pull_request": "https://github.com/cogniumhq/a11y-benchmark/pull/91"
+  },
+  "cognium_conformis": {
+    "repository": "cogniumhq/conformis",
+    "revision": "14791ef12541a18d8faf0de32d715aae75252d82",
+    "latest_main_verified": "14791ef12541a18d8faf0de32d715aae75252d82",
+    "latest_main_difference": "This is `main` as the 2026-11-29 dispatch found it. The column is not a new measurement: it is the same sanitized export published in `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, carried in unchanged so that all seven columns share one corpus revision and one case list. `main` has advanced since; this bundle measures the commit the run measured, not the tip at publication.",
+    "pack_versions": "a11y/html@1.10.0 + tech/html-aria@1.4.1"
+  },
+  "rerun": {
+    "kind": "multi-product-comparison",
+    "title": "Accessibility benchmark: seven products on the latest browser-served lane at corpus 30e5f3ea",
+    "baseline": "2026-11-02-rerun-v0.1.0-latest-browser-served",
+    "baseline_label": "2026-11-02 at corpus `469486a4`",
+    "baseline_tools": {
+      "cognium": "cognium",
+      "axe": "axe",
+      "pa11y-htmlcs": "pa11y-htmlcs",
+      "ibm": "ibm",
+      "lighthouse": "lighthouse",
+      "alfa": "alfa",
+      "qualweb": "qualweb"
+    },
+    "purpose": "**This is the first seven-way comparison at corpus revision `30e5f3ea`.** Since the corpus moved from `469486a4`, the only product re-measured against it was Cognium Conformis, so no reader could tell how much of its change was the product and how much was a corpus that had become easier or harder. This bundle measures the other six over the same move and answers that.\n\n**The answer: the corpus did not get easier, and the change is the product.** Five of the six third-party tools detect exactly the same number of known-defect cases at `30e5f3ea` as at `469486a4` — axe-core 15, Pa11y 11, IBM Equal Access 30, Lighthouse 15, QualWeb 38 — with identical declared-criteria counts and zero errors. One tool moves by one case: Siteimprove Alfa goes 20 → 21. Cognium Conformis goes 47 → 75, with nothing lost.\n\nThe decomposition. The corpus move reclassified three known-defect cases as corrected controls and withdrew six declared criteria, so the denominators fell from 110 to 107 known defects and from 189 to 183 declared criteria. **On 2026-11-02 no tool — Conformis included — detected any of those three cases or matched any of those six criteria**, so the change is a denominator shrink that nobody was earning: an identical arithmetic lift of every product's rate, ×110/107, and no change in any ranking. For Conformis it is worth 1.2 points: 47/110 is 42.7% and 47/107 is 43.9%, against an observed 75/107 = 70.1%. **Of the 27.4-point rise, 1.2 points (4%) is the denominator and 26.2 points (96%) is new detection** — and the 4% accrued to all seven equally.\n\nThe calibration for the other half of the corpus move, the 29 of 214 page files that were edited, is Alfa's single gain. On `color-link_color_only` the edit changed which Alfa rule fires — `sia-r66` (1.4.6, AAA contrast, not declared) at `469486a4`, `sia-r62` (1.4.1, use of colour for links, the declared criterion) at `30e5f3ea` — turning a genuine near-miss into a hit. That is the entire measured effect of the page edits across 6 × 214 = 1,284 scored pages: one cell, for one tool. Charging Conformis the most generous reading of that calibration, one of its 28 new detections, leaves 27 of 28 as product.",
+    "runner": {
+      "repository": "cogniumhq/a11y-benchmark",
+      "path": "comparison",
+      "revision": "30e5f3eaaa59ad4ecf3011b7fb397e233c26a878",
+      "pull_request": "https://github.com/cogniumhq/a11y-benchmark/pull/91"
+    },
+    "comparison_note": "**The two columns of this table were scored at different corpus revisions and must not be subtracted.** The pages and their order are identical — the same 214 cases in the same suite file — but between `469486a4` and `30e5f3ea` the corpus moved `media-captions_unlabelled_track`, `scenario-forced_colors` and `flash-three_flashes_exactly` from known defect to corrected control, and withdrew 2.5.1 from `scenario-dragging_required` and 1.4.1 from `surface-email_contrast_darkmode`. So this run has 107 known defects, 107 corrected controls and 183 declared criteria where the baseline had 110, 104 and 189. Read each figure with the revision it was scored at.\n\nWhat makes the right-hand column trustworthy is a control that is not published as a bundle of its own: **the six direct tools were also run at `469486a4`, on this same host, in the same session, with the same browser build, immediately after this run.** That control reproduces the 2026-11-02 bundle in every cell for all six — 15/110, 11/110, 30/110, 15/110, 20/110 and 38/110 known-defect cases target-detected, the same declared-criteria and corrected-control figures, zero errors — under Chromium 149.0.7827.55 where 2026-11-02 used an external Chromium 153.0.8010.12. The old-to-new difference below is therefore the corpus, not the host and not the browser.\n\nThe six direct tools' differences from the baseline are small and all of one shape: a page the corpus repaired stops yielding an **undeclared** finding, so a cell moves from `o` to `.` and no metric changes. The one exception is Alfa's gain on `color-link_color_only`. QualWeb differs on no case at all.\n\nCognium Conformis's column carries two caveats that belong with its figure and are set out in its note below and in the limits: one corrected control is **not** target-clean (`scenario-forced_colors`, a false positive), and the detection figure is a **floor**, because this lane runs without state exploration (cogniumhq/conformis#950) and five known-defect cases cannot be passed by any tool (cogniumhq/a11y-benchmark#106).",
+    "difference_notes": {
+      "cognium": "Cognium Conformis moves on 58 cases against `2026-11-02`, which measured revision `28f9e14d` with packs `a11y/html@1.2.1` and `tech/html-aria@1.2.1`; this column is `14791ef1` with `a11y/html@1.10.0` and `tech/html-aria@1.4.1`. **Twenty-eight known-defect cases go from no declared match to a detection and none is lost**: 47/110 → 75/107.\n\nThe six independent tools, over the same 214 pages and the same corpus move, gained **one case between them**. That is the measurement this bundle exists to provide, and it says the gain is the product's rather than an easier corpus. See the purpose section above for the arithmetic.\n\nThe remaining rows are undeclared findings appearing or disappearing (`o` ↔ `.`), which change no metric. Nine of them are on `media-*` pages where the keyboard-trap control `AX-08/2.1.2` no longer reports a deviation under 2.1.2, a criterion none of those pages declares.\n\n**One corrected control is not target-clean, and its causality matters.** At `30e5f3ea` `scenario-forced_colors` is a corrected control that declares 1.4.1 and 1.4.11 in `must_not_report`, and this run reports both through `AX-15/1.4.11-forced-selected`. This is a **new false positive, not a pre-existing finding that relabelling turned into an error**: on 2026-11-02 Conformis reported *nothing at all* on that page, and none of the six third-party tools reports anything on it at either revision. Two changes compound. The corpus ruled the page a pass with WCAG citations in [a11y-benchmark#60](https://github.com/cogniumhq/a11y-benchmark/pull/60) — the selected state is a 7.5:1 fill, a lightness difference that Understanding 1.4.1 accepts, and `li` items are not user-interface components, so 1.4.11 does not reach them. And we shipped the control that fires on it, `AX-15/1.4.11-forced-selected`, in pack 1.8.0. The corpus is right and the product is wrong. Cause: [cogniumhq/conformis#864](https://github.com/cogniumhq/conformis/issues/864) — the control was ported from a grounding case the corpus steward had already withdrawn three weeks before the control shipped, and it carries no lightness exemption where `AX-38/1.4.1-like` does.",
+      "axe": "Three cases lose an undeclared finding; no metric changes. `color-disabled_state` and `scenario-disabled_state` no longer trip `color-contrast`, and `surface-epub_no_metadata` no longer trips `image-alt`, because the corpus repaired incidental defects on those pages that were never their declared target. axe-core detects the same 15 known-defect cases and the same 15 declared criteria at both revisions, with zero errors.",
+      "pa11y-htmlcs": "The same three pages, the same cause as axe-core: `WCAG2AA…1_4_3.G18.Fail` on the two disabled-state pages and `WCAG2AA…1_1_1.H37` on `surface-epub_no_metadata` stop firing because the corpus repaired incidental defects that were never those pages' declared target. No metric changes; 11 known-defect cases and 11 declared criteria at both revisions, zero errors.",
+      "ibm": "Four cases lose an undeclared finding and no metric changes: `text_contrast_sufficient` on the two disabled-state pages, `img_alt_valid` on `surface-epub_no_metadata`, and `aria_eventhandler_role_valid` on `scenario-overlay_focus_trap`. All four are incidental defects the corpus repaired, none of them the page's declared target. IBM Equal Access detects the same 30 known-defect cases and 31 declared criteria at both revisions, zero errors.",
+      "lighthouse": "The same three pages and the same two axe-derived audits as axe-core (`color-contrast`, `image-alt`), lost for the same reason. No metric changes; 15 known-defect cases and 15 declared criteria at both revisions, zero errors.",
+      "alfa": "**The one scoring change any third-party tool shows across the corpus move, and the calibration for what the 29 edited page files are worth.** On `color-link_color_only` Alfa went from `o` to `T`: at `469486a4` it reported `sia-r66`, which maps to 1.4.6 (AAA contrast) and is not declared by the case, and at `30e5f3ea` it reports `sia-r62`, which maps to 1.4.1 — the criterion the case does declare. The page edit did not teach Alfa a new rule; it changed the page so that a different existing rule fires, converting a genuine near-miss into a hit. Alfa therefore goes 20/110 → 21/107 and 20/189 → 21/183.\n\nAlfa also loses undeclared findings on the three pages the other tools lost them on (`sia-r66` and `sia-r69` on the two disabled-state pages, `sia-r2` on `surface-epub_no_metadata`); those change no metric and are not listed as differing cases because the cell stays `o`."
+    },
+    "uncommitted_inputs": [],
+    "environment_differences": [
+      "The corpus revision moved from `469486a4` to `30e5f3ea`. Case classification and declared criteria are taken from the corpus this run ran against, not from the baseline bundle: 107 known defects, 107 corrected controls and 183 declared criteria here against 110, 104 and 189 there, over the same 214 pages in the same order.",
+      "The six direct tools ran on Linux x86_64 with Node.js v22.23.4 — the same platform, architecture and Node version as the 2026-11-02 run — and on Chromium 149.0.7827.55, the Playwright 1.61.1 bundled build that `comparison/pins.json` names as its default. The 2026-11-02 run used an external Chromium 153.0.8010.12 because the pinned build could not be downloaded on that host.",
+      "The browser-build difference was measured rather than assumed. The same six tools were run at `469486a4` on this host with this browser immediately after this run, and reproduced the 2026-11-02 bundle in every cell. That control run is not published as a bundle: it repeats an already published result, and `2026-11-02-rerun-v0.1.0-latest-browser-served` remains the citable record of the six at `469486a4`.",
+      "Cognium Conformis was not re-measured for this bundle. Its column is the sanitized export of the dispatched `a11y-bench` run at `14791ef1` on a self-hosted Linux x86_64 runner, in the pinned Playwright image, with Chromium 149.0.7827.55 and a 1280×900 viewport — the same measurement published in `2026-11-29-v0.1.0-latest-browser-served-conformis-main`. Its measurement environment is in `comparison.json` under `tools.cognium.source.environment`; the top-level `environment` block records the six direct tools' host, because `merge.mjs` takes that block from the snapshot that ran a tool live.",
+      "Fonts differed between the two measurement environments: the direct tools used the host's, Conformis the pinned image's. The 2026-11-02 bundle established that this lane's counts survive a change of operating system, CPU architecture, browser build and font set.",
+      "Nu Html Checker was not executed in either run. It is a markup-signal lane and has never entered the WCAG criterion metrics."
+    ],
+    "limits": [
+      "One repetition per product. This bundle does not estimate run-to-run variance.",
+      "**Cognium Conformis was not re-measured here.** Its column is imported from `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, measured on a different host from the six. The two environments are stated above. Nothing in that published bundle was modified; this bundle places its column beside six others and does not supersede it.",
+      "**`scenario-forced_colors` is an open false positive** against `a11y/html@1.10.0`: the corpus states that passing 1.4.1 and 1.4.11 is the expected outcome there and the product reports both. It is new, not inherited — Conformis reported nothing on that page on 2026-11-02 — and it arises from the corpus ruling the page a pass (a11y-benchmark#60) and from `AX-15/1.4.11-forced-selected` shipping in pack 1.8.0. Cause: cogniumhq/conformis#864.",
+      "**The Cognium Conformis detection figure is a floor, not a measurement of the product's ceiling.** This lane runs without state exploration: the workflow invokes `a11y:site` with no `--explore` (cogniumhq/conformis#950, still open; cogniumhq/conformis#822 fixed only the E14 suite). The 2026-10-22 pair measured that cost directly on the labelled-HTML lane: 60/113 known-defect cases without exploration against 62/113 with depth 2, two cases gained, none lost and no false positive added. A comparable understatement applies here.",
+      "Five of the 107 known-defect cases cannot be passed by any tool, which also makes every column a floor. `media-alert_by_sound_only`, `state-corrected`, `state-offline`, `scenario-live_chat` and `surface-chatbot_transcript` each declare `method: [\"runtime-dom\"]` with `expected_outcome: fail`, and each ships a page with no DOM-mutating code at all. A runtime check has nothing to find (cogniumhq/a11y-benchmark#106).",
+      "The comparison of the corpus move rests on a single run at each revision per tool. It is strong for the five tools whose every cell is identical and for the three reclassified cases that no tool has ever detected; it is one observation for Alfa's single moved cell.",
+      "`comparison/pins.json` still pins the corpus at `469486a4`, so the run at `30e5f3ea` was made with `--allow-unpinned` and records the deviation in `comparison.json` under `runner.unpinned`. The two recorded items are the corpus revision and the corpus manifest digest; the tool tree was fully pinned and its install check passed.",
+      "`a11y/html@1.10.0` and `tech/html-aria@1.4.1` are workspace versions at `14791ef1`, not published registry versions; the commit is the pin. The repository is private.",
+      "The case list is still the 2026-10-13 published lane's 214 pages in its order. Cases the corpus added after `469486a4` are not measured here, so the lane is a fixed subset of a corpus that has grown: 214 of 397 cases at this revision.",
+      "No flows or state drivers were declared: the lane measures loaded entry pages."
+    ]
+  },
+  "contact": {
+    "issues": "https://github.com/cogniumhq/a11y-benchmark-results/issues"
+  }
+}
