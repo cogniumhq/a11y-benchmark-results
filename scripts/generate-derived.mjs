@@ -10,6 +10,7 @@ import {
   sha256,
   writeJson,
 } from './publication-lib.mjs';
+import { bundleRecordsUnderOther, underOtherDisclosureLines } from './under-other.mjs';
 
 const pct = (part, whole) => whole ? `${Math.round((part / whole) * 100)}%` : 'n/a';
 const mark = (row) => {
@@ -38,6 +39,36 @@ function laneScore(toolCases, priorCases, ids) {
     }
   }
   return score;
+}
+
+function earlierRecordedUnderOther(bundle, comparison) {
+  const name = path.basename(bundle);
+  const suite = comparison.suite?.name;
+  const earlier = bundleDirectories()
+    .map((dir) => path.basename(dir))
+    .filter((id) => id < name)
+    .sort()
+    .reverse();
+  for (const id of earlier) {
+    const prior = readJson(path.join(ROOT, 'results', id, 'comparison.json'));
+    if (prior.suite?.name !== suite) continue;
+    const cases = prior.tools?.cognium?.cases;
+    if (!bundleRecordsUnderOther(cases)) continue;
+    return { id, cases };
+  }
+  return null;
+}
+
+function underOtherForBundle(bundle, comparison) {
+  const cases = comparison.tools?.cognium?.cases;
+  if (!bundleRecordsUnderOther(cases)) return [];
+  const prior = earlierRecordedUnderOther(bundle, comparison);
+  return underOtherDisclosureLines({
+    cases,
+    previousCases: prior?.cases ?? null,
+    previousBundleId: prior?.id ?? null,
+    benchFigure: comparison.under_other ?? null,
+  });
 }
 
 function priorLaneSection(bundle, comparison) {
@@ -152,6 +183,7 @@ function renderConformisLabelledReport(bundle, metrics) {
     '',
     'The bench\'s own score, which drops cannot-tell and journey-level pages before counting, is a different denominator. Use the fractions in this section when comparing with other bundles in this repository. The bench totals above are the product\'s own classification, not a second recall figure.',
     '',
+    ...underOtherForBundle(bundle, comparison),
     ...priorLaneSection(bundle, comparison),
     '## What this run did not do',
     '',
@@ -337,6 +369,7 @@ function renderRerunReport(bundle, metrics) {
       return `| ${item.name} | ${fraction(item.defect_cases_target_detected, item.defect_cases)} | ${fraction(item.expected_criteria_matched, item.expected_criteria)} | ${item.controls_target_clean}/${item.control_cases} (${pct(item.controls_target_clean, item.control_cases)}) | ${item.completed}/${item.cases} | ${item.errors} |`;
     }),
     '');
+  lines.push(...underOtherForBundle(bundle, comparison));
   if (criterionToolIds.length > 1) {
     lines.push(`The union of these ${criterionToolIds.length} configurations detected a declared criterion on ${fraction(metrics.union.defect_cases_target_detected, metrics.union.defect_cases)} known-defect cases. Lighthouse is axe-derived and Pa11y wraps HTML_CodeSniffer, so the union is not a count of independent engines.`, '');
   }
@@ -536,6 +569,7 @@ function renderReport(bundle, metrics) {
       return `| ${item.name} | ${item.expected_criteria_matched}/${item.expected_criteria} (${pct(item.expected_criteria_matched, item.expected_criteria)}) | ${item.controls_target_clean}/${item.control_cases} | ${item.completed}/${item.cases} | ${item.errors} |`;
     }),
     '',
+    ...underOtherForBundle(bundle, comparison),
     `The ${unionLabel} union detected the declared target criterion on ${metrics.union.defect_cases_target_detected}/${metrics.union.defect_cases} known-defect cases (${pct(metrics.union.defect_cases_target_detected, metrics.union.defect_cases)}). “Target-clean” means only that a tool did not report the corrected control's declared criterion; it does not establish conformance or a pass.`,
     ...(latestBrowserServed ? [
       '',

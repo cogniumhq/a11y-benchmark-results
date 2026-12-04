@@ -8,7 +8,8 @@
     "import:comparison": "node scripts/import-comparison.mjs",
     "import:conformis-bench": "node scripts/import-conformis-bench.mjs",
     "validate": "node scripts/validate-publication.mjs",
-    "test": "npm run validate"
+    "test:under-other": "node --test scripts/under-other.test.mjs",
+    "test": "npm run validate && npm run test:under-other"
   },
   "engines": {
     "node": ">=22.19"

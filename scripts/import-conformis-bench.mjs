@@ -18,6 +18,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
 import { ROOT, sha256 } from './publication-lib.mjs';
+import { publicUnderOtherFigure, underOtherFromBenchRow } from './under-other.mjs';
 
 function option(name) {
   const index = process.argv.indexOf(`--${name}`);
@@ -172,6 +173,9 @@ const caseRows = lane.map(({ fixture, row, criteria, mode }) => {
       criteria: [criterion],
     })),
     duration_ms: Number.isFinite(row.seconds) ? Math.round(row.seconds * 1000) : null,
+    // Corrected-page findings on criteria the page does not declare. Empty for
+    // every other row, and never an input to the headline fractions above.
+    under_other: underOtherFromBenchRow(row),
     imported: true,
     source_output_sha256: digestOf(row),
     error: errored ? publicMessage(row.errors[0]?.error ?? row.errors[0]) : null,
@@ -189,6 +193,8 @@ const summary = {
   expected_criteria: caseRows.filter((row) => row.mode === 'tp').reduce((sum, row) => sum + row.expected_criteria.length, 0),
   expected_criteria_matched: caseRows.filter((row) => row.mode === 'tp').reduce((sum, row) => sum + row.matched_expected_criteria.length, 0),
 };
+
+const underOtherFigure = publicUnderOtherFigure(bench.underOther);
 
 const comparison = {
   schema_version: 1,
@@ -213,6 +219,9 @@ const comparison = {
   },
   excluded,
   bench_overall: bench.overall ?? {},
+  // Present only when the bench file carries the figure. Already published
+  // bundles are not rewritten to add it. Headline metrics do not read it.
+  ...(underOtherFigure ? { under_other: underOtherFigure } : {}),
   environment: {
     node: runtime,
     platform: environment.platform,
@@ -570,6 +579,9 @@ harness. Relative stylesheets and frames resolve inside the corpus checkout.
 - A \`must-not-report\` page is a corrected control. A hit on its declared
   criterion is a target finding. A hit on any other criterion is kept as an
   other finding and is not a false positive on the declared criterion.
+- Those other findings are disclosed as \`underOther\`: the count, the trend
+  against the previous bundle, and the control names. None has been
+  adjudicated. The disclosure does not move a headline figure.
 - No mapped finding is \`cannot-tell\`. It is not a pass.
 - \`examined_count\` is null. The product counts controls, not elements.
 - A bench row with \`errors\` is \`error\`. It is not a miss and not a pass.
