@@ -1,0 +1,79 @@
+{
+  "format": "cognium-a11y-benchmark-publication",
+  "format_version": "1.0.0",
+  "id": "2026-12-13-v0.1.0-latest-browser-served-conformis-main",
+  "classification": "maintainer-authored",
+  "run_local_date": "2026-12-13",
+  "timezone": "America/Los_Angeles",
+  "supersedes": null,
+  "corpus": {
+    "repository": "cogniumhq/a11y-benchmark",
+    "version": "v0.1.0",
+    "revision": "30e5f3eaaa59ad4ecf3011b7fb397e233c26a878",
+    "manifest_sha256": "sha256:6ec8c1b092945c9b86c586f338019eed3bf63a6e6ba983a75ed05cc7e5ca8c84"
+  },
+  "harness": {
+    "repository": "cogniumhq/a11y-benchmark",
+    "path": "comparison",
+    "revision": "e02d82ee09fec42ccede725806f710a16a6bb235",
+    "pull_request": "https://github.com/cogniumhq/a11y-benchmark/pull/124"
+  },
+  "cognium_conformis": {
+    "repository": "cogniumhq/conformis",
+    "revision": "926dc6ebeb7f3d31ffd3fe622cce7622ac821ac9",
+    "latest_main_verified": "926dc6ebeb7f3d31ffd3fe622cce7622ac821ac9",
+    "latest_main_difference": "This is `main` as the 2026-12-13 scheduled run found it (`926dc6eb`), 1004 commits after the baseline bundle's revision `14791ef1`. `main` has advanced since; this bundle measures the commit the run measured, not the tip at publication."
+  },
+  "rerun": {
+    "kind": "current-product",
+    "title": "Accessibility benchmark: Cognium Conformis at main on the latest browser-served lane",
+    "baseline": "2026-11-29-v0.1.0-latest-browser-served-conformis-main",
+    "baseline_label": "Conformis 14791ef1",
+    "baseline_tools": {
+      "cognium": "cognium"
+    },
+    "purpose": "This bundle runs Cognium Conformis at `main` (`926dc6eb`) on the same 214-page case list, in the same order, as `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, at the **same corpus revision `30e5f3ea`** and in the same lane (`latest-browser-served`, exploration depth 0). The headline figure is **76/107 known-defect cases target-detected, 107/183 declared criteria matched and 107/107 corrected controls target-clean, zero errors, at corpus revision `30e5f3ea`**. Corpus, manifest, case list and lane are unchanged from the baseline, so this comparison is like for like and the difference between the columns is the product's. The week went up by one case net: two known-defect cases gained, one lost, and the one open false positive closed. No other product was run.",
+    "runner": {
+      "repository": "cogniumhq/a11y-benchmark",
+      "path": "comparison",
+      "revision": "e02d82ee09fec42ccede725806f710a16a6bb235",
+      "pull_request": "https://github.com/cogniumhq/a11y-benchmark/pull/124"
+    },
+    "comparison_note": "**Same corpus pin, same lane, same case list.** The baseline and this run were both scored at `30e5f3ea` with manifest `sha256:6ec8c1b0…`, over the same 214 entry pages at exploration depth 0, so the two columns share a denominator and may be read as a week's change. Seven cases changed cell or matched criteria. Two known-defect cases go from no declared match to a detection (`patterns-tooltip`, `scenario-dragging_required`), two already-detected cases add a second declared criterion (`patterns-slider`, `state-timed-out`), one known-defect case loses its only match (`scenario-disabled_state`), the one corrected control that was not target-clean is clean again (`scenario-forced_colors`), and one corrected control loses an undeclared finding (`scenario-safe_dragging_required`). The loss is named and explained below rather than netted away. The figure is still a **floor**: this lane runs without state exploration, and five known-defect cases cannot be passed by any tool (cogniumhq/a11y-benchmark#106).",
+    "difference_notes": {
+      "cognium": "**Two known-defect cases go from no declared match to a detection.** `patterns-tooltip` (4.1.2, `AX-40/4.1.2-role-static`): the static half of the role check no longer stands down when the browser half of the same check examined nothing on the page (`da2b6957`, 2026-12-12). `scenario-dragging_required` (2.5.7, `AX-23/2.5.7`): the regression the baseline bundle named is fixed — the control no longer treats a drag delegated to a list container as excused by the drag handles inside it (`44cc6b0c`, 2026-11-29, which landed after the baseline run's commit).\n\n**Two already-detected cases add a second declared criterion.** `patterns-slider` adds 4.1.2 (`AX-40/4.1.2-role-static`, the same change as above) to its 2.1.1. `state-timed-out` adds 4.1.3 (`AX-09/4.1.3-phrase` 0.4.0, `b055b960`, 2026-12-13: a result that opens a longer block is now read) to its 2.2.1.\n\n**One false positive closed, `scenario-forced_colors`.** The baseline reported 1.4.1 and 1.4.11 on this corrected control through `AX-15/1.4.11-forced-selected`. Since `23edd28f` (2026-12-01) that control records the forced-colours selection mark without claiming a WCAG criterion, so it no longer reports either criterion here. The corpus was right and the product was wrong; it is now target-clean.\n\n**One regression, `scenario-disabled_state`** (known defect, declares 4.1.2 and 1.4.1). On the baseline `AX-38/1.4.1-like` matched 1.4.1. Here it matches nothing: the control now abstains when the buttons whose colour differs also carry their own text, and routes the page to a person — this run's report holds an open `needs-person` review on that button reading \"a colour distinction was seen and could not be compared: the members carry their own text, and whether that text carries what the colour carries is for a person (1.4.1)\". That was a deliberate change (`d91979d9`, 2026-12-03) that trades an automated detection for a human review to avoid a class of false positives. On this lane a review is not a detection, so the case is scored as a miss, and this bundle counts it as one. The page and the corpus did not change; the loss is the product's.\n\n**One corrected control loses an undeclared finding**: `scenario-safe_dragging_required` reported `AX-41/1.3.3` (1.3.3, not declared) on the baseline and reports nothing here. No score moves.\n\n**Ten corrected controls carry a finding on a criterion they do not declare (`underOther`), down from eleven on the baseline, and that count appears nowhere in the figures above.** `Corrected controls target-clean` asks only whether a control was reported for a criterion listed in its own `must_not_report`, so a finding on any other criterion leaves 107/107 untouched. The ten are `patterns-safe_listbox` (3.3.2, `AX-05/3.3.2`); `patterns-safe_form-errors`, `patterns-safe_required-fields`, `color-safe_error_color_only`, `color-safe_required_color_only` and `journey-session-correct` (1.3.5, `AX-14/1.3.5-missing`); and `flash-safe_flash_10hz_large_area`, `flash-safe_red_flash`, `flash-three_flashes_exactly` and `flash-safe_three_flashes_exactly` (1.3.3, `AX-41/1.3.3`). The one gone since the baseline is `scenario-safe_dragging_required`. The trend across published main-lane bundles is 9 (2026-11-09), 10 (2026-11-24), 11 (2026-11-29), 10 (this run). None of them is a false positive by assertion and none has been adjudicated. This is a disclosure, not a rescoring; the per-case `under_other` field the generator reads is not produced by this lane's importer, so the list is read from `comparison.json` and stated here.\n\n**Why the nightly gate did not flag the regression.** The scheduled workflow compares each night against the earliest published main-lane bundle at the run's corpus pin, which is the 2026-11-24 bundle (71/107). Against that bundle `scenario-disabled_state` was never detected, so the gate reported no regression. Against this baseline, the latest published bundle, it is a regression, and `gaps.mjs` run against `2026-11-29-v0.1.0-latest-browser-served-conformis-main/comparison.json` reports exactly this one.\n\n**Stability across the week.** The scheduled runs on 2026-12-11 (`5ab8c6d3`) and 2026-12-12 (`5314add6`) both read 75/107, 104/183, 107/107 at this pin, which is the baseline plus `scenario-dragging_required` minus `scenario-disabled_state`. The run published here adds `patterns-tooltip` and the two extra criteria, from commits that landed between the 2026-12-12 and 2026-12-13 runs. Those earlier runs are not published as bundles; they are named so the reader knows this figure is not one lucky night. Each is still a single repetition."
+    },
+    "reference_scorer": {
+      "note": "The reference scorer of this run's corpus revision (`check/score.mjs` at `30e5f3ea`, policy `cognium-a11y-scoring/1.1.0`, `--strict`) applied to this bundle's `result.json`. The same scorer at the same revision and policy applied to the baseline bundle's `result.json` gives 104/262 (39.7%), 104/183 (56.8%) and 2/278 (0.7%), as that bundle published; the corpus revision and policy are the same, so these two rows are comparable.",
+      "rows": [
+        {
+          "tool": "Cognium Conformis",
+          "recall": "107/262 (40.8%)",
+          "attempted": "107/183 (58.5%)",
+          "false_positives": "0/278 (0.0%)"
+        }
+      ]
+    },
+    "uncommitted_inputs": [],
+    "environment_differences": [
+      "None in the corpus: the revision (`30e5f3ea`), manifest, 214-page case list and order are the baseline's.",
+      "Conformis at `926dc6eb` uses browser driver 0.34.4 and static-html driver 0.4.18 (0.31.0 and 0.4.8 at `14791ef1`), and packs `a11y/html@1.10.0` and `tech/html-aria@1.5.1` (`1.10.0` and `1.4.1` at `14791ef1`). The `a11y/html` version number did not move, but its controls did: the pack version is a release label and the commit is the pin.",
+      "The comparison runner is `comparison/` at `e02d82ee` (a11y-benchmark#124), the revision the workflow pins, where the baseline used `7967b973` (a11y-benchmark#99). The two commits in between add a separate depth-1 exploration lane (#124) and make `gaps.mjs` stop reporting checks that did not run (#114); the default lane's classification and scoring are unchanged, and re-scoring the baseline's export with `e02d82ee` reproduces its published 75/107, 104/183 and 106/107.",
+      "The scan ran unattended as the scheduled nightly `a11y-bench` workflow run (cogniumhq/conformis run 49135058041) on a self-hosted Linux x86_64 runner, in the same pinned Playwright image and with the same Chromium 149.0.7827.55 and 1280x900 viewport as the baseline. The baseline was a manual dispatch of the same workflow.",
+      "The comparison snapshot in this bundle was assembled afterwards from that run's artifact, on linux/x64 with Node.js v20.20.2. That step re-reads and re-scores the sanitized export; it performs no measurement. `comparison.json`'s top-level `environment` block records that assembly host, while the measurement environment is `tools.cognium.source.environment`.",
+      "This scan ran alone. It did not pass `--explore`, `--bench-run` or `--axe-cross-check`."
+    ],
+    "limits": [
+      "One repetition. The week's difference is two single runs. The two intervening scheduled runs named in the notes agree with it case by case except for the changes attributed to the commits named there.",
+      "`scenario-disabled_state` is scored as a miss although the product now routes it to a person. A needs-person review is not a detection on this automated lane, and it is not credited.",
+      "**The detection figure is a floor, not a measurement of the product's ceiling.** This lane runs at exploration depth 0 by design: the published lane stays comparable week to week, and an explored measurement is a separate variant lane (`latest-browser-served-explore-1`, a11y-benchmark#124) that is not scored or quoted here.",
+      "Five of the 107 known-defect cases cannot be passed by any tool, which also makes the figure a floor (`media-alert_by_sound_only`, `state-corrected`, `state-offline`, `scenario-live_chat`, `surface-chatbot_transcript`; cogniumhq/a11y-benchmark#106). This understates every tool scored on this lane.",
+      "`a11y/html@1.10.0` and `tech/html-aria@1.5.1` are workspace versions at `926dc6eb`, not published registry versions; the commit is the pin. The repository is private.",
+      "The case list is still the 2026-10-13 published lane's 214 pages in its order. Cases the corpus added after `469486a4` are not measured here, and the corpus has moved 33 commits past `30e5f3ea`; this lane stays at its pin until a pin change is published side by side with this figure.",
+      "No flows or state drivers were declared: the lane measures loaded entry pages. The inventory probe does not click on this run unless `--bench-run` is passed, and it was not."
+    ]
+  },
+  "contact": {
+    "issues": "https://github.com/cogniumhq/a11y-benchmark-results/issues"
+  }
+}
