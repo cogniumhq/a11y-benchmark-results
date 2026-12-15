@@ -2,9 +2,10 @@
 # main 461f813f, 14 Dec 2026. scripts/branch-check.sh is the vendored copy of skills/git-branching/check.sh
 # at the same commit; refresh both by PR.
 #
-# Local changes from the template: this repository is PUBLIC, so runs-on keeps the fork guard of
-# validate.yml: a PR from a fork runs on a GitHub-hosted runner, never on the self-hosted grace
-# runner (it hosts other repositories' runners and services). Same-repository branches run on grace.
+# Local changes from the template: runs-on is ubuntu-latest, not [self-hosted, grace]. No grace
+# runner is registered for this repository (the first run of this PR sat queued with no runner),
+# and its other workflows already run on ubuntu-latest and pass. The job runs no repository code
+# beyond scripts/branch-check.sh and has read-only permissions.
 #
 # branch-check — template from techspec skills/git-branching/ (the git-branching skill).
 #
@@ -49,10 +50,7 @@ env:
 
 jobs:
   branch-check:
-    runs-on: >-
-      ${{ (github.event_name == 'pull_request' &&
-           github.event.pull_request.head.repo.full_name != github.repository)
-          && 'ubuntu-latest' || fromJSON('["self-hosted","grace"]') }}
+    runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
       # A plain depth-1 checkout, not a sparse one. A non-cone sparse checkout of the one script
