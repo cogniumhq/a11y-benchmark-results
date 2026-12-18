@@ -1,38 +1,38 @@
-# Accessibility benchmark: Cognium Conformis at main on the latest browser-served lane
+# Accessibility benchmark: Cognium Autonomous Loop at main on the latest browser-served lane
 
 Published run date: 2026-11-02 (America/Los_Angeles).
 
-Classification: **maintainer-authored**. Cognium maintains this corpus and makes Cognium Conformis, so this bundle is not an independent reproduction.
+Classification: **maintainer-authored**. Cognium maintains this corpus and makes Cognium Autonomous Loop, so this bundle is not an independent reproduction.
 
 This is a single-run, finite-corpus detection comparison. It is not WCAG certification, legal advice, a universal product ranking, a performance benchmark or a guarantee about production websites.
 
-This bundle runs Cognium Conformis at `main` (`7fa92329`) on the same 214 pages, corpus revision, subject declaration, host, browser build and fonts as `2026-11-02-rerun-v0.1.0-latest-browser-served`, which re-ran the 2026-10-13 revision `28f9e14d`. With everything else held fixed, the comparison below isolates the product revision. No other product was run.
+This bundle runs Cognium Autonomous Loop at `main` (`7fa92329`) on the same 214 pages, corpus revision, subject declaration, host, browser build and fonts as `2026-11-02-rerun-v0.1.0-latest-browser-served`, which re-ran the 2026-10-13 revision `28f9e14d`. With everything else held fixed, the comparison below isolates the product revision. No other product was run.
 
 ## Identity and scope
 
 - Corpus: `cogniumhq/a11y-benchmark@v0.1.0` (`469486a4811c5055de9d2524ede1ca520c2774c8`).
 - Corpus manifest: `sha256:a4e01bcd1281bfb1c1951657a815ad2da053e5e233c1d937dd7ed7227c03c9f0`.
 - Runner: `cogniumhq/a11y-benchmark` `comparison/` at `101112de2a3ba81af328c562363aac74181ea324` ([review PR](https://github.com/cogniumhq/a11y-benchmark/pull/72)). Package lock SHA-256: `sha256:f5ccf82768fc24e7a232bc44363d2e573868091833b0a71189dcdb06f780a533`.
-- Cognium Conformis run source: `cogniumhq/conformis@7fa92329e835146d240ea8bb8d3c420a8e653829` (private). This is `main` as fetched on 2026-11-02, 733 commits after the 2026-10-13 run's revision `28f9e14d`.
+- Cognium Autonomous Loop run source: private repository at commit `7fa92329e835146d240ea8bb8d3c420a8e653829`. This is `main` as fetched on 2026-11-02, 733 commits after the 2026-10-13 run's revision `28f9e14d`.
 - Baseline: [`2026-11-02-rerun-v0.1.0-latest-browser-served`](../2026-11-02-rerun-v0.1.0-latest-browser-served/REPORT.md).
 - Executed automated lane: 214/270 corpus cases (56 not executed), the baseline's case list in its order.
 - Human and assistive-technology protocols executed: 0/8.
 
 The unexecuted cases and protocols are neither passes nor failures.
 
-## Comparison with Conformis 28f9e14d
+## Comparison with Cognium Autonomous Loop 28f9e14d
 
-Each row compares a product in this run with its column in `2026-11-02-rerun-v0.1.0-latest-browser-served` (Conformis 28f9e14d), case by case. A case differs when its cell (`T`, `o`, `.`, `E`) or its matched declared criteria differ.
+Each row compares a product in this run with its column in `2026-11-02-rerun-v0.1.0-latest-browser-served` (Cognium Autonomous Loop 28f9e14d), case by case. A case differs when its cell (`T`, `o`, `.`, `E`) or its matched declared criteria differ.
 
-| Tool | Known-defect cases target-detected (Conformis 28f9e14d → this run) | Declared criteria matched | Corrected controls target-clean | Errors | Cases that differ |
+| Tool | Known-defect cases target-detected (Cognium Autonomous Loop 28f9e14d → this run) | Declared criteria matched | Corrected controls target-clean | Errors | Cases that differ |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 47/110 (43%) → 57/110 (52%) | 71/189 (38%) → 84/189 (44%) | 104/104 (100%) → 104/104 (100%) | 0 → 0 | 30 |
+| Cognium Autonomous Loop | 47/110 (43%) → 57/110 (52%) | 71/189 (38%) → 84/189 (44%) | 104/104 (100%) → 104/104 (100%) | 0 → 0 | 30 |
 
 Every corrected control stayed target-clean. Criterion credit follows the pack's own control-to-criterion mapping: for example `AX-15/1.4.11-forced` deviates under both 1.4.11 and 1.3.1, which is how `journey-consent-broken` and `surface-chatbot_transcript` gain 1.3.1.
 
-### Cognium Conformis: cases that differ
+### Cognium Autonomous Loop: cases that differ
 
-| Case | Expected | Declared criteria | Conformis 28f9e14d | This run |
+| Case | Expected | Declared criteria | Cognium Autonomous Loop 28f9e14d | This run |
 |---|---|---|---|---|
 | `keyboard-safe_native_date_fields` | corrected control | 2.1.1 | o (none) | . (none) |
 | `keyboard-focus_obscured` | known defect | 2.4.11 | o (none) | T (2.4.11) |
@@ -73,13 +73,13 @@ The lane has 104 corrected controls. A control is target-clean when the tool rep
 
 | Tool | Corrected controls target-clean | Controls with a declared-criterion finding |
 |---|---:|---|
-| Cognium Conformis | 104/104 (100%) | none |
+| Cognium Autonomous Loop | 104/104 (100%) | none |
 
 ## This run
 
 | Tool | Known-defect cases target-detected | Declared criteria matched | Corrected controls target-clean | Completed | Errors |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 57/110 (52%) | 84/189 (44%) | 104/104 (100%) | 214/214 | 0 |
+| Cognium Autonomous Loop | 57/110 (52%) | 84/189 (44%) | 104/104 (100%) | 214/214 | 0 |
 
 ### Reference scorer
 
@@ -87,31 +87,31 @@ The reference scorer of the pinned corpus revision (`check/score.mjs` at `469486
 
 | Tool | True-positive recall (whole corpus) | Of attempted | Corrected-control false-positive assertions |
 |---|---:|---:|---:|
-| Cognium Conformis | 84/207 (40.6%) | 84/189 (44.4%) | 0/192 (0.0%) |
+| Cognium Autonomous Loop | 84/207 (40.6%) | 84/189 (44.4%) | 0/192 (0.0%) |
 
 ## Execution environment
 
 | Tool | OS | Runtime | Browser | Viewport | Run window (UTC) |
 |---|---|---|---|---|---|
-| Cognium Conformis | linux/x64 | Cognium Conformis browser driver 0.26.1; static-html driver 0.3.0 | Chromium 153.0.8010.12 | 1280×900 | 2026-11-03T05:01:11.483Z – 2026-11-03T05:42:37.527Z |
+| Cognium Autonomous Loop | linux/x64 | Cognium Autonomous Loop browser driver 0.26.1; static-html driver 0.3.0 | Chromium 153.0.8010.12 | 1280×900 | 2026-11-03T05:01:11.483Z – 2026-11-03T05:42:37.527Z |
 
-Differences from the Conformis 28f9e14d environment:
+Differences from the Cognium Autonomous Loop 28f9e14d environment:
 
 - None in host, operating system, Node.js, browser build or fonts: this scan used the same host as the re-run bundle, Chromium 153.0.8010.12 and the host fonts.
-- This scan ran alone; the re-run's Conformis scan ran alongside the direct tools.
-- Conformis at `main` uses browser driver 0.26.1 and static-html driver 0.3.0 (0.9.13 and 0.2.3 at `28f9e14d`). Both revisions pin the same container image digest and ran through the same local stand-in for `docker`.
+- This scan ran alone; the re-run's Cognium Autonomous Loop scan ran alongside the direct tools.
+- Cognium Autonomous Loop at `main` uses browser driver 0.26.1 and static-html driver 0.3.0 (0.9.13 and 0.2.3 at `28f9e14d`). Both revisions pin the same container image digest and ran through the same local stand-in for `docker`.
 
 ## Tool lineage
 
 | Tool | Version/build | Engine family | Independence | Interface |
 |---|---|---|---|---|
-| Cognium Conformis | git:7fa92329e835146d240ea8bb8d3c420a8e653829; a11y/html@1.6.1 + tech/html-aria@1.3.0 | Conformis a11y/html and tech/html-aria | independent-engine | site scan with subject-declared entry pages |
+| Cognium Autonomous Loop | git:7fa92329e835146d240ea8bb8d3c420a8e653829; a11y/html@1.6.1 + tech/html-aria@1.3.0 | Cognium Autonomous Loop a11y/html and tech/html-aria | independent-engine | site scan with subject-declared entry pages |
 
 ## Product surface inventory
 
 | Product surface | Version | Lane | Engine lineage | Status in this bundle | Metric treatment |
 |---|---|---|---|---|---|
-| Cognium Conformis | git:7fa92329e835146d240ea8bb8d3c420a8e653829; a11y/html@1.6.1 + tech/html-aria@1.3.0 | automated | Conformis a11y/html and tech/html-aria a11y/html@1.6.1 + tech/html-aria@1.3.0; independent-engine | executed | Measured as the Cognium Conformis site-scanner configuration at main over all 214 declared entry pages, zero flows, without the optional axe-core cross-check; browser passes ran in place on the host Chromium (see method.md). |
+| Cognium Autonomous Loop | git:7fa92329e835146d240ea8bb8d3c420a8e653829; a11y/html@1.6.1 + tech/html-aria@1.3.0 | automated | Cognium Autonomous Loop a11y/html and tech/html-aria a11y/html@1.6.1 + tech/html-aria@1.3.0; independent-engine | executed | Measured as the Cognium Autonomous Loop site-scanner configuration at main over all 214 declared entry pages, zero flows, without the optional axe-core cross-check; browser passes ran in place on the host Chromium (see method.md). |
 | axe-core | 4.14.0 | automated | axe-core 4.14.0; independent-engine | not-executed | Not executed in this bundle. Its result for this lane, corpus revision and environment is in 2026-11-02-rerun-v0.1.0-latest-browser-served. |
 | axe DevTools - Web Accessibility Testing | 4.138.0 | automated-and-guided | axe-core (version not established); derived-surface of axe-core | not-executed | Inventoried but not counted as a second independent engine vote; a future extension run must pin the edition, enabled features and embedded engine version. |
 | Pa11y / HTML_CodeSniffer | 10.0.0 | automated | HTML_CodeSniffer 2.6.0; wrapper of HTML_CodeSniffer | not-executed | Not executed in this bundle. Its result for this lane, corpus revision and environment is in 2026-11-02-rerun-v0.1.0-latest-browser-served. |
@@ -126,9 +126,9 @@ axe DevTools is inventoried but was not separately executed because its free aut
 
 ## Case matrix
 
-Legend: `T` declared target criterion detected; `o` another automated finding only; `.` no automated finding; `E` execution error. A trailing `*` marks a cell or matched-criterion set that differs from Conformis 28f9e14d.
+Legend: `T` declared target criterion detected; `o` another automated finding only; `.` no automated finding; `E` execution error. A trailing `*` marks a cell or matched-criterion set that differs from Cognium Autonomous Loop 28f9e14d.
 
-| Case | Expected | Cognium Conformis |
+| Case | Expected | Cognium Autonomous Loop |
 |---|---|---:|
 | `keyboard-div_button` | known defect | T |
 | `keyboard-safe_native_button` | corrected control | . |
@@ -348,11 +348,11 @@ Legend: `T` declared target criterion detected; `o` another automated finding on
 ## Evidence and interpretation limits
 
 - One repetition per product. This bundle does not estimate run-to-run variance; the comparison with the baseline is two single runs.
-- Native product outputs are represented by per-case SHA-256 digests. Raw Cognium Conformis proofgraph evidence and raw third-party outputs are not redistributed.
+- Native product outputs are represented by per-case SHA-256 digests. Raw Cognium Autonomous Loop proofgraph evidence and raw third-party outputs are not redistributed.
 - Criterion credit requires an explicit native-rule-to-WCAG mapping. A tool can report another issue and receive no target credit.
 - `cannot-tell` is preserved when no mapped finding exists. It is never converted into pass.
 - Durations are diagnostic only and are not a speed ranking.
-- One repetition per revision. The difference between the two Conformis revisions is two single runs.
+- One repetition per revision. The difference between the two Cognium Autonomous Loop revisions is two single runs.
 - `a11y/html@1.6.1` and `tech/html-aria@1.3.0` are workspace versions at `7fa92329`, not published registry versions; the commit is the pin. The repository is private.
 - This bundle keeps the 2026-10-13 corpus revision. Later corpus revisions changed some assertions, and results against them are not comparable with this one.
 - No flows or state drivers were declared: the lane measures loaded entry pages.

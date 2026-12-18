@@ -1,12 +1,12 @@
-# Method: Cognium Conformis at main on the latest browser-served lane
+# Method: Cognium Autonomous Loop at main on the latest browser-served lane
 
 ## Purpose and classification
 
-This maintainer-authored bundle runs Cognium Conformis as it stood on `main`
+This maintainer-authored bundle runs Cognium Autonomous Loop as it stood on `main`
 on 2026-12-13 over the same 214 entry pages, in the same order, as
 `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, **at the same corpus
 revision** and in the same lane. Only the product revision differs from the
-baseline. Cognium maintains the corpus and makes Conformis, so this is not an
+baseline. Cognium maintains the corpus and makes Cognium Autonomous Loop, so this is not an
 independent measurement. It is not a WCAG conformance assessment, legal
 opinion, product certification or universal ranking.
 
@@ -39,7 +39,7 @@ closed. The lost case, `scenario-disabled_state`, is named below and in
   a separate depth-1 lane and change only what `gaps.mjs` prints. Re-scoring
   the baseline's own export with `e02d82ee` gives identical case outcomes
   (75/107, 104/183, 106/107, 0 errors).
-- Cognium Conformis:
+- Cognium Autonomous Loop:
   `cogniumhq/conformis@926dc6ebeb7f3d31ffd3fe622cce7622ac821ac9` (`main` on
   2026-12-13): `a11y/html@1.10.0`, `tech/html-aria@1.5.1`, browser driver
   `0.34.4`, static-html driver `0.4.18`. These are workspace versions at that
@@ -98,7 +98,7 @@ the baseline, is at `30e5f3ea`. `run.mjs` printed 76/107, 107/183, 107/107 and
 0 errors independently of the workflow's gate, which printed the same numbers.
 
 `--explore`, `--bench-run` and `--axe-cross-check` were not passed. axe-core
-did not run inside Conformis, and the inventory probe did not click.
+did not run inside Cognium Autonomous Loop, and the inventory probe did not click.
 
 ## Environment
 
@@ -148,4 +148,4 @@ Two known causes make 76/107 an understatement rather than a ceiling:
   `method: ["runtime-dom"]` with `expected_outcome: fail` and ship a page with
   no DOM-mutating code at all
   ([cogniumhq/a11y-benchmark#106](https://github.com/cogniumhq/a11y-benchmark/issues/106)).
-  This understates every tool scored on this lane, not only Conformis.
+  This understates every tool scored on this lane, not only Cognium Autonomous Loop.

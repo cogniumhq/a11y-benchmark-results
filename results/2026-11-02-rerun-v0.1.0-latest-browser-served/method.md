@@ -6,7 +6,7 @@ This maintainer-authored bundle re-runs the lane published as
 `2026-10-13-v0.1.0-latest-browser-served` (seven criterion-mapped product
 configurations over 214 corpus pages) with every input taken from a commit. Its
 question is whether that result can be repeated by someone holding only the
-committed inputs. Cognium maintains the corpus and makes Cognium Conformis, and
+committed inputs. Cognium maintains the corpus and makes Cognium Autonomous Loop, and
 the same maintainers made this run, so it is not an independent reproduction.
 It is not a WCAG conformance assessment, legal opinion, product certification
 or universal ranking.
@@ -26,7 +26,7 @@ information or local path is published.
 - Case list: `comparison/suites/latest-browser-served.json`, the 214 cases of
   the 2026-10-13 bundle in its order: 110 known defects and 104 corrected
   controls, 189 declared target assertions over 54 WCAG criteria.
-- Cognium Conformis: `cogniumhq/conformis@28f9e14db3a095f3d5983a947f233c99772a2b25`,
+- Cognium Autonomous Loop: `cogniumhq/conformis@28f9e14db3a095f3d5983a947f233c99772a2b25`,
   the 2026-10-13 run's revision: `a11y/html@1.2.1`, `tech/html-aria@1.2.1`,
   browser driver `0.9.13`, static-html driver `0.2.3`. The repository is
   private; the subject declaration, command and importer are in the runner.
@@ -40,7 +40,7 @@ npm ci --prefix comparison
 # six directly executed tools
 node comparison/run.mjs --fixture-root <corpus> --out out/direct --chromium <chrome>
 
-# Cognium Conformis, from a checkout of cogniumhq/conformis at 28f9e14d
+# Cognium Autonomous Loop, from a checkout of cogniumhq/conformis at 28f9e14d
 node <corpus>/serve.mjs --host 127.0.0.1 --port 4173
 npm run a11y:site -- --subject <a11y-benchmark>/comparison/cognium/latest-browser-served-subject.yaml \
   --live --out out/cognium-report
@@ -65,7 +65,7 @@ mappings in `comparison/run.mjs` restate the 2026-10-13 harness. The one
 addition records a Lighthouse `runtimeError` as an execution error instead of
 an empty audit list; it did not occur in this run.
 
-- Cognium Conformis: one deployed-site subject declaring the 214 pages as entry
+- Cognium Autonomous Loop: one deployed-site subject declaring the 214 pages as entry
   points, no flows, `--live` against the corpus server on 127.0.0.1:4173.
 - axe-core `4.14.0`, WCAG 2.0/2.1/2.2 A and AA tags, through Playwright 1.61.1.
 - Pa11y `10.0.0`, HTML_CodeSniffer runner, `WCAG2AA`.
@@ -89,10 +89,10 @@ an empty audit list; it did not occur in this run.
   1280×900, one repetition per product.
 - Every tool used Chromium `153.0.8010.12` (Chrome for Testing), the build
   installed on the host. The 2026-10-13 builds, Chromium `149.0.7827.55` for the
-  direct tools (Playwright 1.61.1) and `149.0.7827.0` for Cognium Conformis,
+  direct tools (Playwright 1.61.1) and `149.0.7827.0` for Cognium Autonomous Loop,
   could not be installed: browser downloads and the image registry were not
   reachable from this host.
-- Cognium Conformis at `28f9e14d` runs each browser pass with `docker run` in
+- Cognium Autonomous Loop at `28f9e14d` runs each browser pass with `docker run` in
   `mcr.microsoft.com/playwright:v1.61.1-noble@sha256:5b8f294aff9041b7191c34a4bab3ac270157a28774d4b0660e9743297b697e48`.
   No Docker daemon was available, so each pass ran in place through a local
   stand-in for the `docker` command that accepts only that digest and only
@@ -101,10 +101,10 @@ an empty audit list; it did not occur in this run.
   environment variables, and gives a pass declared with no network a private
   network namespace with loopback only. The image's own Chromium and fonts were
   replaced by the host's. Every pass exited 0 and the report has zero run errors.
-- Fonts were the host's. Conformis records `sans-serif` as Inter, `serif` as
+- Fonts were the host's. Cognium Autonomous Loop records `sans-serif` as Inter, `serif` as
   DejaVu Serif and `monospace` as DejaVu Sans Mono. The 2026-10-13 runs used
-  the macOS font set (direct tools) and the pinned image's (Conformis).
-- The six direct tools and the Conformis scan ran at the same time on the same
+  the macOS font set (direct tools) and the pinned image's (Cognium Autonomous Loop).
+- The six direct tools and the Cognium Autonomous Loop scan ran at the same time on the same
   two vCPUs.
 - Chromium's own background requests to public hosts were refused by the
   host's egress proxy. No lane page loads an external resource.

@@ -2,13 +2,13 @@
 
 Raw native outputs are not redistributed in this bundle.
 
-- Cognium Conformis is imported from a sanitized all-pages proofgraph
+- Cognium Autonomous Loop is imported from a sanitized all-pages proofgraph
   projection; the private proofgraph and runtime are not published.
 - The six direct accessibility adapters and the Nu Html Checker adapter discard
   complete native reports after normalization so that HTML fragments, selectors
   and tool-specific evidence do not cross the publication boundary.
 - Every execution in each schema-valid `result.json` contains a SHA-256 digest
-  of the native output used for that case. Cognium Conformis rows share the
+  of the native output used for that case. Cognium Autonomous Loop rows share the
   digest of the source proofgraph; direct adapters record a per-page digest.
 - Nu native error identifiers are irreversible hashes. Its 98-finding aggregate
   across 44 pages is published in the comparison and specialist metrics, but

@@ -2,7 +2,7 @@
   "format": "cognium-a11y-benchmark-prior-lane",
   "format_version": "1.0.0",
   "prior_bundle": "2026-10-13-v0.1.0-latest-browser-served",
-  "rule": "Cases published on 2026-10-13 whose assertion (case id, min_criteria, must_not_report) is unchanged at corpus 94ef3f91 and which this Conformis run also executed. Other products were not re-run; their cells are the 2026-10-13 measurements on this same case set. Nu Html Checker stays in its specialized markup lane and is not given a WCAG criterion score.",
+  "rule": "Cases published on 2026-10-13 whose assertion (case id, min_criteria, must_not_report) is unchanged at corpus 94ef3f91 and which this Cognium Autonomous Loop run also executed. Other products were not re-run; their cells are the 2026-10-13 measurements on this same case set. Nu Html Checker stays in its specialized markup lane and is not given a WCAG criterion score.",
   "comparable_case_ids": [
     "keyboard-div_button",
     "keyboard-safe_native_button",

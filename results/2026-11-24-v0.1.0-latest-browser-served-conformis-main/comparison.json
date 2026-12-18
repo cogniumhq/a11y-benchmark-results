@@ -1913,7 +1913,7 @@
   ],
   "tools": {
     "cognium": {
-      "label": "Cognium Conformis",
+      "label": "Cognium Autonomous Loop",
       "version": "a11y/html@1.9.0 + tech/html-aria@1.4.0",
       "source": {
         "kind": "sanitized-import",
@@ -1982,8 +1982,8 @@
         "repeat": 1
       },
       "lineage": {
-        "name": "Cognium Conformis",
-        "engine_family": "Conformis a11y/html and tech/html-aria",
+        "name": "Cognium Autonomous Loop",
+        "engine_family": "Cognium Autonomous Loop a11y/html and tech/html-aria",
         "tool_surface": "site scan with subject-declared entry pages",
         "independence": "independent-engine",
         "metric_family": "criterion-mapped automated detection"

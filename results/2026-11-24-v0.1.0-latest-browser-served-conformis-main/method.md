@@ -1,12 +1,12 @@
-# Method: Cognium Conformis at main on the latest browser-served lane
+# Method: Cognium Autonomous Loop at main on the latest browser-served lane
 
 ## Purpose and classification
 
-This maintainer-authored bundle runs Cognium Conformis as it stood on `main`
+This maintainer-authored bundle runs Cognium Autonomous Loop as it stood on `main`
 on 2026-11-24 over the same 214 entry pages, in the same order, as
 `2026-11-09-v0.1.0-latest-browser-served-conformis-main`. The product revision,
 pack versions and — unlike that bundle — the corpus revision differ from the
-baseline. Cognium maintains the corpus and makes Conformis, so this is not an
+baseline. Cognium maintains the corpus and makes Cognium Autonomous Loop, so this is not an
 independent measurement. It is not a WCAG conformance assessment, legal
 opinion, product certification or universal ranking.
 
@@ -25,7 +25,7 @@ Only public synthetic inputs were used.
   `comparison/suites/latest-browser-served.json` (identical, case for case and
   in order, to the baseline bundle's `comparison.json`), subject rebuilt from
   that case list as 214 entry pages with no flows.
-- Cognium Conformis: `cogniumhq/conformis@6de5c4e8dbc50b4de671f6760cf571b4dca11eaa`
+- Cognium Autonomous Loop: `cogniumhq/conformis@6de5c4e8dbc50b4de671f6760cf571b4dca11eaa`
   (`main` on 2026-11-24): `a11y/html@1.9.0`, `tech/html-aria@1.4.0`, browser
   driver `0.28.5`, static-html driver `0.4.2`. These are workspace versions at
   that commit; the commit is the pin. The repository is private.
@@ -65,7 +65,7 @@ runner began recording at
 fields are the whole of the scoring difference.
 
 `--explore`, `--bench-run` and `--axe-cross-check` were not passed. axe-core
-did not run inside Conformis, and the inventory probe did not click.
+did not run inside Cognium Autonomous Loop, and the inventory probe did not click.
 
 ## Environment
 
@@ -88,11 +88,11 @@ is target-clean only when none of its `must_not_report` criteria is reported.
 No mapped finding is `cannot-tell`, not pass.
 
 What changed is where the declaration is read from. Earlier bundles in this
-lane scored a Conformis export against the case classification frozen in the
+lane scored a Cognium Autonomous Loop export against the case classification frozen in the
 published baseline. This bundle reads `mode`, `min_criteria` and
 `must_not_report` from the corpus revision the run actually ran against. Under
 the baseline's classification the same export reads 72/110 known defects,
 101/189 declared criteria and 104/104 controls clean with no false positive —
 the figure the workflow's own gate reported. That classification is 52 commits
 stale, and three of the cases it scores have been reclassified upstream; see
-[cogniumhq/conformis#862](https://github.com/cogniumhq/conformis/issues/862).
+[internal issue #862](https://github.com/cogniumhq/conformis/issues/862).

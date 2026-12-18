@@ -1,8 +1,8 @@
-# Method: Conformis labelled HTML pages
+# Method: Cognium Autonomous Loop labelled HTML pages
 
 ## Purpose and classification
 
-Maintainer-authored measurement of Cognium Conformis against the public
+Maintainer-authored measurement of Cognium Autonomous Loop against the public
 synthetic corpus. Cognium maintains the corpus and makes the product. This is
 not an independent reproduction, a WCAG conformance claim, a legal opinion or
 a certification.
@@ -14,13 +14,13 @@ authorization header or production capture is in this bundle.
 
 - Corpus commit: `94ef3f918e80a2bbc5f586271a55f9439c9fa637`
 - Corpus manifest: `sha256:e47c343fbe2b73049756ef566d0fa7e32e0ae90d28e214b45efaf20d3ac8edfe`
-- Conformis commit: `c315d202b3561213e81f989b98104e172547189f` (short head recorded by the bench: `c315d202`)
+- Cognium Autonomous Loop commit: `c315d202b3561213e81f989b98104e172547189f` (short head recorded by the bench: `c315d202`)
 - Packs: `a11y/html@1.6.0 + tech/html-aria@1.3.0`
-- Harness: `packs/a11y-html/bench/a11y-benchmark-2026-10` in that Conformis commit
+- Harness: `packs/a11y-html/bench/a11y-benchmark-2026-10` in that Cognium Autonomous Loop commit
 - Explore setting recorded by the bench: `false`
 
 The bench label file in the working tree was regenerated for this corpus pin.
-That pin is the `pin` field of the bench JSON. Checking out the Conformis
+That pin is the `pin` field of the bench JSON. Checking out the Cognium Autonomous Loop
 commit alone still has the previous pin until that label update is committed
 there.
 
@@ -74,6 +74,6 @@ assistive-technology protocols were not run. No other product was refreshed.
 
 The headline above is this run's own denominator. It is not comparable with
 the 2026-10-13 report's 71/189. `prior-lane.json` lists the cases whose
-assertion is unchanged and which both Conformis runs executed. The report
+assertion is unchanged and which both Cognium Autonomous Loop runs executed. The report
 scores every 2026-10-13 product on that set. Those cells are the October
 measurements, not a new run. Nu Html Checker stays out of the criterion table.

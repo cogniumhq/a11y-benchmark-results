@@ -44,7 +44,7 @@
       "revision": "101112de2a3ba81af328c562363aac74181ea324",
       "pull_request": "https://github.com/cogniumhq/a11y-benchmark/pull/72"
     },
-    "comparison_note": "All seven configurations give the same lane metrics as on 2026-10-13. Six give the same outcome on every one of the 214 cases. Cognium Conformis differs on two cases, listed below; neither changes a metric. Below the case level, one QualWeb native finding differs: on `static-anim_no_reduced_motion` the contrast rule `act-rules:QW-ACT-R37` (1.4.3, not the declared 2.2.2) fired in this run and not on 2026-10-13; that cell was `o` in both runs.",
+    "comparison_note": "All seven configurations give the same lane metrics as on 2026-10-13. Six give the same outcome on every one of the 214 cases. Cognium Autonomous Loop differs on two cases, listed below; neither changes a metric. Below the case level, one QualWeb native finding differs: on `static-anim_no_reduced_motion` the contrast rule `act-rules:QW-ACT-R37` (1.4.3, not the declared 2.2.2) fired in this run and not on 2026-10-13; that cell was `o` in both runs.",
     "difference_notes": {
       "cognium": "On both live-caption pages the keyboard-trap control `AX-08/2.1.2` reported a deviation under 2.1.2, which neither page declares, so each cell moves from `.` to `o` and no metric changes. The same control reported the same deviation on `media-video_no_captions` in both runs. The browser build differs between the runs (Chromium 153.0.8010.12 here, 149.0.7827.0 on 2026-10-13), and how Chromium exposes a media element to keyboard focus is a plausible source; this run does not isolate it."
     },
@@ -52,7 +52,7 @@
       "note": "The reference scorer of the pinned corpus revision (`check/score.mjs` at `469486a4`, policy `cognium-a11y-scoring/1.0.0`, `--strict`), applied to each product's `result.json` in this bundle. Recall counts the 18 known-defect assertions outside this lane as not run; false positives are assertion-level, over the 192 `must_not_report` assertions of the 104 corrected controls. The 2026-10-13 bundle's result files give the same figures.",
       "rows": [
         {
-          "tool": "Cognium Conformis",
+          "tool": "Cognium Autonomous Loop",
           "recall": "71/207 (34.3%)",
           "attempted": "71/189 (37.6%)",
           "false_positives": "0/192 (0.0%)"
@@ -122,40 +122,40 @@
         "now": "`comparison/pins.json`; the runner refuses another revision or manifest, or a checkout with local changes"
       },
       {
-        "input": "Cognium Conformis subject declaration (214 entry pages, origin, no flows)",
+        "input": "Cognium Autonomous Loop subject declaration (214 entry pages, origin, no flows)",
         "before": "A local file",
         "now": "`comparison/cognium/latest-browser-served-subject.yaml`"
       },
       {
-        "input": "Cognium Conformis command and importer",
+        "input": "Cognium Autonomous Loop command and importer",
         "before": "The command was not recorded; the importer was in the private harness",
         "now": "`comparison/README.md` and `comparison/import-cognium.mjs`"
       },
       {
-        "input": "Cognium Conformis runtime",
+        "input": "Cognium Autonomous Loop runtime",
         "before": "Private repository at `28f9e14d`",
         "now": "Unchanged: still private, pinned by commit. Repeating the Cognium column needs access to that repository"
       },
       {
         "input": "Browser builds",
-        "before": "Chromium 149.0.7827.55 (Playwright 1.61.1) and 149.0.7827.0 (Conformis image), recorded but not obtainable from a commit",
+        "before": "Chromium 149.0.7827.55 (Playwright 1.61.1) and 149.0.7827.0 (Cognium Autonomous Loop image), recorded but not obtainable from a commit",
         "now": "Recorded; the runner takes `--chromium` and records the version. This run used 153.0.8010.12"
       }
     ],
     "environment_differences": [
-      "Linux on x86_64 with 2 vCPUs for every tool. On 2026-10-13 the direct tools ran on macOS/arm64 and Cognium Conformis on Linux/arm64.",
-      "Chromium 153.0.8010.12 for every tool, against 149.0.7827.55 (direct tools) and 149.0.7827.0 (Conformis). The 2026-10-13 builds could not be installed: browser downloads and the image registry were unreachable from the run host.",
+      "Linux on x86_64 with 2 vCPUs for every tool. On 2026-10-13 the direct tools ran on macOS/arm64 and Cognium Autonomous Loop on Linux/arm64.",
+      "Chromium 153.0.8010.12 for every tool, against 149.0.7827.55 (direct tools) and 149.0.7827.0 (Cognium Autonomous Loop). The 2026-10-13 builds could not be installed: browser downloads and the image registry were unreachable from the run host.",
       "Node.js v22.23.4, against v25.9.0 for the direct tools.",
-      "Cognium Conformis browser passes ran in place through a local stand-in for `docker`, not in the pinned Playwright image: same mounts, same declared environment, no network where the pass declares none; the host's Chromium and fonts instead of the image's. See method.md.",
-      "Host fonts (Conformis records `sans-serif` as Inter) instead of the macOS and image font sets.",
+      "Cognium Autonomous Loop browser passes ran in place through a local stand-in for `docker`, not in the pinned Playwright image: same mounts, same declared environment, no network where the pass declares none; the host's Chromium and fonts instead of the image's. See method.md.",
+      "Host fonts (Cognium Autonomous Loop records `sans-serif` as Inter) instead of the macOS and image font sets.",
       "IBM rules served from the package lock on 127.0.0.1 instead of a CDN; the archive label on every page matches 2026-10-13.",
-      "The direct tools and the Conformis scan ran concurrently on the same CPUs."
+      "The direct tools and the Cognium Autonomous Loop scan ran concurrently on the same CPUs."
     ],
     "limits": [
       "This run reproduces counts and case outcomes under a different OS, CPU architecture, browser build and font set. It does not show those factors have no effect on other corpora or other product versions.",
       "Nu Html Checker was not executed. It is outside the criterion metrics.",
       "No flows or state drivers were declared, as on 2026-10-13: the lane measures loaded entry pages.",
-      "The Cognium Conformis column depends on a private runtime. The other six columns can be repeated from public inputs alone."
+      "The Cognium Autonomous Loop column depends on a private runtime. The other six columns can be repeated from public inputs alone."
     ]
   },
   "contact": {

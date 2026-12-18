@@ -1,12 +1,12 @@
-# Method: Cognium Conformis at main on the latest browser-served lane
+# Method: Cognium Autonomous Loop at main on the latest browser-served lane
 
 ## Purpose and classification
 
-This maintainer-authored bundle runs Cognium Conformis as it stood on `main`
+This maintainer-authored bundle runs Cognium Autonomous Loop as it stood on `main`
 on 2026-11-29 over the same 214 entry pages, in the same order, as
 `2026-11-09-v0.1.0-latest-browser-served-conformis-main`. The product
 revision, pack versions and — unlike that bundle — the corpus revision differ
-from the baseline. Cognium maintains the corpus and makes Conformis, so this
+from the baseline. Cognium maintains the corpus and makes Cognium Autonomous Loop, so this
 is not an independent measurement. It is not a WCAG conformance assessment,
 legal opinion, product certification or universal ranking.
 
@@ -40,7 +40,7 @@ at.
   case list `comparison/suites/latest-browser-served.json`, rebuilt from the
   published baseline bundle's `comparison.json` as 214 entry pages with no
   flows.
-- Cognium Conformis:
+- Cognium Autonomous Loop:
   `cogniumhq/conformis@14791ef12541a18d8faf0de32d715aae75252d82` (`main` on
   2026-11-29): `a11y/html@1.10.0`, `tech/html-aria@1.4.1`, browser driver
   `0.31.0`, static-html driver `0.4.8`. These are workspace versions at that
@@ -99,7 +99,7 @@ timestamp of its own; a downloaded artifact has a fresh mtime. The workflow's
 value is the one kept here.
 
 `--explore`, `--bench-run` and `--axe-cross-check` were not passed. axe-core
-did not run inside Conformis, and the inventory probe did not click.
+did not run inside Cognium Autonomous Loop, and the inventory probe did not click.
 
 ## Environment
 
@@ -125,7 +125,7 @@ Since [a11y-benchmark#99](https://github.com/cogniumhq/a11y-benchmark/pull/99)
 the mode and declared criteria come from the corpus revision the run actually
 ran against, not from the classification frozen in a published baseline. The
 stale-classification defect that fix addresses is
-[cogniumhq/conformis#862](https://github.com/cogniumhq/conformis/issues/862).
+[internal issue #862](https://github.com/cogniumhq/conformis/issues/862).
 
 ## The false positive and the regression
 
@@ -140,7 +140,7 @@ relabelled the case to `safe` with WCAG citations: the selected state is a
 7.5:1 fill, which is a lightness difference and is accepted by Understanding
 1.4.1, and `li` items are not user-interface components, so 1.4.11 does not
 reach them. The corpus is right and the product is wrong. The cause is
-[cogniumhq/conformis#864](https://github.com/cogniumhq/conformis/issues/864):
+[internal issue #864](https://github.com/cogniumhq/conformis/issues/864):
 the control's grounding case was withdrawn by the corpus steward three weeks
 before the control shipped, and the control carries no lightness exemption
 where `AX-38/1.4.1-like` does.
@@ -153,7 +153,7 @@ the control's `expect` treats a non-empty set of interactive descendants as
 proof that a single-pointer alternative exists. This is a pre-existing
 coverage gap that a harder fixture exposed; nothing about it landed on
 2026-11-29. Filed as
-[cogniumhq/conformis#1157](https://github.com/cogniumhq/conformis/issues/1157).
+[internal issue #1157](https://github.com/cogniumhq/conformis/issues/1157).
 
 ## The figure is a floor
 
@@ -161,8 +161,8 @@ Two known causes make 75/107 an understatement rather than a ceiling:
 
 - This lane runs without state exploration. The workflow invokes `a11y:site`
   with no `--explore`
-  ([cogniumhq/conformis#950](https://github.com/cogniumhq/conformis/issues/950),
-  open; [#822](https://github.com/cogniumhq/conformis/pull/822) fixed only the
+  ([internal issue #950](https://github.com/cogniumhq/conformis/issues/950),
+  open; internal issue #822 fixed only the
   E14 suite). The 2026-10-22 pair of bundles in this repository measured that
   cost directly on the labelled-HTML lane: 60/113 known-defect cases without
   exploration against 62/113 at depth 2 — two cases gained, none lost, no
@@ -173,4 +173,4 @@ Two known causes make 75/107 an understatement rather than a ceiling:
   `method: ["runtime-dom"]` with `expected_outcome: fail` and ship a page with
   no DOM-mutating code at all
   ([cogniumhq/a11y-benchmark#106](https://github.com/cogniumhq/a11y-benchmark/issues/106)).
-  This understates every tool scored on this lane, not only Conformis.
+  This understates every tool scored on this lane, not only Cognium Autonomous Loop.

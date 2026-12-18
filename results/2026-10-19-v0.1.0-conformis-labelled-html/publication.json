@@ -21,7 +21,7 @@
     "repository": "cogniumhq/conformis",
     "revision": "c315d202b3561213e81f989b98104e172547189f",
     "latest_main_verified": null,
-    "latest_main_difference": "The executed commit is detached and is not claimed to equal origin/main. The bench label pin was updated locally to this corpus revision; that pin is recorded in this bundle rather than as a Conformis commit."
+    "latest_main_difference": "The executed commit is detached and is not claimed to equal origin/main. The bench label pin was updated locally to this corpus revision; that pin is recorded in this bundle rather than as a Cognium Autonomous Loop commit."
   },
   "contact": {
     "issues": "https://github.com/cogniumhq/a11y-benchmark-results/issues"

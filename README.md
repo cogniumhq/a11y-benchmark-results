@@ -57,7 +57,7 @@ confirmed product gaps from corpus, scenario-driver, validation-harness and
 ground-truth-adjudication work, and retains resolved benchmark findings for
 traceability.
 
-`2026-10-19-v0.1.0-conformis-labelled-html` is a later Conformis-only run:
+`2026-10-19-v0.1.0-conformis-labelled-html` is a later Cognium-only run:
 `a11y/html@1.6.0` and `tech/html-aria@1.3.0` against corpus `94ef3f91`,
 234 of 282 cases. It does not replace the 2026-10-13 multi-product bundles.
 Its report also scores this run and those October products on the 196 cases
@@ -65,12 +65,12 @@ whose assertion did not change.
 
 `2026-11-02-rerun-v0.1.0-latest-browser-served` repeats the 2026-10-13
 latest-browser-served lane from committed inputs: the runner, package lock,
-case list and Cognium Conformis subject are in `cogniumhq/a11y-benchmark`
+case list and Cognium Autonomous Loop subject are in `cogniumhq/a11y-benchmark`
 `comparison/`. Its report compares every product with 2026-10-13 case by case.
 `2026-11-02-rerun-v0.1.0-latest-browser-served-conformis-main` runs Cognium
-Conformis at `main` on the same lane, corpus revision and host.
+Cognium Autonomous Loop at `main` on the same lane, corpus revision and host.
 
-`2026-11-09-v0.1.0-latest-browser-served-conformis-main` runs Cognium Conformis
+`2026-11-09-v0.1.0-latest-browser-served-conformis-main` runs Cognium Autonomous Loop
 at `main` (`d4eb53a`, `a11y/html@1.8.0`, `tech/html-aria@1.4.0`) on that same
 214-page lane and corpus revision. It is compared with the 2026-11-02 main
 run. Its known-defect page reach, 63 of 110 **at corpus revision `469486a4`**, is that run's own figure (this lane and scope only); earlier
@@ -78,7 +78,7 @@ bundles keep their own figures as published. The same evening's re-run of the
 six direct tools matched the 2026-11-02 columns on every case and is not a
 separate bundle.
 
-`2026-11-24-v0.1.0-latest-browser-served-conformis-main` runs Cognium Conformis
+`2026-11-24-v0.1.0-latest-browser-served-conformis-main` runs Cognium Autonomous Loop
 at `main` (`6de5c4e8`, `a11y/html@1.9.0`, `tech/html-aria@1.4.0`) on the same
 214-page case list, but against corpus `30e5f3ea` rather than `469486a4`. Each
 case is classified from the corpus the run used, so the denominators move with
@@ -90,7 +90,7 @@ matched, 106 of 107 corrected controls clean and no run errors. It is not a like
 two runs classify cases from different corpus revisions, and the report sets
 the two side by side rather than subtracting one from the other.
 
-`2026-11-29-v0.1.0-latest-browser-served-conformis-main` runs Cognium Conformis
+`2026-11-29-v0.1.0-latest-browser-served-conformis-main` runs Cognium Autonomous Loop
 at `main` (`14791ef1`, `a11y/html@1.10.0`, `tech/html-aria@1.4.1`) on the same
 214-page case list, **at corpus revision `30e5f3ea`**. It reads 75 of 107
 known-defect pages target-detected, 104 of 183 declared criteria matched and
@@ -99,18 +99,18 @@ their own figures as published. The corpus moved between the two pins — defect
 110 → 107, declared criteria 189 → 183, control cases 104 → 107 — so the two
 rows were scored against different ground truth and must never be subtracted.
 One corrected control is not target-clean: `scenario-forced_colors`, a known
-false positive (cogniumhq/conformis#864). One known-defect case,
+false positive (internal issue #864). One known-defect case,
 `scenario-dragging_required`, lost a match that the baseline had, against a
 fixture the corpus rewrote; that is a pre-existing coverage gap exposed by a
-harder fixture (cogniumhq/conformis#1157). The figure is a floor: this lane
-runs without state exploration (cogniumhq/conformis#950).
+harder fixture (internal issue #1157). The figure is a floor: this lane
+runs without state exploration (internal issue #950).
 
-`2026-12-13-v0.1.0-latest-browser-served-conformis-main` runs Cognium Conformis
+`2026-12-13-v0.1.0-latest-browser-served-conformis-main` runs Cognium Autonomous Loop
 at `main` (`926dc6eb`, `a11y/html@1.10.0`, `tech/html-aria@1.5.1`) on the same
 214-page case list, **at the same corpus revision `30e5f3ea`** and in the same
 lane (exploration depth 0). It reads 76 of 107 known-defect pages
 target-detected, 107 of 183 declared criteria matched and 107 of 107 corrected
-controls target-clean, with no errors. This is the current Cognium Conformis
+controls target-clean, with no errors. This is the current Cognium Autonomous Loop
 result for this lane and scope. Because corpus, case list and lane match the
 2026-11-29 bundle, the two may be read as a week's change: two known-defect
 cases gained (`patterns-tooltip`, `scenario-dragging_required`), one lost

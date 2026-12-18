@@ -26,13 +26,13 @@
   },
   "rerun": {
     "kind": "current-product",
-    "title": "Accessibility benchmark: Cognium Conformis at main on the latest browser-served lane",
+    "title": "Accessibility benchmark: Cognium Autonomous Loop at main on the latest browser-served lane",
     "baseline": "2026-11-02-rerun-v0.1.0-latest-browser-served",
-    "baseline_label": "Conformis 28f9e14d",
+    "baseline_label": "Cognium Autonomous Loop 28f9e14d",
     "baseline_tools": {
       "cognium": "cognium"
     },
-    "purpose": "This bundle runs Cognium Conformis at `main` (`7fa92329`) on the same 214 pages, corpus revision, subject declaration, host, browser build and fonts as `2026-11-02-rerun-v0.1.0-latest-browser-served`, which re-ran the 2026-10-13 revision `28f9e14d`. With everything else held fixed, the comparison below isolates the product revision. No other product was run.",
+    "purpose": "This bundle runs Cognium Autonomous Loop at `main` (`7fa92329`) on the same 214 pages, corpus revision, subject declaration, host, browser build and fonts as `2026-11-02-rerun-v0.1.0-latest-browser-served`, which re-ran the 2026-10-13 revision `28f9e14d`. With everything else held fixed, the comparison below isolates the product revision. No other product was run.",
     "runner": {
       "repository": "cogniumhq/a11y-benchmark",
       "path": "comparison",
@@ -47,7 +47,7 @@
       "note": "The reference scorer of the pinned corpus revision (`check/score.mjs` at `469486a4`, policy `cognium-a11y-scoring/1.0.0`, `--strict`) applied to this bundle's `result.json`. For `28f9e14d` on the same host it gives 71/207 (34.3%), 71/189 (37.6%) and 0/192.",
       "rows": [
         {
-          "tool": "Cognium Conformis",
+          "tool": "Cognium Autonomous Loop",
           "recall": "84/207 (40.6%)",
           "attempted": "84/189 (44.4%)",
           "false_positives": "0/192 (0.0%)"
@@ -57,11 +57,11 @@
     "uncommitted_inputs": [],
     "environment_differences": [
       "None in host, operating system, Node.js, browser build or fonts: this scan used the same host as the re-run bundle, Chromium 153.0.8010.12 and the host fonts.",
-      "This scan ran alone; the re-run's Conformis scan ran alongside the direct tools.",
-      "Conformis at `main` uses browser driver 0.26.1 and static-html driver 0.3.0 (0.9.13 and 0.2.3 at `28f9e14d`). Both revisions pin the same container image digest and ran through the same local stand-in for `docker`."
+      "This scan ran alone; the re-run's Cognium Autonomous Loop scan ran alongside the direct tools.",
+      "Cognium Autonomous Loop at `main` uses browser driver 0.26.1 and static-html driver 0.3.0 (0.9.13 and 0.2.3 at `28f9e14d`). Both revisions pin the same container image digest and ran through the same local stand-in for `docker`."
     ],
     "limits": [
-      "One repetition per revision. The difference between the two Conformis revisions is two single runs.",
+      "One repetition per revision. The difference between the two Cognium Autonomous Loop revisions is two single runs.",
       "`a11y/html@1.6.1` and `tech/html-aria@1.3.0` are workspace versions at `7fa92329`, not published registry versions; the commit is the pin. The repository is private.",
       "This bundle keeps the 2026-10-13 corpus revision. Later corpus revisions changed some assertions, and results against them are not comparable with this one.",
       "No flows or state drivers were declared: the lane measures loaded entry pages."

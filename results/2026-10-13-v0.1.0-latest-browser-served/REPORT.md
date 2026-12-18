@@ -11,7 +11,7 @@ This is a single-run, finite-corpus detection comparison. It is not WCAG certifi
 - Corpus: `cogniumhq/a11y-benchmark@v0.1.0` (`469486a4811c5055de9d2524ede1ca520c2774c8`).
 - Corpus manifest: `sha256:a4e01bcd1281bfb1c1951657a815ad2da053e5e233c1d937dd7ed7227c03c9f0`.
 - Comparison harness: `cogniumhq/a11y-validation@32edddfa06448a583344d940d1ac18b2b2fb1117` ([review PR](https://github.com/cogniumhq/a11y-validation/pull/11)).
-- Cognium Conformis run source: `cogniumhq/conformis@28f9e14db3a095f3d5983a947f233c99772a2b25`.
+- Cognium Autonomous Loop run source: private repository at commit `28f9e14db3a095f3d5983a947f233c99772a2b25`.
 - Latest upstream `main` verified: `28f9e14db3a095f3d5983a947f233c99772a2b25`; the executed revision matched upstream main when verified for this run.
 - Executed automated lane: 214/270 corpus cases (56 not executed).
 - Human and assistive-technology protocols executed: 0/8.
@@ -20,7 +20,7 @@ The unexecuted cases and protocols are neither passes nor failures. JAWS, NVDA, 
 
 ## Executive interpretation
 
-In the expanded entry-page lane, Cognium Conformis detected 71/189 declared target assertions (38%), reached 47/110 known-defect pages (43%), and left 104/104 corrected controls target-clean. It detected 13 target assertions that no other criterion-mapped configuration detected in this run.
+In the expanded entry-page lane, Cognium Autonomous Loop detected 71/189 declared target assertions (38%), reached 47/110 known-defect pages (43%), and left 104/104 corrected controls target-clean. It detected 13 target assertions that no other criterion-mapped configuration detected in this run.
 
 | What this number answers | Result | Interpretation |
 |---|---:|---|
@@ -28,12 +28,12 @@ In the expanded entry-page lane, Cognium Conformis detected 71/189 declared targ
 | Known-defect page reach | 47/110 (43%) | Pages with at least one declared criterion detected |
 | Corrected-control guardrail | 104/104 | No corrected control was reported for its declared target criterion |
 | Distinct WCAG criteria detected | 17/54 (31%) | Breadth across the declared criterion set |
-| Conformis-only target assertions | 13 | Incremental detection beyond the other measured configurations |
+| Cognium-only target assertions | 13 | Incremental detection beyond the other measured configurations |
 | Dynamic-state execution | 0 declared flows | This run measured loaded entry pages, not interaction-state coverage |
 
 ### Scope change, not a trend line
 
-| Published lane | State model | Defect pages | Target assertions | Cognium Conformis |
+| Published lane | State model | Defect pages | Target assertions | Cognium Autonomous Loop |
 |---|---|---:|---:|---:|
 | Prior functional core | Subject-declared page and flow states | 18 | 18 | 9/18 (50%) |
 | Expanded browser-served | Loaded entry pages; zero declared flows | 110 | 189 | 71/189 (38%) |
@@ -46,7 +46,7 @@ Future release reporting should keep three independent trend lines: a pinned flo
 
 | Tool | Known-defect criteria detected | Corrected controls target-clean | Completed | Errors |
 |---|---:|---:|---:|---:|
-| Cognium Conformis | 71/189 (38%) | 104/104 | 214/214 | 0 |
+| Cognium Autonomous Loop | 71/189 (38%) | 104/104 | 214/214 | 0 |
 | axe-core | 15/189 (8%) | 104/104 | 214/214 | 0 |
 | Pa11y / HTML_CodeSniffer | 11/189 (6%) | 103/104 | 214/214 | 0 |
 | IBM Equal Access | 31/189 (16%) | 104/104 | 214/214 | 0 |
@@ -58,7 +58,7 @@ The 7-product criterion-mapped union detected the declared target criterion on 5
 
 Across multi-criterion cases, the product union detected 75/189 target assertions and 18/54 distinct WCAG criteria. The detected-criteria count happens to be 18; unlike the earlier fixed 18-scenario denominator, it is computed from this run's mapped findings against a 54-criterion denominator.
 
-Cognium Conformis had the highest target-assertion count in this lane with 71/189; QualWeb was next at 59/189. This finite-corpus result does not establish conformance, a universal ranking or a product trend.
+Cognium Autonomous Loop had the highest target-assertion count in this lane with 71/189; QualWeb was next at 59/189. This finite-corpus result does not establish conformance, a universal ranking or a product trend.
 
 ## Specialized signal lane
 
@@ -72,7 +72,7 @@ Specialized signals are not WCAG criterion-recall results and do not contribute 
 
 | Tool | Version/build | Engine family | Independence | Interface |
 |---|---|---|---|---|
-| Cognium Conformis | git:28f9e14db3a095f3d5983a947f233c99772a2b25; a11y/html@1.2.1 + tech/html-aria@1.2.1 | Conformis a11y/html and tech/html-aria | independent-engine | site scan with subject-declared entry pages |
+| Cognium Autonomous Loop | git:28f9e14db3a095f3d5983a947f233c99772a2b25; a11y/html@1.2.1 + tech/html-aria@1.2.1 | Cognium Autonomous Loop a11y/html and tech/html-aria | independent-engine | site scan with subject-declared entry pages |
 | axe-core | 4.14.0 | axe-core | independent-engine | Playwright page injection |
 | Pa11y / HTML_CodeSniffer | 10.0.0 | HTML_CodeSniffer | wrapper of HTML_CodeSniffer | Pa11y runner |
 | IBM Equal Access | 4.0.34 | IBM Equal Access Accessibility Checker | independent-engine | Playwright page API |
@@ -89,7 +89,7 @@ The measured engines and the requested browser extensions are tracked together h
 
 | Product surface | Version | Lane | Engine lineage | Status in this bundle | Metric treatment |
 |---|---|---|---|---|---|
-| Cognium Conformis | git:28f9e14db3a095f3d5983a947f233c99772a2b25; a11y/html@1.2.1 + tech/html-aria@1.2.1 | automated | Conformis a11y/html and tech/html-aria a11y/html@1.2.1 + tech/html-aria@1.2.1; independent-engine | executed | Measured as the Cognium Conformis site-scanner configuration over all declared entry pages; this subject declared zero flows. |
+| Cognium Autonomous Loop | git:28f9e14db3a095f3d5983a947f233c99772a2b25; a11y/html@1.2.1 + tech/html-aria@1.2.1 | automated | Cognium Autonomous Loop a11y/html and tech/html-aria a11y/html@1.2.1 + tech/html-aria@1.2.1; independent-engine | executed | Measured as the Cognium Autonomous Loop site-scanner configuration over all declared entry pages; this subject declared zero flows. |
 | axe-core | 4.14.0 | automated | axe-core 4.14.0; independent-engine | executed | Measured directly through Playwright page injection and counted once as the axe-core engine result. |
 | axe DevTools - Web Accessibility Testing | 4.138.0 | automated-and-guided | axe-core (version not established); derived-surface of axe-core | not-executed | Inventoried but not counted as a second independent engine vote; a future extension run must pin the edition, enabled features and embedded engine version. |
 | Pa11y / HTML_CodeSniffer | 10.0.0 | automated | HTML_CodeSniffer 2.6.0; wrapper of HTML_CodeSniffer | executed | Measured through Pa11y's HTML_CodeSniffer runner; the optional axe runner was excluded to avoid duplicate axe measurements. |
@@ -106,7 +106,7 @@ axe DevTools is inventoried but was not separately executed because its free aut
 
 | Tool | OS | Runtime | Browser | Viewport | Run window (UTC) |
 |---|---|---|---|---|---|
-| Cognium Conformis | linux/arm64 | Cognium Conformis browser driver 0.9.13; static-html driver 0.2.3 | Chromium 149.0.7827.0 | 1280×900 | 2026-10-13T22:37:24.226Z – 2026-10-13T22:52:15.591Z |
+| Cognium Autonomous Loop | linux/arm64 | Cognium Autonomous Loop browser driver 0.9.13; static-html driver 0.2.3 | Chromium 149.0.7827.0 | 1280×900 | 2026-10-13T22:37:24.226Z – 2026-10-13T22:52:15.591Z |
 | axe-core | darwin/arm64 | Node.js v25.9.0 | Chromium 149.0.7827.55 | 1280×900 | 2026-10-13T21:52:54.966Z – 2026-10-13T21:56:21.456Z |
 | Pa11y / HTML_CodeSniffer | darwin/arm64 | Node.js v25.9.0 | Chromium 149.0.7827.55 | 1280×900 | 2026-10-13T21:56:21.456Z – 2026-10-13T22:01:16.092Z |
 | IBM Equal Access | darwin/arm64 | Node.js v25.9.0 | Chromium 149.0.7827.55 | 1280×900 | 2026-10-13T22:01:16.093Z – 2026-10-13T22:04:30.820Z |
@@ -115,13 +115,13 @@ axe DevTools is inventoried but was not separately executed because its free aut
 | QualWeb | darwin/arm64 | Node.js v25.9.0 | Chromium 149.0.7827.55 | 1280×900 | 2026-10-13T22:28:22.663Z – 2026-10-13T22:33:32.883Z |
 | Nu Html Checker | darwin/arm64 | Node.js v25.9.0 | Chromium 149.0.7827.55 | 1280×900 | 2026-10-13T22:33:32.884Z – 2026-10-13T22:36:39.133Z |
 
-Cognium Conformis ran in Linux/arm64 while the 7 directly executed competitor adapters ran in macOS/arm64, and the Chromium patch versions differ. The corpus, viewport and criterion mapping were pinned, but this is not a perfectly environment-controlled head-to-head trial. Treat the counts as a reproducible product snapshot, not a claim that OS and browser-build effects are zero.
+Cognium Autonomous Loop ran in Linux/arm64 while the 7 directly executed competitor adapters ran in macOS/arm64, and the Chromium patch versions differ. The corpus, viewport and criterion mapping were pinned, but this is not a perfectly environment-controlled head-to-head trial. Treat the counts as a reproducible product snapshot, not a claim that OS and browser-build effects are zero.
 
 ## Case matrix
 
 Legend: `T` declared target criterion detected; `o` another automated finding only; `.` no automated finding; `E` execution error.
 
-| Case | Expected | Cognium Conformis | axe-core | Pa11y / HTML_CodeSniffer | IBM Equal Access | Lighthouse accessibility | Siteimprove Alfa | QualWeb | Nu Html Checker |
+| Case | Expected | Cognium Autonomous Loop | axe-core | Pa11y / HTML_CodeSniffer | IBM Equal Access | Lighthouse accessibility | Siteimprove Alfa | QualWeb | Nu Html Checker |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | `keyboard-div_button` | known defect | T | . | . | T | . | o | T | . |
 | `keyboard-safe_native_button` | corrected control | . | . | . | . | . | o | o | . |
@@ -344,9 +344,9 @@ No tool mapped the declared criterion on 60 known-defect cases: `keyboard-focus_
 
 These misses identify automation and scenario-driver backlog. They are not evidence that the fixtures pass. Some require interaction, state transitions, visual judgment, comprehension or a person using assistive technology.
 
-Three corrected-control-clean Conformis gaps were logged before publication: [#288](https://github.com/cogniumhq/conformis/issues/288) for visible-label association mapping, [#289](https://github.com/cogniumhq/conformis/issues/289) for the draggable custom slider, and [#290](https://github.com/cogniumhq/conformis/issues/290) for the unnamed SVG chart.
+Three corrected-control-clean Cognium Autonomous Loop gaps were logged before publication: internal issue #288 for visible-label association mapping, internal issue #289 for the draggable custom slider, and internal issue #290 for the unnamed SVG chart.
 
-An Alfa-only WCAG 2.5.5 signal was not treated as a Conformis defect because Alfa also reports that criterion on the corrected control. Conformis reports WCAG 2.5.8 on the defect and leaves that corrected control target-clean.
+An Alfa-only WCAG 2.5.5 signal was not treated as a Cognium Autonomous Loop defect because Alfa also reports that criterion on the corrected control. Cognium Autonomous Loop reports WCAG 2.5.8 on the defect and leaves that corrected control target-clean.
 
 ## Defect and backlog ledger
 
@@ -356,12 +356,12 @@ A missed target is not automatically a product defect. The benchmark routes find
 
 | Owner | Issue | Evidence routed there |
 |---|---|---|
-| Cognium Conformis | [#288](https://github.com/cogniumhq/conformis/issues/288) | Visible-label association mapping |
-| Cognium Conformis | [#289](https://github.com/cogniumhq/conformis/issues/289) | Draggable custom slider keyboard and role coverage |
-| Cognium Conformis | [#290](https://github.com/cogniumhq/conformis/issues/290) | Bare SVG chart alternative coverage |
-| Cognium Conformis | [#307](https://github.com/cogniumhq/conformis/issues/307) | Four flashing-content cases; five target assertions |
-| Cognium Conformis | [#308](https://github.com/cogniumhq/conformis/issues/308) | Five media-equivalence cases; six target assertions |
-| Cognium Conformis | [#271](https://github.com/cogniumhq/conformis/issues/271) | Broader missing-control coverage, including machine-decidable criteria |
+| Cognium Autonomous Loop | internal issue #288 | Visible-label association mapping |
+| Cognium Autonomous Loop | internal issue #289 | Draggable custom slider keyboard and role coverage |
+| Cognium Autonomous Loop | internal issue #290 | Bare SVG chart alternative coverage |
+| Cognium Autonomous Loop | internal issue #307 | Four flashing-content cases; five target assertions |
+| Cognium Autonomous Loop | internal issue #308 | Five media-equivalence cases; six target assertions |
+| Cognium Autonomous Loop | internal issue #271 | Broader missing-control coverage, including machine-decidable criteria |
 | a11y-benchmark corpus | [#44](https://github.com/cogniumhq/a11y-benchmark/issues/44) | 38 fixtures not served by the corpus server |
 | a11y-benchmark corpus | [#46](https://github.com/cogniumhq/a11y-benchmark/issues/46) | Declarative drivers for 38 non-default-state cases |
 | a11y-benchmark corpus | [#47](https://github.com/cogniumhq/a11y-benchmark/issues/47) | Adjudication of 13 static-parse assertions missed by six engines |
@@ -373,15 +373,15 @@ A missed target is not automatically a product defect. The benchmark routes find
 | Owner | Issues | Outcome |
 |---|---|---|
 | a11y-benchmark corpus | [#37](https://github.com/cogniumhq/a11y-benchmark/issues/37), [#38](https://github.com/cogniumhq/a11y-benchmark/issues/38), [#39](https://github.com/cogniumhq/a11y-benchmark/issues/39) | Corrected-control scoring, AAA pooling and evidence-ledger defects were resolved before this publication. |
-| Cognium Conformis | [#283](https://github.com/cogniumhq/conformis/issues/283), [#284](https://github.com/cogniumhq/conformis/issues/284) | Benchmark-discovered keyboard-trap false positives were fixed and closed. |
-| Cognium Conformis | [#295](https://github.com/cogniumhq/conformis/issues/295) | A later 1.3.0 record-count anomaly was logged, did not change benchmark detection counts, was not reproduced in isolated reruns and was closed. |
+| Cognium Autonomous Loop | internal issue #283, internal issue #284 | Benchmark-discovered keyboard-trap false positives were fixed and closed. |
+| Cognium Autonomous Loop | internal issue #295 | A later 1.3.0 record-count anomaly was logged, did not change benchmark detection counts, was not reproduced in isolated reruns and was closed. |
 
 Issue status was reconciled on 2026-10-14. Links are authoritative if status changes after this report revision.
 
 ## Evidence and interpretation limits
 
 - Every product has one repetition; this bundle does not estimate run-to-run variance.
-- Native product outputs are represented by per-case SHA-256 digests. Raw Cognium Conformis proofgraph evidence and raw third-party outputs are not redistributed.
+- Native product outputs are represented by per-case SHA-256 digests. Raw Cognium Autonomous Loop proofgraph evidence and raw third-party outputs are not redistributed.
 - Criterion credit is conservative and requires an explicit native-rule-to-WCAG mapping. A tool can report another issue and receive no target credit.
 - `cannot-tell` is preserved when no mapped finding exists. It is never converted into pass.
 - Durations are diagnostic only and are not used as a product speed ranking.

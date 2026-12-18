@@ -3,7 +3,7 @@
   "generated": "2026-10-19",
   "suite": {
     "name": "conformis-labelled-html",
-    "description": "Corpus cases whose Conformis bench label is should-report or must-not-report. Cannot-tell and journey-level pages were run and are excluded from this denominator.",
+    "description": "Corpus cases whose Cognium Autonomous Loop bench label is should-report or must-not-report. Cannot-tell and journey-level pages were run and are excluded from this denominator.",
     "has_scenario_traceability": false
   },
   "corpus": {
@@ -2059,7 +2059,7 @@
   ],
   "tools": {
     "cognium": {
-      "label": "Cognium Conformis",
+      "label": "Cognium Autonomous Loop",
       "version": "a11y/html@1.6.0 + tech/html-aria@1.3.0",
       "source": {
         "kind": "conformis-bench-import",
@@ -2088,8 +2088,8 @@
         "repeat": 1
       },
       "lineage": {
-        "name": "Cognium Conformis",
-        "engine_family": "Conformis a11y/html and tech/html-aria",
+        "name": "Cognium Autonomous Loop",
+        "engine_family": "Cognium Autonomous Loop a11y/html and tech/html-aria",
         "tool_surface": "one corpus page per run, no declared flows",
         "independence": "independent-engine",
         "metric_family": "criterion-mapped automated detection"

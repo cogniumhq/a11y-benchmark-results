@@ -12,9 +12,9 @@
     "completed_at": "2026-10-19T18:50:37.749Z",
     "repeat": 1,
     "tool": {
-      "name": "Cognium Conformis",
+      "name": "Cognium Autonomous Loop",
       "version": "git:c315d202b3561213e81f989b98104e172547189f; a11y/html@1.6.0 + tech/html-aria@1.3.0",
-      "engine_family": "Conformis a11y/html and tech/html-aria",
+      "engine_family": "Cognium Autonomous Loop a11y/html and tech/html-aria",
       "tool_surface": "one corpus page per run, no declared flows",
       "independence": "independent-engine"
     },
@@ -80,7 +80,7 @@
             {
               "type": "digest",
               "digest": "sha256:0324b304886f761bdd21d9ed1aac5358f764889862659c80a349324a5c645701",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -176,7 +176,7 @@
             {
               "type": "digest",
               "digest": "sha256:014bab7831f80792c2ba7bac78f78ed7697179c0e0f9aabbd746b3f8494f0f27",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -656,7 +656,7 @@
             {
               "type": "digest",
               "digest": "sha256:3e6d136709c44acaafb26f8b68c36e61a206e0220e5da5d90f8669b4ed4a2d47",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -680,7 +680,7 @@
             {
               "type": "digest",
               "digest": "sha256:6c0ab45a1c0b0b297b5106657cf8689a194551cfd16b8dbf773dc791158b1b7b",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -842,7 +842,7 @@
             {
               "type": "digest",
               "digest": "sha256:643b80192cfd4f58c2f105606943e0e8883593ba66341fa574d3219b9e61f920",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -866,7 +866,7 @@
             {
               "type": "digest",
               "digest": "sha256:11643627541f318a80b0abbf4b00afbb2316c24ad400461d980741b753ecd3e7",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -904,7 +904,7 @@
             {
               "type": "digest",
               "digest": "sha256:f46f3ad04a0960225e64365f3b5868b9a5e543f6f2627fdc3dc2df90f58075bf",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1238,7 +1238,7 @@
             {
               "type": "digest",
               "digest": "sha256:5e9295f3b5abeed660b35274c18385bc2a3a37324f0e77c0e78e02a46572b071",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1276,7 +1276,7 @@
             {
               "type": "digest",
               "digest": "sha256:ea8519a290aed95750e5fb7b80fc46975590f0a62f2ec30676b8f4e3b67b2078",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1300,7 +1300,7 @@
             {
               "type": "digest",
               "digest": "sha256:1183a39aa734364df570511ccdd0b041df3cbd66582c5a4b3ff1d21ebef89272",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -1314,7 +1314,7 @@
             {
               "type": "digest",
               "digest": "sha256:1183a39aa734364df570511ccdd0b041df3cbd66582c5a4b3ff1d21ebef89272",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1338,7 +1338,7 @@
             {
               "type": "digest",
               "digest": "sha256:1c8b00ffb9fbcfcc5ccac7217134d3f5e23e0172ce158614a5bbcf2fb0b7337f",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -1352,7 +1352,7 @@
             {
               "type": "digest",
               "digest": "sha256:1c8b00ffb9fbcfcc5ccac7217134d3f5e23e0172ce158614a5bbcf2fb0b7337f",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1376,7 +1376,7 @@
             {
               "type": "digest",
               "digest": "sha256:46c9d4c67b16bed56806a344062a161cf2ae69e7edb789beaaadeef62c04527e",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -1390,7 +1390,7 @@
             {
               "type": "digest",
               "digest": "sha256:46c9d4c67b16bed56806a344062a161cf2ae69e7edb789beaaadeef62c04527e",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1414,7 +1414,7 @@
             {
               "type": "digest",
               "digest": "sha256:6d55e747e2466a2ee53fc1b5885808e4cc0b0c1f3fce1f783169075f5ccd58c0",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -1428,7 +1428,7 @@
             {
               "type": "digest",
               "digest": "sha256:6d55e747e2466a2ee53fc1b5885808e4cc0b0c1f3fce1f783169075f5ccd58c0",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1466,7 +1466,7 @@
             {
               "type": "digest",
               "digest": "sha256:eacd5f9f781d64a2573b7086ceeb36dd9a0e6582dce93d2372ad337f687a944d",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1490,7 +1490,7 @@
             {
               "type": "digest",
               "digest": "sha256:cdf8a1a1b32b06f5f767ed239fd8e7415a72639e9525a45622c8a656ed2a69ff",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -1504,7 +1504,7 @@
             {
               "type": "digest",
               "digest": "sha256:cdf8a1a1b32b06f5f767ed239fd8e7415a72639e9525a45622c8a656ed2a69ff",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1580,7 +1580,7 @@
             {
               "type": "digest",
               "digest": "sha256:17e4ce0542033f612dd3fa9147f2855e453e911393ffae104683ea7d3e9c38a6",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1618,7 +1618,7 @@
             {
               "type": "digest",
               "digest": "sha256:f8b42dc5ca2a3637b4b59e557f69695e88f5963469cb65c0cc0a7056516cecee",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1666,7 +1666,7 @@
             {
               "type": "digest",
               "digest": "sha256:ecb7918c77d431ef2f2bea2d52c0383925b1baa7fa073e8565f09434590e773a",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -1680,7 +1680,7 @@
             {
               "type": "digest",
               "digest": "sha256:ecb7918c77d431ef2f2bea2d52c0383925b1baa7fa073e8565f09434590e773a",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -1704,7 +1704,7 @@
             {
               "type": "digest",
               "digest": "sha256:e52db36454d0b8b13e872d62bd3c8507145574b83595816e6f75521d07686248",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2396,7 +2396,7 @@
             {
               "type": "digest",
               "digest": "sha256:40ee919c9ce1300af5209838dc64e5d27226cbeb4eaf788d6ebc598dec145a4f",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -2410,7 +2410,7 @@
             {
               "type": "digest",
               "digest": "sha256:40ee919c9ce1300af5209838dc64e5d27226cbeb4eaf788d6ebc598dec145a4f",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2434,7 +2434,7 @@
             {
               "type": "digest",
               "digest": "sha256:de88fb1461dcf016d79af54494929a52134896f988cff242be95dc8deab40f9b",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -2448,7 +2448,7 @@
             {
               "type": "digest",
               "digest": "sha256:de88fb1461dcf016d79af54494929a52134896f988cff242be95dc8deab40f9b",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2472,7 +2472,7 @@
             {
               "type": "digest",
               "digest": "sha256:1e18f2d1d697d7c95497f79e28e99cd3d9bd3ebb9c7235bc6ace9e5e75aae454",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2496,7 +2496,7 @@
             {
               "type": "digest",
               "digest": "sha256:6f036e85167ef7cbb3ebe24236e52cd46796763b27f2f52329cfe7e8b04f8f5d",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2534,7 +2534,7 @@
             {
               "type": "digest",
               "digest": "sha256:800c301a827ca4952f4275a36c0f06110eadb4cb07f464556e9a34f7f18dd22f",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -2548,7 +2548,7 @@
             {
               "type": "digest",
               "digest": "sha256:800c301a827ca4952f4275a36c0f06110eadb4cb07f464556e9a34f7f18dd22f",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2572,7 +2572,7 @@
             {
               "type": "digest",
               "digest": "sha256:207be34027e6f208df6653070ee22192c6515466a7b0bfe22def37474d85f1f9",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2596,7 +2596,7 @@
             {
               "type": "digest",
               "digest": "sha256:de03d1add9b4b31ea3461488ddf74fb6b8459a942851b55ad5bcae821f96cf72",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2620,7 +2620,7 @@
             {
               "type": "digest",
               "digest": "sha256:15aeb78a40db259e130d10695ff586e55c296b1b11d6f0d768fe31dd33418b1f",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -2644,7 +2644,7 @@
             {
               "type": "digest",
               "digest": "sha256:7399c66df3916a4289ea9361b07282d1fc54e6b06a1bc556b0f9ccfd242dc9f6",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -2658,7 +2658,7 @@
             {
               "type": "digest",
               "digest": "sha256:7399c66df3916a4289ea9361b07282d1fc54e6b06a1bc556b0f9ccfd242dc9f6",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -3068,7 +3068,7 @@
             {
               "type": "digest",
               "digest": "sha256:c256536598af7cdd59532a1c6987c69172de354799cb5c0c9351d5df3ae68ec1",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -3398,7 +3398,7 @@
             {
               "type": "digest",
               "digest": "sha256:2eecc26c0eb4ff6f39072fdeff7aa64147394fae69a49694750febfeb2d77524",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -3484,7 +3484,7 @@
             {
               "type": "digest",
               "digest": "sha256:75dab159181c5766067b8294a5824b18f7e5b3f33c1343769fbeb65ffa3c5a74",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -3498,7 +3498,7 @@
             {
               "type": "digest",
               "digest": "sha256:75dab159181c5766067b8294a5824b18f7e5b3f33c1343769fbeb65ffa3c5a74",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -3522,7 +3522,7 @@
             {
               "type": "digest",
               "digest": "sha256:474ace149b09b638468fff2cece19f1e262f3f26c326812e8ef4a5990a328186",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -3550,7 +3550,7 @@
             {
               "type": "digest",
               "digest": "sha256:474ace149b09b638468fff2cece19f1e262f3f26c326812e8ef4a5990a328186",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -3574,7 +3574,7 @@
             {
               "type": "digest",
               "digest": "sha256:af62f081171369ba19554658e460ac93104779cd6ec8aac554ed7726c6c62690",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -3588,7 +3588,7 @@
             {
               "type": "digest",
               "digest": "sha256:af62f081171369ba19554658e460ac93104779cd6ec8aac554ed7726c6c62690",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -3664,7 +3664,7 @@
             {
               "type": "digest",
               "digest": "sha256:b9019a43e962d89b11110f40c59ec9c4ef38de52da7f24fcd8d88f49275904c6",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -3678,7 +3678,7 @@
             {
               "type": "digest",
               "digest": "sha256:b9019a43e962d89b11110f40c59ec9c4ef38de52da7f24fcd8d88f49275904c6",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -3740,7 +3740,7 @@
             {
               "type": "digest",
               "digest": "sha256:317b38034aa542bb700c6fb9b12e8178e269f1049c6d8daed4661bed69b7d360",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -3754,7 +3754,7 @@
             {
               "type": "digest",
               "digest": "sha256:317b38034aa542bb700c6fb9b12e8178e269f1049c6d8daed4661bed69b7d360",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -3778,7 +3778,7 @@
             {
               "type": "digest",
               "digest": "sha256:f6906d6d9487b4cb094dc0dd5e61c843d3094653d011a3c99b717194a8ca2158",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -3792,7 +3792,7 @@
             {
               "type": "digest",
               "digest": "sha256:f6906d6d9487b4cb094dc0dd5e61c843d3094653d011a3c99b717194a8ca2158",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -4438,7 +4438,7 @@
             {
               "type": "digest",
               "digest": "sha256:540592c8b83587c339038dc7236bebf3f3d54a72fab37d8e79dcf87c91ee8aa2",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -4476,7 +4476,7 @@
             {
               "type": "digest",
               "digest": "sha256:3adecaa6dd9ffbd69e919cfa8f7dd239e44caa6a31145d394f6c26eecf157883",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -4490,7 +4490,7 @@
             {
               "type": "digest",
               "digest": "sha256:3adecaa6dd9ffbd69e919cfa8f7dd239e44caa6a31145d394f6c26eecf157883",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -4538,7 +4538,7 @@
             {
               "type": "digest",
               "digest": "sha256:755ad17fb6246ff3da105bbe0497f521cfb8c9cc00cadf858348b6397acb13c3",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -4566,7 +4566,7 @@
             {
               "type": "digest",
               "digest": "sha256:755ad17fb6246ff3da105bbe0497f521cfb8c9cc00cadf858348b6397acb13c3",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -4666,7 +4666,7 @@
             {
               "type": "digest",
               "digest": "sha256:476a4cdafaf5a9c129133e80addb42e544e8ca9571207f3ce2bb9c02d05210b3",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -4714,7 +4714,7 @@
             {
               "type": "digest",
               "digest": "sha256:7596030ea2d7a315bbc0ea32935c75313135efeb478d9234991f2eaec702aac2",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -4962,7 +4962,7 @@
             {
               "type": "digest",
               "digest": "sha256:1cfc79a27ae70c55b2d80bd59d70feaede37b773b58f9b4c6cba63f4be9e0970",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -5024,7 +5024,7 @@
             {
               "type": "digest",
               "digest": "sha256:87fb4289977e63060e75ce947919a238ee48af76471a4b7bfcb63e3a286a272d",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -5048,7 +5048,7 @@
             {
               "type": "digest",
               "digest": "sha256:4dcbb888b904f924f0af07d9f930bad3259cbb642a00d9c763735c69f9f71068",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -5072,7 +5072,7 @@
             {
               "type": "digest",
               "digest": "sha256:c5c8d0915eee6a18c82d9c8fdd2769d5ab4f803547380243af0bc433e83b38cf",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -5134,7 +5134,7 @@
             {
               "type": "digest",
               "digest": "sha256:80fd469b8c549863cfbed371d4f5b58302ba2d26b58f06711f0bdcce27851fd3",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -5158,7 +5158,7 @@
             {
               "type": "digest",
               "digest": "sha256:ed1c8435ad624724eac70c9d3173aec7de905de5573b1180c1b23e1b63552db2",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -5602,7 +5602,7 @@
             {
               "type": "digest",
               "digest": "sha256:bd26c9e64a63ed391ce97a816e65801ece7ce87013d920d7760a057b31929dd6",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -5846,7 +5846,7 @@
             {
               "type": "digest",
               "digest": "sha256:9ff4069971a0b86ec9897a6770bfd6ed7518862895ae7324e7058541b5de7836",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -5884,7 +5884,7 @@
             {
               "type": "digest",
               "digest": "sha256:74fcb0f0a46b225cb544bf19647a2bf8693583de75dfb69c0077dc62b7109d49",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -6546,7 +6546,7 @@
             {
               "type": "digest",
               "digest": "sha256:bf8051ffc4d69cd82c1deba0f3b963e8ae2270d04fbbd8019b743d26326142da",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -6608,7 +6608,7 @@
             {
               "type": "digest",
               "digest": "sha256:3af462f3a01bf819a0533adde20f57768af6672eb56012fa9f373f1e04eb8feb",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -6632,7 +6632,7 @@
             {
               "type": "digest",
               "digest": "sha256:4d1c15dc7625c45aff3219e71519593c57bc4e109b0a249ece6acae986ef818d",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -6656,7 +6656,7 @@
             {
               "type": "digest",
               "digest": "sha256:35117a33a0087bfcb47f98ecebecf30139f61c6257dfe79ee03e6731b325fccf",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -6704,7 +6704,7 @@
             {
               "type": "digest",
               "digest": "sha256:d03ecfa7bbacec46d7e7e8676c80e802637e364405b6fe4fde9b857cab40cd1e",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -6728,7 +6728,7 @@
             {
               "type": "digest",
               "digest": "sha256:a33af2c3481e96ead4b2b81bd34ae29cf3bebf0dd5280d2f8f5d01d29d76cdf4",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -6752,7 +6752,7 @@
             {
               "type": "digest",
               "digest": "sha256:6f87e6c297b20b6cdb688527c4c79a299046da57721ccae0710334a310ff75c9",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -7040,7 +7040,7 @@
             {
               "type": "digest",
               "digest": "sha256:2413922cb6dac88105fc89ff5726d71fca3a5d1f80ed5414612eae2abc627f83",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -7088,7 +7088,7 @@
             {
               "type": "digest",
               "digest": "sha256:e971276423682560ac6584313009ee43f420e42bd37693b7b4a0f038af46f437",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -7112,7 +7112,7 @@
             {
               "type": "digest",
               "digest": "sha256:30ca07d1fbe6b037f3a4287fa03898bf878b6c17e72c7696c3e85d0a89c0efdf",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -7126,7 +7126,7 @@
             {
               "type": "digest",
               "digest": "sha256:30ca07d1fbe6b037f3a4287fa03898bf878b6c17e72c7696c3e85d0a89c0efdf",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }
@@ -7150,7 +7150,7 @@
             {
               "type": "digest",
               "digest": "sha256:fbd565600aab86a341bc5b062c1b2ea14c8b790318fb90470f13ba6def0669e2",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -7164,7 +7164,7 @@
             {
               "type": "digest",
               "digest": "sha256:fbd565600aab86a341bc5b062c1b2ea14c8b790318fb90470f13ba6def0669e2",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -7226,7 +7226,7 @@
             {
               "type": "digest",
               "digest": "sha256:78df63b476b412b0a3e7d059f7e032b515cfef9b7be4b6a339bf90e452232aee",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         },
@@ -7240,7 +7240,7 @@
             {
               "type": "digest",
               "digest": "sha256:78df63b476b412b0a3e7d059f7e032b515cfef9b7be4b6a339bf90e452232aee",
-              "note": "SHA-256 digest of the Conformis bench row used for this mapped finding."
+              "note": "SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding."
             }
           ]
         }

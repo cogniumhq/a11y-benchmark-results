@@ -17,7 +17,7 @@ if (!sourceFile || !outputDirectory || !schemaFile || !conformisRevision) {
   process.exit(2);
 }
 
-assert.match(conformisRevision, /^[a-f0-9]{40}$/, 'Conformis revision must be a 40-character commit SHA');
+assert.match(conformisRevision, /^[a-f0-9]{40}$/, 'Cognium Autonomous Loop revision must be a 40-character commit SHA');
 
 const readJson = (file) => JSON.parse(fs.readFileSync(path.resolve(file), 'utf8'));
 const writeJson = (file, value) => fs.writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
@@ -39,8 +39,8 @@ assert.ok(Array.isArray(source.tool_order) && source.tool_order.length > 0);
 assert.ok(Array.isArray(source.cases) && source.cases.length > 0);
 
 if (source.tools.cognium) {
-  source.tools.cognium.label = 'Cognium Conformis';
-  source.tools.cognium.lineage.name = 'Cognium Conformis';
+  source.tools.cognium.label = 'Cognium Autonomous Loop';
+  source.tools.cognium.lineage.name = 'Cognium Autonomous Loop';
 }
 
 const output = path.resolve(outputDirectory);
@@ -64,11 +64,11 @@ function directEnvironment() {
 function conformisEnvironment(tool) {
   const environment = tool.source.environment;
   const match = /^Chromium\s+(.+)$/.exec(environment.browser);
-  assert.ok(match, 'Cognium Conformis browser must include a Chromium version');
+  assert.ok(match, 'Cognium Autonomous Loop browser must include a Chromium version');
   const drivers = tool.source.versions.drivers;
   return {
     os: environment.platform,
-    runtime: `Cognium Conformis browser driver ${drivers.browser}; static-html driver ${drivers['static-html']}`,
+    runtime: `Cognium Autonomous Loop browser driver ${drivers.browser}; static-html driver ${drivers['static-html']}`,
     browser: 'Chromium',
     browser_version: match[1],
     viewport: environment.viewport,
@@ -149,7 +149,7 @@ for (const toolId of source.tool_order) {
       completed_at: tool.run.completed_at,
       repeat: tool.run.repeat,
       tool: {
-        name: toolId === 'cognium' ? 'Cognium Conformis' : tool.label,
+        name: toolId === 'cognium' ? 'Cognium Autonomous Loop' : tool.label,
         version: toolId === 'cognium' ? `git:${conformisRevision}; ${tool.version}` : tool.version,
         engine_family: lineage.engine_family,
         tool_surface: lineage.tool_surface,
