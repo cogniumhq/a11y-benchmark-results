@@ -12,15 +12,15 @@
     "completed_at": "2026-11-24T13:43:24.242Z",
     "repeat": 1,
     "tool": {
-      "name": "Cognium Conformis",
+      "name": "Cognium Autonomous Loop",
       "version": "git:6de5c4e8dbc50b4de671f6760cf571b4dca11eaa; a11y/html@1.9.0 + tech/html-aria@1.4.0",
-      "engine_family": "Conformis a11y/html and tech/html-aria",
+      "engine_family": "Cognium Autonomous Loop a11y/html and tech/html-aria",
       "tool_surface": "site scan with subject-declared entry pages",
       "independence": "independent-engine"
     },
     "environment": {
       "os": "linux/x64",
-      "runtime": "Cognium Conformis browser driver 0.28.5; static-html driver 0.4.2",
+      "runtime": "Cognium Autonomous Loop browser driver 0.28.5; static-html driver 0.4.2",
       "browser": "Chromium",
       "browser_version": "149.0.7827.55",
       "viewport": {

@@ -1,8 +1,8 @@
-# Method: Conformis labelled HTML pages
+# Method: Cognium Autonomous Loop labelled HTML pages
 
 ## Purpose and classification
 
-Maintainer-authored measurement of Cognium Conformis against the public
+Maintainer-authored measurement of Cognium Autonomous Loop against the public
 synthetic corpus. Cognium maintains the corpus and makes the product. This is
 not an independent reproduction, a WCAG conformance claim, a legal opinion or
 a certification.
@@ -14,13 +14,13 @@ authorization header or production capture is in this bundle.
 
 - Corpus commit: `469486a4811c5055de9d2524ede1ca520c2774c8`
 - Corpus manifest: `sha256:a4e01bcd1281bfb1c1951657a815ad2da053e5e233c1d937dd7ed7227c03c9f0`
-- Conformis commit: `26ab6cc85a810f6b0a39d15f1953314dafdb4d03` (short head recorded by the bench: `26ab6cc8`)
+- Cognium Autonomous Loop commit: `26ab6cc85a810f6b0a39d15f1953314dafdb4d03` (short head recorded by the bench: `26ab6cc8`)
 - Packs: `a11y/html@1.6.1 + tech/html-aria@1.3.0 (state exploration depth 2)`
-- Harness: `packs/a11y-html/bench/a11y-benchmark-2026-10` in that Conformis commit
+- Harness: `packs/a11y-html/bench/a11y-benchmark-2026-10` in that Cognium Autonomous Loop commit
 - Explore setting recorded by the bench: `2`
 
 The bench label file in the working tree was regenerated for this corpus pin.
-That pin is the `pin` field of the bench JSON. Checking out the Conformis
+That pin is the `pin` field of the bench JSON. Checking out the Cognium Autonomous Loop
 commit alone still has the previous pin until that label update is committed
 there.
 

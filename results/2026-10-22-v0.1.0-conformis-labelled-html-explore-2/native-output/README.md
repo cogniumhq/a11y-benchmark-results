@@ -1,6 +1,6 @@
 # Native-output disclosure
 
-Raw Conformis bench rows are not redistributed.
+Raw Cognium Autonomous Loop bench rows are not redistributed.
 
 - The source is the JSON written by `npm run bench:a11y-benchmark` in
   `cogniumhq/conformis` at `26ab6cc85a810f6b0a39d15f1953314dafdb4d03`.

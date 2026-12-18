@@ -16,7 +16,7 @@
       "corpus_cases": 234,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:25d5253000df278f4a5fab5b690cee635a01e47a; a11y/html@1.2.1 + tech/html-aria@1.2.1"
         },
         {
@@ -56,7 +56,7 @@
       "corpus_cases": 234,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:6876cf20c7e20d1a90017387c4d82a370f9a91fa; a11y/html@1.2.1 + tech/html-aria@1.2.1"
         },
         {
@@ -107,7 +107,7 @@
       "corpus_cases": 270,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:28f9e14db3a095f3d5983a947f233c99772a2b25; a11y/html@1.2.1 + tech/html-aria@1.2.1"
         },
         {
@@ -158,7 +158,7 @@
       "corpus_cases": 282,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:c315d202b3561213e81f989b98104e172547189f; a11y/html@1.6.0 + tech/html-aria@1.3.0"
         }
       ],
@@ -181,7 +181,7 @@
       "corpus_cases": 270,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:26ab6cc85a810f6b0a39d15f1953314dafdb4d03; a11y/html@1.6.1 + tech/html-aria@1.3.0"
         }
       ],
@@ -204,7 +204,7 @@
       "corpus_cases": 270,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:26ab6cc85a810f6b0a39d15f1953314dafdb4d03; a11y/html@1.6.1 + tech/html-aria@1.3.0 (state exploration depth 2)"
         }
       ],
@@ -227,7 +227,7 @@
       "corpus_cases": 270,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:28f9e14db3a095f3d5983a947f233c99772a2b25; a11y/html@1.2.1 + tech/html-aria@1.2.1"
         },
         {
@@ -274,7 +274,7 @@
       "corpus_cases": 270,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:7fa92329e835146d240ea8bb8d3c420a8e653829; a11y/html@1.6.1 + tech/html-aria@1.3.0"
         }
       ],
@@ -297,7 +297,7 @@
       "corpus_cases": 270,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:d4eb53a29a9dcb526b84a2103d08f4daa31d1bbe; a11y/html@1.8.0 + tech/html-aria@1.4.0"
         }
       ],
@@ -320,7 +320,7 @@
       "corpus_cases": 397,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:6de5c4e8dbc50b4de671f6760cf571b4dca11eaa; a11y/html@1.9.0 + tech/html-aria@1.4.0"
         }
       ],
@@ -343,7 +343,7 @@
       "corpus_cases": 397,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:14791ef12541a18d8faf0de32d715aae75252d82; a11y/html@1.10.0 + tech/html-aria@1.4.1"
         },
         {
@@ -390,7 +390,7 @@
       "corpus_cases": 397,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:14791ef12541a18d8faf0de32d715aae75252d82; a11y/html@1.10.0 + tech/html-aria@1.4.1"
         }
       ],
@@ -413,7 +413,7 @@
       "corpus_cases": 397,
       "tools": [
         {
-          "name": "Cognium Conformis",
+          "name": "Cognium Autonomous Loop",
           "version": "git:926dc6ebeb7f3d31ffd3fe622cce7622ac821ac9; a11y/html@1.10.0 + tech/html-aria@1.5.1"
         }
       ],

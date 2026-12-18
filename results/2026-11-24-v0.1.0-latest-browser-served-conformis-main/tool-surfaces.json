@@ -5,7 +5,7 @@
   "surfaces": [
     {
       "id": "cognium-conformis",
-      "name": "Cognium Conformis",
+      "name": "Cognium Autonomous Loop",
       "vendor": "Cognium",
       "version": "git:6de5c4e8dbc50b4de671f6760cf571b4dca11eaa; a11y/html@1.9.0 + tech/html-aria@1.4.0",
       "surface_type": "site-scanner",
@@ -14,12 +14,12 @@
       "included_in_automated_metrics": true,
       "result_path": "cognium-conformis/result.json",
       "lineage": {
-        "engine_family": "Conformis a11y/html and tech/html-aria",
+        "engine_family": "Cognium Autonomous Loop a11y/html and tech/html-aria",
         "engine_version": "a11y/html@1.9.0 + tech/html-aria@1.4.0",
         "independence": "independent-engine",
         "wrapper_of": null
       },
-      "metric_treatment": "Measured as the Cognium Conformis site-scanner configuration at main over all 214 declared entry pages, zero flows, without the optional axe-core cross-check; browser passes ran in the pinned Playwright image (see method.md).",
+      "metric_treatment": "Measured as the Cognium Autonomous Loop site-scanner configuration at main over all 214 declared entry pages, zero flows, without the optional axe-core cross-check; browser passes ran in the pinned Playwright image (see method.md).",
       "sources": [
         "https://github.com/cogniumhq/conformis"
       ]

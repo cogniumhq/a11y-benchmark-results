@@ -5,7 +5,7 @@
   "surfaces": [
     {
       "id": "cognium-conformis",
-      "name": "Cognium Conformis",
+      "name": "Cognium Autonomous Loop",
       "vendor": "Cognium",
       "version": "git:26ab6cc85a810f6b0a39d15f1953314dafdb4d03; a11y/html@1.6.1 + tech/html-aria@1.3.0",
       "surface_type": "site-scanner",
@@ -14,7 +14,7 @@
       "included_in_automated_metrics": true,
       "result_path": "cognium-conformis/result.json",
       "lineage": {
-        "engine_family": "Conformis a11y/html and tech/html-aria",
+        "engine_family": "Cognium Autonomous Loop a11y/html and tech/html-aria",
         "engine_version": "a11y/html@1.6.1 + tech/html-aria@1.3.0",
         "independence": "independent-engine",
         "wrapper_of": null

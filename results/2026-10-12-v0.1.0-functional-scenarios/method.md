@@ -17,7 +17,7 @@ or local path is published.
 - Corpus commit: `0105c659d9fe7e85119c190910b2c53985f83374`
 - `corpus-manifest.json`:
   `sha256:1f6e6c0cd962689937c5ca44f4450997ec12b15506e93f1b2e69cdce7835b923`
-- Cognium Conformis commit:
+- Cognium Autonomous Loop commit:
   `25d5253000df278f4a5fab5b690cee635a01e47a`
 - Latest `main` verified after the run:
   `0a8e5278c2251838976da830a9ea34defad801d5`. The only change from the run
@@ -70,7 +70,7 @@ npm test
 
 ## Product configurations
 
-### Cognium Conformis
+### Cognium Autonomous Loop
 
 - Packs: `a11y/html@1.2.1`, `tech/html-aria@1.2.1`
 - Drivers: `browser@0.9.6`, `static-html@0.2.3`
@@ -79,7 +79,7 @@ npm test
   pages; zero capture misses, run errors or records outside the proofgraph
 - Browser: Chromium `149.0.7827.0`, Linux/arm64, 1280×900
 
-Five Cognium Conformis controls explicitly did not run because the subject did
+Five Cognium Autonomous Loop controls explicitly did not run because the subject did
 not declare the named flows those controls consume. Those gaps remain in the
 native report and are not converted into passes. The public 36-case projection
 credits only findings mapped to each pair's declared criterion.
@@ -139,13 +139,13 @@ credits only findings mapped to each pair's declared criterion.
   independent detection vote
 
 The direct adapters used Playwright `1.61.1`, intentionally aligned with the
-Cognium Conformis browser driver's pinned Playwright generation. The latest
+Cognium Autonomous Loop browser driver's pinned Playwright generation. The latest
 standalone Playwright package was not substituted because that would change the
 browser runtime for only one side of the comparison.
 
 ## State, mapping and scoring
 
-Cognium Conformis evaluated suite-declared page or flow states. The four direct
+Cognium Autonomous Loop evaluated suite-declared page or flow states. The four direct
 third-party adapters evaluated the default page-load state. A completed default
 page load is recorded as reached; absence of a mapped target finding remains
 `target_observability: unknown`.
@@ -162,7 +162,7 @@ severity, confidence, review-needed items or conformance into one score.
 
 ## Environment and repeat limits
 
-Cognium Conformis ran on Linux/arm64 with Chromium `149.0.7827.0`; the four
+Cognium Autonomous Loop ran on Linux/arm64 with Chromium `149.0.7827.0`; the four
 direct adapters ran on macOS/arm64 with Chromium `149.0.7827.55`. All used a
 1280×900 viewport and the same corpus bytes. Because the OS and browser patch
 versions differ, this is not a perfectly environment-controlled trial.

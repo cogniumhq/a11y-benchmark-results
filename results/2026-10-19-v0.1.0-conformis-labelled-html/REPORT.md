@@ -1,8 +1,8 @@
-# Accessibility benchmark: Cognium Conformis labelled HTML pages
+# Accessibility benchmark: Cognium Autonomous Loop labelled HTML pages
 
 Published run date: 2026-10-19 (America/Los_Angeles).
 
-Classification: **maintainer-authored**. Cognium maintains this corpus and makes Conformis, so this bundle is not an independent reproduction.
+Classification: **maintainer-authored**. Cognium maintains this corpus and makes Cognium Autonomous Loop, so this bundle is not an independent reproduction.
 
 This is a single-run, finite-corpus detection result for one product. It is not WCAG certification, legal advice, a universal product ranking, a performance benchmark or a guarantee about production websites. It does not replace the 2026-10-13 multi-product bundles: those pin an earlier corpus revision and earlier pack versions.
 
@@ -10,13 +10,13 @@ This is a single-run, finite-corpus detection result for one product. It is not 
 
 - Corpus: `cogniumhq/a11y-benchmark@v0.1.0` (`94ef3f918e80a2bbc5f586271a55f9439c9fa637`).
 - Corpus manifest: `sha256:e47c343fbe2b73049756ef566d0fa7e32e0ae90d28e214b45efaf20d3ac8edfe`.
-- Conformis commit: `c315d202b3561213e81f989b98104e172547189f`. The executed commit is detached and is not claimed to equal origin/main. The bench label pin was updated locally to this corpus revision; that pin is recorded in this bundle rather than as a Conformis commit.
+- Cognium Autonomous Loop commit: `c315d202b3561213e81f989b98104e172547189f`. The executed commit is detached and is not claimed to equal origin/main. The bench label pin was updated locally to this corpus revision; that pin is recorded in this bundle rather than as a Cognium Autonomous Loop commit.
 - Packs: `a11y/html@1.6.0 + tech/html-aria@1.3.0`.
 - Bench harness: `cogniumhq/conformis` `packs/a11y-html/bench/a11y-benchmark-2026-10`.
 - Executed lane: 234/282 corpus cases (48 not in this denominator).
 - Human and assistive-technology protocols executed: 0/8.
 
-The lane is every corpus case whose page the Conformis bench labelled `should-report` or `must-not-report` and which declares at least one WCAG criterion. `should-report` is a known defect. `must-not-report` is a corrected control. Pages the bench itself classifies as `cannot-tell` or journey-level `other` were run, and their counts are below, but they are not in the recall denominator: a cannot-tell page has no automated pass/fail, and a journey-level broken step says the defect is not on that page alone.
+The lane is every corpus case whose page the Cognium Autonomous Loop bench labelled `should-report` or `must-not-report` and which declares at least one WCAG criterion. `should-report` is a known defect. `must-not-report` is a corrected control. Pages the bench itself classifies as `cannot-tell` or journey-level `other` were run, and their counts are below, but they are not in the recall denominator: a cannot-tell page has no automated pass/fail, and a journey-level broken step says the defect is not on that page alone.
 
 | Bench class | Pages run | In this denominator |
 |---|---:|---|
@@ -35,13 +35,13 @@ Corpus cases with no bench row: 20. Bench rows that are not corpus cases: 57. In
 | Corrected controls target-clean | 120/121 (99%) |
 | Completed / errors | 234/234 completed, 0 errors |
 
-“Target-clean” means only that Conformis did not report the corrected control's declared criterion. It does not establish conformance. `cannot-tell` is preserved when no mapped finding exists. It is never converted into pass.
+“Target-clean” means only that Cognium Autonomous Loop did not report the corrected control's declared criterion. It does not establish conformance. `cannot-tell` is preserved when no mapped finding exists. It is never converted into pass.
 
 The bench's own score, which drops cannot-tell and journey-level pages before counting, is a different denominator. Use the fractions in this section when comparing with other bundles in this repository. The bench totals above are the product's own classification, not a second recall figure.
 
 ## Comparison with 2026-10-13-v0.1.0-latest-browser-served
 
-Cases published on 2026-10-13 whose assertion (case id, min_criteria, must_not_report) is unchanged at corpus 94ef3f91 and which this Conformis run also executed. Other products were not re-run; their cells are the 2026-10-13 measurements on this same case set. Nu Html Checker stays in its specialized markup lane and is not given a WCAG criterion score.
+Cases published on 2026-10-13 whose assertion (case id, min_criteria, must_not_report) is unchanged at corpus 94ef3f91 and which this Cognium Autonomous Loop run also executed. Other products were not re-run; their cells are the 2026-10-13 measurements on this same case set. Nu Html Checker stays in its specialized markup lane and is not given a WCAG criterion score.
 
 Shared set: 196 cases (95 known-defect pages, 152 declared criteria, 101 corrected controls).
 8 cases changed assertion and are excluded: `media-captions_unlabelled_track`, `scenario-forced_colors`, `scenario-dragging_required`, `scenario-safe_dragging_required`, `surface-email_contrast_darkmode`, `surface-safe_email_contrast_darkmode`, `flash-three_flashes_exactly`, `flash-safe_three_flashes_exactly`.
@@ -49,8 +49,8 @@ Shared set: 196 cases (95 known-defect pages, 152 declared criteria, 101 correct
 
 | Tool | Known-defect criteria detected | Corrected controls target-clean | Known-defect pages |
 |---|---:|---:|---:|
-| Cognium Conformis (this run) | 79/152 (52%) | 100/101 (99%) | 58/95 (61%) |
-| Cognium Conformis (2026-10-13) | 70/152 (46%) | 101/101 (100%) | 46/95 (48%) |
+| Cognium Autonomous Loop (this run) | 79/152 (52%) | 100/101 (99%) | 58/95 (61%) |
+| Cognium Autonomous Loop (2026-10-13) | 70/152 (46%) | 101/101 (100%) | 46/95 (48%) |
 | axe-core (2026-10-13) | 15/152 (10%) | 101/101 (100%) | 15/95 (16%) |
 | Pa11y / HTML_CodeSniffer (2026-10-13) | 11/152 (7%) | 100/101 (99%) | 11/95 (12%) |
 | IBM Equal Access (2026-10-13) | 31/152 (20%) | 101/101 (100%) | 30/95 (32%) |
@@ -60,7 +60,7 @@ Shared set: 196 cases (95 known-defect pages, 152 declared criteria, 101 correct
 
 Nu Html Checker is omitted. It is a markup validator, and the October bundle does not give it a WCAG criterion score.
 
-Declared criteria matched by an October product and missed by this run: `capture-client_mounted` 4.1.2 (Cognium Conformis, IBM Equal Access, QualWeb); `delivery-client_js` 1.1.1 (Cognium Conformis, axe-core, Pa11y / HTML_CodeSniffer, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `delivery-client_js_delayed` 1.1.1 (Cognium Conformis, axe-core, Pa11y / HTML_CodeSniffer, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `delivery-shadow_dom_open` 1.1.1 (Cognium Conformis, axe-core, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `delivery-web_component` 1.1.1 (Cognium Conformis, axe-core, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `delivery-progressive_enhancement` 1.1.1 (Cognium Conformis, axe-core, Pa11y / HTML_CodeSniffer, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `scenario-touch_targets` 2.5.5 (Siteimprove Alfa).
+Declared criteria matched by an October product and missed by this run: `capture-client_mounted` 4.1.2 (Cognium Autonomous Loop, IBM Equal Access, QualWeb); `delivery-client_js` 1.1.1 (Cognium Autonomous Loop, axe-core, Pa11y / HTML_CodeSniffer, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `delivery-client_js_delayed` 1.1.1 (Cognium Autonomous Loop, axe-core, Pa11y / HTML_CodeSniffer, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `delivery-shadow_dom_open` 1.1.1 (Cognium Autonomous Loop, axe-core, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `delivery-web_component` 1.1.1 (Cognium Autonomous Loop, axe-core, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `delivery-progressive_enhancement` 1.1.1 (Cognium Autonomous Loop, axe-core, Pa11y / HTML_CodeSniffer, IBM Equal Access, Lighthouse accessibility, Siteimprove Alfa, QualWeb); `scenario-touch_targets` 2.5.5 (Siteimprove Alfa).
 
 Corrected controls where this run mapped a declared criterion: `scenario-safe_motion_actuation`.
 
@@ -74,13 +74,13 @@ Corrected controls where this run mapped a declared criterion: `scenario-safe_mo
 
 | Tool | Version/build | Engine family | Independence | Interface |
 |---|---|---|---|---|
-| Cognium Conformis | git:c315d202b3561213e81f989b98104e172547189f; a11y/html@1.6.0 + tech/html-aria@1.3.0 | Conformis a11y/html and tech/html-aria | independent-engine | one corpus page per run, no declared flows |
+| Cognium Autonomous Loop | git:c315d202b3561213e81f989b98104e172547189f; a11y/html@1.6.0 + tech/html-aria@1.3.0 | Cognium Autonomous Loop a11y/html and tech/html-aria | independent-engine | one corpus page per run, no declared flows |
 
 ## Product surface inventory
 
 | Product surface | Version | Lane | Engine lineage | Status in this bundle | Metric treatment |
 |---|---|---|---|---|---|
-| Cognium Conformis | git:c315d202b3561213e81f989b98104e172547189f; a11y/html@1.6.0 + tech/html-aria@1.3.0 | automated | Conformis a11y/html and tech/html-aria a11y/html@1.6.0 + tech/html-aria@1.3.0; independent-engine | executed | Measured as one labelled HTML page per run. No declared flows and no corpus state-driver execution. |
+| Cognium Autonomous Loop | git:c315d202b3561213e81f989b98104e172547189f; a11y/html@1.6.0 + tech/html-aria@1.3.0 | automated | Cognium Autonomous Loop a11y/html and tech/html-aria a11y/html@1.6.0 + tech/html-aria@1.3.0; independent-engine | executed | Measured as one labelled HTML page per run. No declared flows and no corpus state-driver execution. |
 | axe DevTools - Web Accessibility Testing | 4.138.0 | automated-and-guided | axe-core (version not established); derived-surface of axe-core | not-executed | Inventoried from the 2026-10-13 bundle and not re-executed. Not an independent engine vote. |
 | Accessibility Insights for Web | 2.49.0 | automated-assisted-and-manual | axe-core 4.11.3; derived-surface of axe-core | not-executed | Protocol-ready and not executed. FastPass automated checks would be an axe-derived surface, not a new engine. |
 
@@ -88,13 +88,13 @@ Corrected controls where this run mapped a declared criterion: `scenario-safe_mo
 
 | Tool | OS | Runtime | Browser | Viewport | Run window (UTC) |
 |---|---|---|---|---|---|
-| Cognium Conformis | linux/arm64 | Node.js v24.17.0 | Chromium 149.0.7827.0 | 1280×900 | 2026-10-19T17:41:37.696Z – 2026-10-19T18:50:37.749Z |
+| Cognium Autonomous Loop | linux/arm64 | Node.js v24.17.0 | Chromium 149.0.7827.0 | 1280×900 | 2026-10-19T17:41:37.696Z – 2026-10-19T18:50:37.749Z |
 
 ## Case matrix
 
 Legend: `T` declared target criterion detected; `o` another automated finding only; `.` no automated finding; `E` execution error.
 
-| Case | Expected | Cognium Conformis |
+| Case | Expected | Cognium Autonomous Loop |
 |---|---|---:|
 | `aaa-abbreviations` | known defect | . |
 | `aaa-accessible_auth_enhanced` | known defect | T |
@@ -333,7 +333,7 @@ Legend: `T` declared target criterion detected; `o` another automated finding on
 
 ## Shared gaps
 
-Conformis did not map the declared criterion on 52 known-defect cases: `aaa-abbreviations`, `aaa-concurrent_input`, `aaa-error_prevention_all`, `aaa-focus_appearance`, `aaa-help`, `aaa-identify_purpose`, `aaa-location`, `aaa-no_timing`, `aaa-re_authenticating`, `aaa-section_headings`, `color-disabled_state`, `color-error_color_only`, `color-selection_color_only`, `color-status_color_only`, `delivery-shadow_dom_closed`, `flash-animation_from_interaction`, `media-alert_by_sound_only`, `media-audio_no_transcript`, `media-live_no_captions`, `media-video_no_captions`, `patterns-alert`, `patterns-breadcrumb`, `patterns-form-errors`, `patterns-media-captions`, `patterns-table`, `patterns-tooltip`, `scenario-async_validation`, `scenario-change_on_input`, `scenario-disabled_state`, `scenario-dragging_required`, `scenario-error_suggestion`, `scenario-forced_colors`, `scenario-icon_button_contrast`, `scenario-infinite_scroll`, `scenario-keyboard_trap`, `scenario-live_chat`, `scenario-overlay_focus_trap`, `scenario-swipe_required`, `state-busy`, `state-corrected`, `state-empty`, `state-error`, `state-invalid`, `state-loading`, `state-offline`, `state-permission-denied`, `state-submitted`, `static-ambiguous_link_purpose`, `static-input_purpose_missing`, `static-vague_heading_and_label`, `surface-email_contrast_darkmode`, `surface-epub_no_metadata`.
+Cognium Autonomous Loop did not map the declared criterion on 52 known-defect cases: `aaa-abbreviations`, `aaa-concurrent_input`, `aaa-error_prevention_all`, `aaa-focus_appearance`, `aaa-help`, `aaa-identify_purpose`, `aaa-location`, `aaa-no_timing`, `aaa-re_authenticating`, `aaa-section_headings`, `color-disabled_state`, `color-error_color_only`, `color-selection_color_only`, `color-status_color_only`, `delivery-shadow_dom_closed`, `flash-animation_from_interaction`, `media-alert_by_sound_only`, `media-audio_no_transcript`, `media-live_no_captions`, `media-video_no_captions`, `patterns-alert`, `patterns-breadcrumb`, `patterns-form-errors`, `patterns-media-captions`, `patterns-table`, `patterns-tooltip`, `scenario-async_validation`, `scenario-change_on_input`, `scenario-disabled_state`, `scenario-dragging_required`, `scenario-error_suggestion`, `scenario-forced_colors`, `scenario-icon_button_contrast`, `scenario-infinite_scroll`, `scenario-keyboard_trap`, `scenario-live_chat`, `scenario-overlay_focus_trap`, `scenario-swipe_required`, `state-busy`, `state-corrected`, `state-empty`, `state-error`, `state-invalid`, `state-loading`, `state-offline`, `state-permission-denied`, `state-submitted`, `static-ambiguous_link_purpose`, `static-input_purpose_missing`, `static-vague_heading_and_label`, `surface-email_contrast_darkmode`, `surface-epub_no_metadata`.
 
 These misses are not evidence that the fixtures pass. Some require interaction, a state the bench did not drive, visual judgment, comprehension or a person using assistive technology.
 
@@ -342,7 +342,7 @@ These misses are not evidence that the fixtures pass. Some require interaction, 
 - One repetition. This bundle does not estimate run-to-run variance.
 - Native output is a SHA-256 digest of each bench row. The raw row is not redistributed.
 - Criterion credit requires an explicit control-to-WCAG mapping from the pack's own `supports` list. A deviation under another criterion receives no target credit.
-- `examined_count` is null. Conformis counts controls, not elements examined.
+- `examined_count` is null. Cognium Autonomous Loop counts controls, not elements examined.
 - Durations are diagnostic only and are not a speed ranking.
 - Corrections must publish a new immutable revision and retain this bundle.
 

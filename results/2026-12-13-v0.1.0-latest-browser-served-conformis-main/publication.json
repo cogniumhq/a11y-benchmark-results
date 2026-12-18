@@ -26,13 +26,13 @@
   },
   "rerun": {
     "kind": "current-product",
-    "title": "Accessibility benchmark: Cognium Conformis at main on the latest browser-served lane",
+    "title": "Accessibility benchmark: Cognium Autonomous Loop at main on the latest browser-served lane",
     "baseline": "2026-11-29-v0.1.0-latest-browser-served-conformis-main",
-    "baseline_label": "Conformis 14791ef1",
+    "baseline_label": "Cognium Autonomous Loop 14791ef1",
     "baseline_tools": {
       "cognium": "cognium"
     },
-    "purpose": "This bundle runs Cognium Conformis at `main` (`926dc6eb`) on the same 214-page case list, in the same order, as `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, at the **same corpus revision `30e5f3ea`** and in the same lane (`latest-browser-served`, exploration depth 0). The headline figure is **76/107 known-defect cases target-detected, 107/183 declared criteria matched and 107/107 corrected controls target-clean, zero errors, at corpus revision `30e5f3ea`**. Corpus, manifest, case list and lane are unchanged from the baseline, so this comparison is like for like and the difference between the columns is the product's. The week went up by one case net: two known-defect cases gained, one lost, and the one open false positive closed. No other product was run.",
+    "purpose": "This bundle runs Cognium Autonomous Loop at `main` (`926dc6eb`) on the same 214-page case list, in the same order, as `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, at the **same corpus revision `30e5f3ea`** and in the same lane (`latest-browser-served`, exploration depth 0). The headline figure is **76/107 known-defect cases target-detected, 107/183 declared criteria matched and 107/107 corrected controls target-clean, zero errors, at corpus revision `30e5f3ea`**. Corpus, manifest, case list and lane are unchanged from the baseline, so this comparison is like for like and the difference between the columns is the product's. The week went up by one case net: two known-defect cases gained, one lost, and the one open false positive closed. No other product was run.",
     "runner": {
       "repository": "cogniumhq/a11y-benchmark",
       "path": "comparison",
@@ -47,7 +47,7 @@
       "note": "The reference scorer of this run's corpus revision (`check/score.mjs` at `30e5f3ea`, policy `cognium-a11y-scoring/1.1.0`, `--strict`) applied to this bundle's `result.json`. The same scorer at the same revision and policy applied to the baseline bundle's `result.json` gives 104/262 (39.7%), 104/183 (56.8%) and 2/278 (0.7%), as that bundle published; the corpus revision and policy are the same, so these two rows are comparable.",
       "rows": [
         {
-          "tool": "Cognium Conformis",
+          "tool": "Cognium Autonomous Loop",
           "recall": "107/262 (40.8%)",
           "attempted": "107/183 (58.5%)",
           "false_positives": "0/278 (0.0%)"
@@ -57,7 +57,7 @@
     "uncommitted_inputs": [],
     "environment_differences": [
       "None in the corpus: the revision (`30e5f3ea`), manifest, 214-page case list and order are the baseline's.",
-      "Conformis at `926dc6eb` uses browser driver 0.34.4 and static-html driver 0.4.18 (0.31.0 and 0.4.8 at `14791ef1`), and packs `a11y/html@1.10.0` and `tech/html-aria@1.5.1` (`1.10.0` and `1.4.1` at `14791ef1`). The `a11y/html` version number did not move, but its controls did: the pack version is a release label and the commit is the pin.",
+      "Cognium Autonomous Loop at `926dc6eb` uses browser driver 0.34.4 and static-html driver 0.4.18 (0.31.0 and 0.4.8 at `14791ef1`), and packs `a11y/html@1.10.0` and `tech/html-aria@1.5.1` (`1.10.0` and `1.4.1` at `14791ef1`). The `a11y/html` version number did not move, but its controls did: the pack version is a release label and the commit is the pin.",
       "The comparison runner is `comparison/` at `e02d82ee` (a11y-benchmark#124), the revision the workflow pins, where the baseline used `7967b973` (a11y-benchmark#99). The two commits in between add a separate depth-1 exploration lane (#124) and make `gaps.mjs` stop reporting checks that did not run (#114); the default lane's classification and scoring are unchanged, and re-scoring the baseline's export with `e02d82ee` reproduces its published 75/107, 104/183 and 106/107.",
       "The scan ran unattended as the scheduled nightly `a11y-bench` workflow run (cogniumhq/conformis run 49135058041) on a self-hosted Linux x86_64 runner, in the same pinned Playwright image and with the same Chromium 149.0.7827.55 and 1280x900 viewport as the baseline. The baseline was a manual dispatch of the same workflow.",
       "The comparison snapshot in this bundle was assembled afterwards from that run's artifact, on linux/x64 with Node.js v20.20.2. That step re-reads and re-scores the sanitized export; it performs no measurement. `comparison.json`'s top-level `environment` block records that assembly host, while the measurement environment is `tools.cognium.source.environment`.",

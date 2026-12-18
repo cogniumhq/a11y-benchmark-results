@@ -19,7 +19,7 @@ or local path is published.
 - Corpus commit: `0105c659d9fe7e85119c190910b2c53985f83374`
 - `corpus-manifest.json`:
   `sha256:1f6e6c0cd962689937c5ca44f4450997ec12b15506e93f1b2e69cdce7835b923`
-- Cognium Conformis commit:
+- Cognium Autonomous Loop commit:
   `6876cf20c7e20d1a90017387c4d82a370f9a91fa`
 - Comparison harness commit:
   `588b27e2d79741592b0acf37e01ff04dcd4a98d3`
@@ -68,7 +68,7 @@ npm test
 
 ## Product configurations
 
-### Cognium Conformis
+### Cognium Autonomous Loop
 
 - Packs: `a11y/html@1.2.1`, `tech/html-aria@1.2.1`
 - Drivers: `browser@0.9.11`, `static-html@0.2.3`
@@ -77,7 +77,7 @@ npm test
   pages; zero capture misses, run errors or records outside the proofgraph
 - Browser: Chromium `149.0.7827.0`, Linux/arm64, 1280×900
 
-Five Cognium Conformis controls explicitly did not run because the subject did
+Five Cognium Autonomous Loop controls explicitly did not run because the subject did
 not declare the named flows those controls consume. Those gaps remain in the
 native report and are not converted into passes. The public 36-case projection
 credits only findings mapped to each pair's declared criterion.
@@ -112,7 +112,7 @@ Accessibility Insights guided/manual lanes remain protocol-ready; see
 
 ## State, mapping and scoring
 
-Cognium Conformis evaluated suite-declared page or flow states. The direct
+Cognium Autonomous Loop evaluated suite-declared page or flow states. The direct
 third-party adapters evaluated the default page-load state. A completed default
 page load is recorded as reached; absence of a mapped target finding remains
 `target_observability: unknown`.
@@ -130,7 +130,7 @@ criterion detections.
 
 ## Environment, repeat and dependency limits
 
-Cognium Conformis ran on Linux/arm64 with Chromium `149.0.7827.0`; the seven
+Cognium Autonomous Loop ran on Linux/arm64 with Chromium `149.0.7827.0`; the seven
 direct adapters ran on macOS/arm64 with Chromium `149.0.7827.55`. All used a
 1280×900 viewport and the same corpus bytes. Because the OS and browser patch
 versions differ, this is not a perfectly environment-controlled trial.

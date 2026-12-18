@@ -17,7 +17,7 @@
   },
   "tools": {
     "cognium": {
-      "name": "Cognium Conformis",
+      "name": "Cognium Autonomous Loop",
       "version": "git:6de5c4e8dbc50b4de671f6760cf571b4dca11eaa; a11y/html@1.9.0 + tech/html-aria@1.4.0",
       "metric_family": "criterion-mapped automated detection",
       "cases": 214,

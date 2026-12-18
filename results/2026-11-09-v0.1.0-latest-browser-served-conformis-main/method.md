@@ -1,12 +1,12 @@
-# Method: Cognium Conformis at main on the latest browser-served lane
+# Method: Cognium Autonomous Loop at main on the latest browser-served lane
 
 ## Purpose and classification
 
-This maintainer-authored bundle runs Cognium Conformis as it stood on `main`
+This maintainer-authored bundle runs Cognium Autonomous Loop as it stood on `main`
 on 2026-11-09 over the same 214 pages, corpus revision and subject declaration
 as `2026-11-02-rerun-v0.1.0-latest-browser-served-conformis-main`. The product
 revision, pack versions, browser build and container execution differ from that
-run. Cognium maintains the corpus and makes Conformis, so this is not an
+run. Cognium maintains the corpus and makes Cognium Autonomous Loop, so this is not an
 independent measurement. It is not a WCAG conformance assessment, legal
 opinion, product certification or universal ranking.
 
@@ -23,7 +23,7 @@ Only public synthetic inputs were used.
   `comparison/suites/latest-browser-served.json`, subject
   `comparison/cognium/latest-browser-served-subject.yaml` (214 entry pages, no
   flows).
-- Cognium Conformis: `cogniumhq/conformis@d4eb53a29a9dcb526b84a2103d08f4daa31d1bbe`
+- Cognium Autonomous Loop: `cogniumhq/conformis@d4eb53a29a9dcb526b84a2103d08f4daa31d1bbe`
   (`main` on 2026-11-09): `a11y/html@1.8.0`, `tech/html-aria@1.4.0`, browser
   driver `0.28.1`, static-html driver `0.4.1`. These are workspace versions
   at that commit; the commit is the pin. The repository is private.
@@ -44,7 +44,7 @@ node comparison/run.mjs --fixture-root <corpus> --out out/cognium \
 ```
 
 `--explore`, `--bench-run` and `--axe-cross-check` were not passed. axe-core
-did not run inside Conformis, and the inventory probe did not click.
+did not run inside Cognium Autonomous Loop, and the inventory probe did not click.
 
 ## Environment
 

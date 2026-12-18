@@ -1,4 +1,4 @@
-// Turn a Conformis `bench:a11y-benchmark` JSON file into one publication bundle.
+// Turn a Cognium Autonomous Loop `bench:a11y-benchmark` JSON file into one publication bundle.
 //
 //   node scripts/import-conformis-bench.mjs \
 //     --bench bench.json \
@@ -8,7 +8,7 @@
 //     --runtime 'Node.js v25.9.0' \
 //     --id 2026-10-19-v0.1.0-conformis-labelled-html
 //
-// The bench file is native output. This script does not run Conformis. It maps
+// The bench file is native output. This script does not run Cognium Autonomous Loop. It maps
 // labelled HTML pages onto corpus cases and refuses to call a missing finding
 // a pass. Pages the bench classifies as cannot-tell or journey-level stay out
 // of the recall denominator.
@@ -201,7 +201,7 @@ const comparison = {
   generated: bench.date,
   suite: {
     name: 'conformis-labelled-html',
-    description: 'Corpus cases whose Conformis bench label is should-report or must-not-report. Cannot-tell and journey-level pages were run and are excluded from this denominator.',
+    description: 'Corpus cases whose Cognium Autonomous Loop bench label is should-report or must-not-report. Cannot-tell and journey-level pages were run and are excluded from this denominator.',
     has_scenario_traceability: false,
   },
   corpus: {
@@ -240,7 +240,7 @@ const comparison = {
   })),
   tools: {
     cognium: {
-      label: 'Cognium Conformis',
+      label: 'Cognium Autonomous Loop',
       version: toolVersion,
       source: {
         kind: 'conformis-bench-import',
@@ -257,8 +257,8 @@ const comparison = {
       },
       run: { started_at: startedAt, completed_at: completedAt, repeat: 1 },
       lineage: {
-        name: 'Cognium Conformis',
-        engine_family: 'Conformis a11y/html and tech/html-aria',
+        name: 'Cognium Autonomous Loop',
+        engine_family: 'Cognium Autonomous Loop a11y/html and tech/html-aria',
         tool_surface: 'one corpus page per run, no declared flows',
         independence: 'independent-engine',
         metric_family: 'criterion-mapped automated detection',
@@ -284,9 +284,9 @@ const result = {
     completed_at: completedAt,
     repeat: 1,
     tool: {
-      name: 'Cognium Conformis',
+      name: 'Cognium Autonomous Loop',
       version: `git:${conformisRevision}; ${toolVersion}`,
-      engine_family: 'Conformis a11y/html and tech/html-aria',
+      engine_family: 'Cognium Autonomous Loop a11y/html and tech/html-aria',
       tool_surface: 'one corpus page per run, no declared flows',
       independence: 'independent-engine',
     },
@@ -348,7 +348,7 @@ const result = {
             type: 'digest',
             digest: row.source_output_sha256,
             note: matched
-              ? 'SHA-256 digest of the Conformis bench row used for this mapped finding.'
+              ? 'SHA-256 digest of the Cognium Autonomous Loop bench row used for this mapped finding.'
               : 'No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass.',
           }],
         };
@@ -375,7 +375,7 @@ const publication = {
     repository: 'cogniumhq/conformis',
     revision: conformisRevision,
     latest_main_verified: null,
-    latest_main_difference: 'The executed commit is detached and is not claimed to equal origin/main. The bench label pin was updated locally to this corpus revision; that pin is recorded in this bundle rather than as a Conformis commit.',
+    latest_main_difference: 'The executed commit is detached and is not claimed to equal origin/main. The bench label pin was updated locally to this corpus revision; that pin is recorded in this bundle rather than as a Cognium Autonomous Loop commit.',
   },
   contact: {
     issues: 'https://github.com/cogniumhq/a11y-benchmark-results/issues',
@@ -398,7 +398,7 @@ writeJson(path.join(bundle, 'tool-surfaces.json'), {
   surfaces: [
     {
       id: 'cognium-conformis',
-      name: 'Cognium Conformis',
+      name: 'Cognium Autonomous Loop',
       vendor: 'Cognium',
       version: toolVersionFull,
       surface_type: 'site-scanner',
@@ -407,7 +407,7 @@ writeJson(path.join(bundle, 'tool-surfaces.json'), {
       included_in_automated_metrics: true,
       result_path: 'cognium-conformis/result.json',
       lineage: {
-        engine_family: 'Conformis a11y/html and tech/html-aria',
+        engine_family: 'Cognium Autonomous Loop a11y/html and tech/html-aria',
         engine_version: toolVersion,
         independence: 'independent-engine',
         wrapper_of: null,
@@ -520,7 +520,7 @@ than the pinned public synthetic corpus.
 
 fs.writeFileSync(path.join(bundle, 'native-output/README.md'), `# Native-output disclosure
 
-Raw Conformis bench rows are not redistributed.
+Raw Cognium Autonomous Loop bench rows are not redistributed.
 
 - The source is the JSON written by \`npm run bench:a11y-benchmark\` in
   \`cogniumhq/conformis\` at \`${conformisRevision}\`.
@@ -532,11 +532,11 @@ Raw Conformis bench rows are not redistributed.
 - Corrections publish a new bundle. They do not replace these digests.
 `);
 
-fs.writeFileSync(path.join(bundle, 'method.md'), `# Method: Conformis labelled HTML pages
+fs.writeFileSync(path.join(bundle, 'method.md'), `# Method: Cognium Autonomous Loop labelled HTML pages
 
 ## Purpose and classification
 
-Maintainer-authored measurement of Cognium Conformis against the public
+Maintainer-authored measurement of Cognium Autonomous Loop against the public
 synthetic corpus. Cognium maintains the corpus and makes the product. This is
 not an independent reproduction, a WCAG conformance claim, a legal opinion or
 a certification.
@@ -548,13 +548,13 @@ authorization header or production capture is in this bundle.
 
 - Corpus commit: \`${bench.pin}\`
 - Corpus manifest: \`${manifestSha}\`
-- Conformis commit: \`${conformisRevision}\` (short head recorded by the bench: \`${bench['conformis-head']}\`)
+- Cognium Autonomous Loop commit: \`${conformisRevision}\` (short head recorded by the bench: \`${bench['conformis-head']}\`)
 - Packs: \`${toolVersion}\`
-- Harness: \`packs/a11y-html/bench/a11y-benchmark-2026-10\` in that Conformis commit
+- Harness: \`packs/a11y-html/bench/a11y-benchmark-2026-10\` in that Cognium Autonomous Loop commit
 - Explore setting recorded by the bench: \`${JSON.stringify(bench.explore ?? false)}\`
 
 The bench label file in the working tree was regenerated for this corpus pin.
-That pin is the \`pin\` field of the bench JSON. Checking out the Conformis
+That pin is the \`pin\` field of the bench JSON. Checking out the Cognium Autonomous Loop
 commit alone still has the previous pin until that label update is committed
 there.
 

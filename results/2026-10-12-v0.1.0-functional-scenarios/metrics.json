@@ -17,7 +17,7 @@
   },
   "tools": {
     "cognium": {
-      "name": "Cognium Conformis",
+      "name": "Cognium Autonomous Loop",
       "version": "git:25d5253000df278f4a5fab5b690cee635a01e47a; a11y/html@1.2.1 + tech/html-aria@1.2.1",
       "cases": 36,
       "completed": 36,

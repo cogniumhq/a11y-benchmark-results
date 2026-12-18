@@ -31,7 +31,7 @@
   "entries": [
     {
       "id": "cognium-conformis",
-      "name": "Cognium Conformis",
+      "name": "Cognium Autonomous Loop",
       "provider": "Cognium",
       "category": "web-automated",
       "surface": "site-scanner",
@@ -39,7 +39,7 @@
         "web"
       ],
       "access": "commercial",
-      "engine_family": "Conformis a11y/html and tech/html-aria",
+      "engine_family": "Cognium Autonomous Loop a11y/html and tech/html-aria",
       "independence": "independent-engine",
       "wrapper_of": null,
       "metric_family": "criterion-isolated automated detection",

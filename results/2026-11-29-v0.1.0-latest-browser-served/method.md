@@ -6,15 +6,15 @@ This maintainer-authored bundle measures seven criterion-mapped product
 configurations over the same 214 corpus pages, **all at one corpus revision,
 `30e5f3ea`**. It is the first seven-way comparison at that revision: the
 2026-11-02 seven-way bundle is pinned at `469486a4`, and the three bundles
-published since measure Cognium Conformis alone.
+published since measure Cognium Autonomous Loop alone.
 
 Its question is narrower than "which tool is best". The corpus moved between
-`469486a4` and `30e5f3ea`, and over that move Cognium Conformis is the one
+`469486a4` and `30e5f3ea`, and over that move Cognium Autonomous Loop is the one
 product that was re-measured. Nobody could therefore say how much of its change
 was the product and how much was a corpus that had become easier or harder. This
 bundle answers that by measuring the other six over the same move.
 
-Cognium maintains the corpus and makes Cognium Conformis, and the same
+Cognium maintains the corpus and makes Cognium Autonomous Loop, and the same
 maintainers made this run, so it is not an independent reproduction. It is not a
 WCAG conformance assessment, legal opinion, product certification or universal
 ranking.
@@ -38,7 +38,7 @@ information or local path is published.
   assertions**. The same file at `469486a4` classified them as 110 and 104, with
   189 declared assertions: the pages and their order are identical and only the
   corpus's declarations moved.
-- Cognium Conformis: `cogniumhq/conformis@14791ef12541a18d8faf0de32d715aae75252d82`,
+- Cognium Autonomous Loop: `cogniumhq/conformis@14791ef12541a18d8faf0de32d715aae75252d82`,
   `a11y/html@1.10.0`, `tech/html-aria@1.4.1`, browser driver `0.31.0`,
   static-html driver `0.4.8`. The repository is private; the subject
   declaration, command and importer are in the runner.
@@ -47,7 +47,7 @@ information or local path is published.
 
 The **six direct tools** were executed for this bundle, on 2026-11-29.
 
-The **Cognium Conformis column is not a new measurement.** It is the same
+The **Cognium Autonomous Loop column is not a new measurement.** It is the same
 sanitized export already published in
 `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, from the dispatched
 `a11y-bench` run at `14791ef1` against this same corpus revision. It is carried
@@ -55,7 +55,7 @@ in unchanged so that all seven columns share one corpus revision and one case
 list. `comparison/merge.mjs` refuses to join snapshots whose corpus revision,
 manifest, suite, case list or runner pins differ, and all of those matched.
 
-Nothing in the already-published Conformis bundle was modified. That bundle
+Nothing in the already-published Cognium Autonomous Loop bundle was modified. That bundle
 remains the record of its own run; this one places it beside six others.
 
 ## Pinning deviation, recorded
@@ -120,7 +120,7 @@ Unchanged from 2026-11-02. The adapters, configurations and
 native-rule-to-WCAG mappings are `comparison/run.mjs` at the runner revision
 above.
 
-- Cognium Conformis: one deployed-site subject declaring the 214 pages as entry
+- Cognium Autonomous Loop: one deployed-site subject declaring the 214 pages as entry
   points, no flows, `--live` against the corpus server on 127.0.0.1:4173.
   Imported, not re-measured; see above.
 - axe-core `4.14.0`, WCAG 2.0/2.1/2.2 A and AA tags, through Playwright 1.61.1.
@@ -144,21 +144,21 @@ above.
   product. Platform, architecture and Node version are those of the 2026-11-02
   run; the browser build is not, and the control run above measures what that
   is worth, which is nothing in any cell.
-- Cognium Conformis: as recorded in
+- Cognium Autonomous Loop: as recorded in
   `comparison.json` under `tools.cognium.source.environment` — linux/x64,
   Chromium `149.0.7827.55`, in
   `mcr.microsoft.com/playwright:v1.61.1-noble@sha256:5b8f294aff9041b7191c34a4bab3ac270157a28774d4b0660e9743297b697e48`
   on a self-hosted runner, viewport 1280×900.
 - The top-level `environment` block of `comparison.json` is the six direct
   tools' measurement host, because `merge.mjs` takes it from the snapshot that
-  ran a tool live. Conformis's own measurement environment is in its `source`
+  ran a tool live. Cognium Autonomous Loop's own measurement environment is in its `source`
   block, not that one.
-- Fonts differ between the two: the direct tools used the host's, Conformis the
+- Fonts differ between the two: the direct tools used the host's, Cognium Autonomous Loop the
   pinned image's. The 2026-11-02 bundle established that this lane's counts
   survive a change of OS, CPU architecture, browser build and font set.
 - Run window: the six direct tools 2026-11-29 22:08:00–22:44:36 UTC; the
   control run at `469486a4` 22:44:37–23:20:12 UTC on the same host. The
-  Conformis scan this bundle imports ran 20:30:32–21:20:42 UTC the same day.
+  Cognium Autonomous Loop scan this bundle imports ran 20:30:32–21:20:42 UTC the same day.
 
 ## Scoring and interpretation
 

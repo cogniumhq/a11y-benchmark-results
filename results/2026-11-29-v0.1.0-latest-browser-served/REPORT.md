@@ -2,24 +2,24 @@
 
 Published run date: 2026-11-29 (America/Los_Angeles).
 
-Classification: **maintainer-authored**. Cognium maintains this corpus and makes Cognium Conformis, so this bundle is not an independent reproduction.
+Classification: **maintainer-authored**. Cognium maintains this corpus and makes Cognium Autonomous Loop, so this bundle is not an independent reproduction.
 
 This is a single-run, finite-corpus detection comparison. It is not WCAG certification, legal advice, a universal product ranking, a performance benchmark or a guarantee about production websites.
 
-**This is the first seven-way comparison at corpus revision `30e5f3ea`.** Since the corpus moved from `469486a4`, the only product re-measured against it was Cognium Conformis, so no reader could tell how much of its change was the product and how much was a corpus that had become easier or harder. This bundle measures the other six over the same move and answers that.
+**This is the first seven-way comparison at corpus revision `30e5f3ea`.** Since the corpus moved from `469486a4`, the only product re-measured against it was Cognium Autonomous Loop, so no reader could tell how much of its change was the product and how much was a corpus that had become easier or harder. This bundle measures the other six over the same move and answers that.
 
-**The answer: the corpus did not get easier, and the change is the product.** Five of the six third-party tools detect exactly the same number of known-defect cases at `30e5f3ea` as at `469486a4` — axe-core 15, Pa11y 11, IBM Equal Access 30, Lighthouse 15, QualWeb 38 — with identical declared-criteria counts and zero errors. One tool moves by one case: Siteimprove Alfa goes 20 → 21. Cognium Conformis goes 47 → 75, with nothing lost.
+**The answer: the corpus did not get easier, and the change is the product.** Five of the six third-party tools detect exactly the same number of known-defect cases at `30e5f3ea` as at `469486a4` — axe-core 15, Pa11y 11, IBM Equal Access 30, Lighthouse 15, QualWeb 38 — with identical declared-criteria counts and zero errors. One tool moves by one case: Siteimprove Alfa goes 20 → 21. Cognium Autonomous Loop goes 47 → 75, with nothing lost.
 
-The decomposition. The corpus move reclassified three known-defect cases as corrected controls and withdrew six declared criteria, so the denominators fell from 110 to 107 known defects and from 189 to 183 declared criteria. **On 2026-11-02 no tool — Conformis included — detected any of those three cases or matched any of those six criteria**, so the change is a denominator shrink that nobody was earning: an identical arithmetic lift of every product's rate, ×110/107, and no change in any ranking. For Conformis it is worth 1.2 points: 47/110 is 42.7% and 47/107 is 43.9%, against an observed 75/107 = 70.1%. **Of the 27.4-point rise, 1.2 points (4%) is the denominator and 26.2 points (96%) is new detection** — and the 4% accrued to all seven equally.
+The decomposition. The corpus move reclassified three known-defect cases as corrected controls and withdrew six declared criteria, so the denominators fell from 110 to 107 known defects and from 189 to 183 declared criteria. **On 2026-11-02 no tool — Cognium Autonomous Loop included — detected any of those three cases or matched any of those six criteria**, so the change is a denominator shrink that nobody was earning: an identical arithmetic lift of every product's rate, ×110/107, and no change in any ranking. For Cognium Autonomous Loop it is worth 1.2 points: 47/110 is 42.7% and 47/107 is 43.9%, against an observed 75/107 = 70.1%. **Of the 27.4-point rise, 1.2 points (4%) is the denominator and 26.2 points (96%) is new detection** — and the 4% accrued to all seven equally.
 
-The calibration for the other half of the corpus move, the 29 of 214 page files that were edited, is Alfa's single gain. On `color-link_color_only` the edit changed which Alfa rule fires — `sia-r66` (1.4.6, AAA contrast, not declared) at `469486a4`, `sia-r62` (1.4.1, use of colour for links, the declared criterion) at `30e5f3ea` — turning a genuine near-miss into a hit. That is the entire measured effect of the page edits across 6 × 214 = 1,284 scored pages: one cell, for one tool. Charging Conformis the most generous reading of that calibration, one of its 28 new detections, leaves 27 of 28 as product.
+The calibration for the other half of the corpus move, the 29 of 214 page files that were edited, is Alfa's single gain. On `color-link_color_only` the edit changed which Alfa rule fires — `sia-r66` (1.4.6, AAA contrast, not declared) at `469486a4`, `sia-r62` (1.4.1, use of colour for links, the declared criterion) at `30e5f3ea` — turning a genuine near-miss into a hit. That is the entire measured effect of the page edits across 6 × 214 = 1,284 scored pages: one cell, for one tool. Charging Cognium Autonomous Loop the most generous reading of that calibration, one of its 28 new detections, leaves 27 of 28 as product.
 
 ## Identity and scope
 
 - Corpus: `cogniumhq/a11y-benchmark@v0.1.0` (`30e5f3eaaa59ad4ecf3011b7fb397e233c26a878`).
 - Corpus manifest: `sha256:6ec8c1b092945c9b86c586f338019eed3bf63a6e6ba983a75ed05cc7e5ca8c84`.
 - Runner: `cogniumhq/a11y-benchmark` `comparison/` at `30e5f3eaaa59ad4ecf3011b7fb397e233c26a878` ([review PR](https://github.com/cogniumhq/a11y-benchmark/pull/91)). Package lock SHA-256: `sha256:f5ccf82768fc24e7a232bc44363d2e573868091833b0a71189dcdb06f780a533`.
-- Cognium Conformis run source: `cogniumhq/conformis@14791ef12541a18d8faf0de32d715aae75252d82` (private). This is `main` as the 2026-11-29 dispatch found it. The column is not a new measurement: it is the same sanitized export published in `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, carried in unchanged so that all seven columns share one corpus revision and one case list. `main` has advanced since; this bundle measures the commit the run measured, not the tip at publication.
+- Cognium Autonomous Loop run source: private repository at commit `14791ef12541a18d8faf0de32d715aae75252d82`. This is `main` as the 2026-11-29 dispatch found it. The column is not a new measurement: it is the same sanitized export published in `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, carried in unchanged so that all seven columns share one corpus revision and one case list. `main` has advanced since; this bundle measures the commit the run measured, not the tip at publication.
 - Baseline: [`2026-11-02-rerun-v0.1.0-latest-browser-served`](../2026-11-02-rerun-v0.1.0-latest-browser-served/REPORT.md).
 - Executed automated lane: 214/397 corpus cases (183 not executed), the baseline's case list in its order.
 - Human and assistive-technology protocols executed: 0/8.
@@ -32,7 +32,7 @@ Each row compares a product in this run with its column in `2026-11-02-rerun-v0.
 
 | Tool | Known-defect cases target-detected (2026-11-02 at corpus `469486a4` → this run) | Declared criteria matched | Corrected controls target-clean | Errors | Cases that differ |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 47/110 (43%) → 75/107 (70%) | 71/189 (38%) → 104/183 (57%) | 104/104 (100%) → 106/107 (99%) | 0 → 0 | 58 |
+| Cognium Autonomous Loop | 47/110 (43%) → 75/107 (70%) | 71/189 (38%) → 104/183 (57%) | 104/104 (100%) → 106/107 (99%) | 0 → 0 | 58 |
 | axe-core | 15/110 (14%) → 15/107 (14%) | 15/189 (8%) → 15/183 (8%) | 104/104 (100%) → 107/107 (100%) | 0 → 0 | 3 |
 | Pa11y / HTML_CodeSniffer | 11/110 (10%) → 11/107 (10%) | 11/189 (6%) → 11/183 (6%) | 103/104 (99%) → 106/107 (99%) | 0 → 0 | 3 |
 | IBM Equal Access | 30/110 (27%) → 30/107 (28%) | 31/189 (16%) → 31/183 (17%) | 104/104 (100%) → 107/107 (100%) | 0 → 0 | 4 |
@@ -46,9 +46,9 @@ What makes the right-hand column trustworthy is a control that is not published 
 
 The six direct tools' differences from the baseline are small and all of one shape: a page the corpus repaired stops yielding an **undeclared** finding, so a cell moves from `o` to `.` and no metric changes. The one exception is Alfa's gain on `color-link_color_only`. QualWeb differs on no case at all.
 
-Cognium Conformis's column carries two caveats that belong with its figure and are set out in its note below and in the limits: one corrected control is **not** target-clean (`scenario-forced_colors`, a false positive), and the detection figure is a **floor**, because this lane runs without state exploration (cogniumhq/conformis#950) and five known-defect cases cannot be passed by any tool (cogniumhq/a11y-benchmark#106).
+Cognium Autonomous Loop's column carries two caveats that belong with its figure and are set out in its note below and in the limits: one corrected control is **not** target-clean (`scenario-forced_colors`, a false positive), and the detection figure is a **floor**, because this lane runs without state exploration (internal issue #950) and five known-defect cases cannot be passed by any tool (cogniumhq/a11y-benchmark#106).
 
-### Cognium Conformis: cases that differ
+### Cognium Autonomous Loop: cases that differ
 
 | Case | Expected | Declared criteria | 2026-11-02 at corpus `469486a4` | This run |
 |---|---|---|---|---|
@@ -111,13 +111,13 @@ Cognium Conformis's column carries two caveats that belong with its figure and a
 | `flash-three_flashes_exactly` | known defect | 2.3.2 | . (none) | o (none) |
 | `flash-safe_three_flashes_exactly` | corrected control | 2.3.2 | . (none) | o (none) |
 
-Cognium Conformis moves on 58 cases against `2026-11-02`, which measured revision `28f9e14d` with packs `a11y/html@1.2.1` and `tech/html-aria@1.2.1`; this column is `14791ef1` with `a11y/html@1.10.0` and `tech/html-aria@1.4.1`. **Twenty-eight known-defect cases go from no declared match to a detection and none is lost**: 47/110 → 75/107.
+Cognium Autonomous Loop moves on 58 cases against `2026-11-02`, which measured revision `28f9e14d` with packs `a11y/html@1.2.1` and `tech/html-aria@1.2.1`; this column is `14791ef1` with `a11y/html@1.10.0` and `tech/html-aria@1.4.1`. **Twenty-eight known-defect cases go from no declared match to a detection and none is lost**: 47/110 → 75/107.
 
 The six independent tools, over the same 214 pages and the same corpus move, gained **one case between them**. That is the measurement this bundle exists to provide, and it says the gain is the product's rather than an easier corpus. See the purpose section above for the arithmetic.
 
 The remaining rows are undeclared findings appearing or disappearing (`o` ↔ `.`), which change no metric. Nine of them are on `media-*` pages where the keyboard-trap control `AX-08/2.1.2` no longer reports a deviation under 2.1.2, a criterion none of those pages declares.
 
-**One corrected control is not target-clean, and its causality matters.** At `30e5f3ea` `scenario-forced_colors` is a corrected control that declares 1.4.1 and 1.4.11 in `must_not_report`, and this run reports both through `AX-15/1.4.11-forced-selected`. This is a **new false positive, not a pre-existing finding that relabelling turned into an error**: on 2026-11-02 Conformis reported *nothing at all* on that page, and none of the six third-party tools reports anything on it at either revision. Two changes compound. The corpus ruled the page a pass with WCAG citations in [a11y-benchmark#60](https://github.com/cogniumhq/a11y-benchmark/pull/60) — the selected state is a 7.5:1 fill, a lightness difference that Understanding 1.4.1 accepts, and `li` items are not user-interface components, so 1.4.11 does not reach them. And we shipped the control that fires on it, `AX-15/1.4.11-forced-selected`, in pack 1.9.0 (2026-11-18); it was committed on 2026-11-11 (`6aa950f4`), two days after the 2026-11-09 run, which is why the `a11y/html@1.8.0` column reports nothing on that page. The corpus is right and the product is wrong. Cause: [cogniumhq/conformis#864](https://github.com/cogniumhq/conformis/issues/864) — the control was ported from a grounding case the corpus steward had already withdrawn three weeks before the control shipped, and it carries no lightness exemption where `AX-38/1.4.1-like` does.
+**One corrected control is not target-clean, and its causality matters.** At `30e5f3ea` `scenario-forced_colors` is a corrected control that declares 1.4.1 and 1.4.11 in `must_not_report`, and this run reports both through `AX-15/1.4.11-forced-selected`. This is a **new false positive, not a pre-existing finding that relabelling turned into an error**: on 2026-11-02 Cognium Autonomous Loop reported *nothing at all* on that page, and none of the six third-party tools reports anything on it at either revision. Two changes compound. The corpus ruled the page a pass with WCAG citations in [a11y-benchmark#60](https://github.com/cogniumhq/a11y-benchmark/pull/60) — the selected state is a 7.5:1 fill, a lightness difference that Understanding 1.4.1 accepts, and `li` items are not user-interface components, so 1.4.11 does not reach them. And we shipped the control that fires on it, `AX-15/1.4.11-forced-selected`, in pack 1.9.0 (2026-11-18); it was committed on 2026-11-11 (`6aa950f4`), two days after the 2026-11-09 run, which is why the `a11y/html@1.8.0` column reports nothing on that page. The corpus is right and the product is wrong. Cause: [internal issue #864](https://github.com/cogniumhq/conformis/issues/864) — the control was ported from a grounding case the corpus steward had already withdrawn three weeks before the control shipped, and it carries no lightness exemption where `AX-38/1.4.1-like` does.
 
 ### axe-core: cases that differ
 
@@ -176,7 +176,7 @@ The lane has 107 corrected controls. A control is target-clean when the tool rep
 
 | Tool | Corrected controls target-clean | Controls with a declared-criterion finding |
 |---|---:|---|
-| Cognium Conformis | 106/107 (99%) | `scenario-forced_colors` (1.4.1, 1.4.11) |
+| Cognium Autonomous Loop | 106/107 (99%) | `scenario-forced_colors` (1.4.1, 1.4.11) |
 | axe-core | 107/107 (100%) | none |
 | Pa11y / HTML_CodeSniffer | 106/107 (99%) | `surface-safe_email_table_layout` (1.3.1) |
 | IBM Equal Access | 107/107 (100%) | none |
@@ -188,7 +188,7 @@ The lane has 107 corrected controls. A control is target-clean when the tool rep
 
 | Tool | Known-defect cases target-detected | Declared criteria matched | Corrected controls target-clean | Completed | Errors |
 |---|---:|---:|---:|---:|---:|
-| Cognium Conformis | 75/107 (70%) | 104/183 (57%) | 106/107 (99%) | 214/214 | 0 |
+| Cognium Autonomous Loop | 75/107 (70%) | 104/183 (57%) | 106/107 (99%) | 214/214 | 0 |
 | axe-core | 15/107 (14%) | 15/183 (8%) | 107/107 (100%) | 214/214 | 0 |
 | Pa11y / HTML_CodeSniffer | 11/107 (10%) | 11/183 (6%) | 106/107 (99%) | 214/214 | 0 |
 | IBM Equal Access | 30/107 (28%) | 31/183 (17%) | 107/107 (100%) | 214/214 | 0 |
@@ -202,7 +202,7 @@ The union of these 7 configurations detected a declared criterion on 75/107 (70%
 
 | Tool | OS | Runtime | Browser | Viewport | Run window (UTC) |
 |---|---|---|---|---|---|
-| Cognium Conformis | linux/x64 | Cognium Conformis browser driver 0.31.0; static-html driver 0.4.8 | Chromium 149.0.7827.55 | 1280×900 | 2026-11-29T20:30:32.828Z – 2026-11-29T21:20:42.813Z |
+| Cognium Autonomous Loop | linux/x64 | Cognium Autonomous Loop browser driver 0.31.0; static-html driver 0.4.8 | Chromium 149.0.7827.55 | 1280×900 | 2026-11-29T20:30:32.828Z – 2026-11-29T21:20:42.813Z |
 | axe-core | linux/x64 | Node.js v22.23.4 | Chromium 149.0.7827.55 | 1280×900 | 2026-11-29T22:08:00.562Z – 2026-11-29T22:11:11.630Z |
 | Pa11y / HTML_CodeSniffer | linux/x64 | Node.js v22.23.4 | Chromium 149.0.7827.55 | 1280×900 | 2026-11-29T22:11:11.631Z – 2026-11-29T22:15:36.049Z |
 | IBM Equal Access | linux/x64 | Node.js v22.23.4 | Chromium 149.0.7827.55 | 1280×900 | 2026-11-29T22:15:36.050Z – 2026-11-29T22:18:39.476Z |
@@ -215,15 +215,15 @@ Differences from the 2026-11-02 at corpus `469486a4` environment:
 - The corpus revision moved from `469486a4` to `30e5f3ea`. Case classification and declared criteria are taken from the corpus this run ran against, not from the baseline bundle: 107 known defects, 107 corrected controls and 183 declared criteria here against 110, 104 and 189 there, over the same 214 pages in the same order.
 - The six direct tools ran on Linux x86_64 with Node.js v22.23.4 — the same platform, architecture and Node version as the 2026-11-02 run — and on Chromium 149.0.7827.55, the Playwright 1.61.1 bundled build that `comparison/pins.json` names as its default. The 2026-11-02 run used an external Chromium 153.0.8010.12 because the pinned build could not be downloaded on that host.
 - The browser-build difference was measured rather than assumed. The same six tools were run at `469486a4` on this host with this browser immediately after this run, and reproduced the 2026-11-02 bundle in every cell. That control run is not published as a bundle: it repeats an already published result, and `2026-11-02-rerun-v0.1.0-latest-browser-served` remains the citable record of the six at `469486a4`.
-- Cognium Conformis was not re-measured for this bundle. Its column is the sanitized export of the dispatched `a11y-bench` run at `14791ef1` on a self-hosted Linux x86_64 runner, in the pinned Playwright image, with Chromium 149.0.7827.55 and a 1280×900 viewport — the same measurement published in `2026-11-29-v0.1.0-latest-browser-served-conformis-main`. Its measurement environment is in `comparison.json` under `tools.cognium.source.environment`; the top-level `environment` block records the six direct tools' host, because `merge.mjs` takes that block from the snapshot that ran a tool live.
-- Fonts differed between the two measurement environments: the direct tools used the host's, Conformis the pinned image's. The 2026-11-02 bundle established that this lane's counts survive a change of operating system, CPU architecture, browser build and font set.
+- Cognium Autonomous Loop was not re-measured for this bundle. Its column is the sanitized export of the dispatched `a11y-bench` run at `14791ef1` on a self-hosted Linux x86_64 runner, in the pinned Playwright image, with Chromium 149.0.7827.55 and a 1280×900 viewport — the same measurement published in `2026-11-29-v0.1.0-latest-browser-served-conformis-main`. Its measurement environment is in `comparison.json` under `tools.cognium.source.environment`; the top-level `environment` block records the six direct tools' host, because `merge.mjs` takes that block from the snapshot that ran a tool live.
+- Fonts differed between the two measurement environments: the direct tools used the host's, Cognium Autonomous Loop the pinned image's. The 2026-11-02 bundle established that this lane's counts survive a change of operating system, CPU architecture, browser build and font set.
 - Nu Html Checker was not executed in either run. It is a markup-signal lane and has never entered the WCAG criterion metrics.
 
 ## Tool lineage
 
 | Tool | Version/build | Engine family | Independence | Interface |
 |---|---|---|---|---|
-| Cognium Conformis | git:14791ef12541a18d8faf0de32d715aae75252d82; a11y/html@1.10.0 + tech/html-aria@1.4.1 | Conformis a11y/html and tech/html-aria | independent-engine | site scan with subject-declared entry pages |
+| Cognium Autonomous Loop | git:14791ef12541a18d8faf0de32d715aae75252d82; a11y/html@1.10.0 + tech/html-aria@1.4.1 | Cognium Autonomous Loop a11y/html and tech/html-aria | independent-engine | site scan with subject-declared entry pages |
 | axe-core | 4.14.0 | axe-core | independent-engine | Playwright page injection |
 | Pa11y / HTML_CodeSniffer | 10.0.0 | HTML_CodeSniffer | wrapper of HTML_CodeSniffer | Pa11y runner |
 | IBM Equal Access | 4.0.34 | IBM Equal Access Accessibility Checker | independent-engine | Playwright page API |
@@ -235,7 +235,7 @@ Differences from the 2026-11-02 at corpus `469486a4` environment:
 
 | Product surface | Version | Lane | Engine lineage | Status in this bundle | Metric treatment |
 |---|---|---|---|---|---|
-| Cognium Conformis | git:14791ef12541a18d8faf0de32d715aae75252d82; a11y/html@1.10.0 + tech/html-aria@1.4.1 | automated | Conformis a11y/html and tech/html-aria a11y/html@1.10.0 + tech/html-aria@1.4.1; independent-engine | executed | Measured as the Cognium Conformis site-scanner configuration over all 214 declared entry pages, zero flows, in the pinned Playwright image on a self-hosted Linux x86_64 runner. This column is the same sanitized export published in 2026-11-29-v0.1.0-latest-browser-served-conformis-main; it was not re-measured for this bundle. |
+| Cognium Autonomous Loop | git:14791ef12541a18d8faf0de32d715aae75252d82; a11y/html@1.10.0 + tech/html-aria@1.4.1 | automated | Cognium Autonomous Loop a11y/html and tech/html-aria a11y/html@1.10.0 + tech/html-aria@1.4.1; independent-engine | executed | Measured as the Cognium Autonomous Loop site-scanner configuration over all 214 declared entry pages, zero flows, in the pinned Playwright image on a self-hosted Linux x86_64 runner. This column is the same sanitized export published in 2026-11-29-v0.1.0-latest-browser-served-conformis-main; it was not re-measured for this bundle. |
 | axe-core | 4.14.0 | automated | axe-core 4.14.0; independent-engine | executed | Measured directly through Playwright page injection and counted once as the axe-core engine result. |
 | axe DevTools - Web Accessibility Testing | 4.138.0 | automated-and-guided | axe-core (version not established); derived-surface of axe-core | not-executed | Inventoried but not counted as a second independent engine vote; a future extension run must pin the edition, enabled features and embedded engine version. |
 | Pa11y / HTML_CodeSniffer | 10.0.0 | automated | HTML_CodeSniffer 2.6.0; wrapper of HTML_CodeSniffer | executed | Measured through Pa11y's HTML_CodeSniffer runner; the optional axe runner was excluded to avoid duplicate axe measurements. |
@@ -252,7 +252,7 @@ axe DevTools is inventoried but was not separately executed because its free aut
 
 Legend: `T` declared target criterion detected; `o` another automated finding only; `.` no automated finding; `E` execution error. A trailing `*` marks a cell or matched-criterion set that differs from 2026-11-02 at corpus `469486a4`.
 
-| Case | Expected | Cognium Conformis | axe-core | Pa11y / HTML_CodeSniffer | IBM Equal Access | Lighthouse accessibility | Siteimprove Alfa | QualWeb |
+| Case | Expected | Cognium Autonomous Loop | axe-core | Pa11y / HTML_CodeSniffer | IBM Equal Access | Lighthouse accessibility | Siteimprove Alfa | QualWeb |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | `keyboard-div_button` | known defect | T | . | . | T | . | o | T |
 | `keyboard-safe_native_button` | corrected control | . | . | . | . | . | o | o |
@@ -472,14 +472,14 @@ Legend: `T` declared target criterion detected; `o` another automated finding on
 ## Evidence and interpretation limits
 
 - One repetition per product. This bundle does not estimate run-to-run variance; the comparison with the baseline is two single runs.
-- Native product outputs are represented by per-case SHA-256 digests. Raw Cognium Conformis proofgraph evidence and raw third-party outputs are not redistributed.
+- Native product outputs are represented by per-case SHA-256 digests. Raw Cognium Autonomous Loop proofgraph evidence and raw third-party outputs are not redistributed.
 - Criterion credit requires an explicit native-rule-to-WCAG mapping. A tool can report another issue and receive no target credit.
 - `cannot-tell` is preserved when no mapped finding exists. It is never converted into pass.
 - Durations are diagnostic only and are not a speed ranking.
 - One repetition per product. This bundle does not estimate run-to-run variance.
-- **Cognium Conformis was not re-measured here.** Its column is imported from `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, measured on a different host from the six. The two environments are stated above. Nothing in that published bundle was modified; this bundle places its column beside six others and does not supersede it.
-- **`scenario-forced_colors` is an open false positive** against `a11y/html@1.10.0`: the corpus states that passing 1.4.1 and 1.4.11 is the expected outcome there and the product reports both. It is new, not inherited — Conformis reported nothing on that page on 2026-11-02 — and it arises from the corpus ruling the page a pass (a11y-benchmark#60) and from `AX-15/1.4.11-forced-selected` shipping in pack 1.9.0 (committed 2026-11-11, after the 2026-11-09 run). Cause: cogniumhq/conformis#864.
-- **The Cognium Conformis detection figure is a floor, not a measurement of the product's ceiling.** This lane runs without state exploration: the workflow invokes `a11y:site` with no `--explore` (cogniumhq/conformis#950, still open; cogniumhq/conformis#822 fixed only the E14 suite). The 2026-10-22 pair measured that cost directly on the labelled-HTML lane: 60/113 known-defect cases without exploration against 62/113 with depth 2, two cases gained, none lost and no false positive added. A comparable understatement applies here.
+- **Cognium Autonomous Loop was not re-measured here.** Its column is imported from `2026-11-29-v0.1.0-latest-browser-served-conformis-main`, measured on a different host from the six. The two environments are stated above. Nothing in that published bundle was modified; this bundle places its column beside six others and does not supersede it.
+- **`scenario-forced_colors` is an open false positive** against `a11y/html@1.10.0`: the corpus states that passing 1.4.1 and 1.4.11 is the expected outcome there and the product reports both. It is new, not inherited — Cognium Autonomous Loop reported nothing on that page on 2026-11-02 — and it arises from the corpus ruling the page a pass (a11y-benchmark#60) and from `AX-15/1.4.11-forced-selected` shipping in pack 1.9.0 (committed 2026-11-11, after the 2026-11-09 run). Cause: internal issue #864.
+- **The Cognium Autonomous Loop detection figure is a floor, not a measurement of the product's ceiling.** This lane runs without state exploration: the workflow invokes `a11y:site` with no `--explore` (internal issue #950, still open; internal issue #822 fixed only the E14 suite). The 2026-10-22 pair measured that cost directly on the labelled-HTML lane: 60/113 known-defect cases without exploration against 62/113 with depth 2, two cases gained, none lost and no false positive added. A comparable understatement applies here.
 - Five of the 107 known-defect cases cannot be passed by any tool, which also makes every column a floor. `media-alert_by_sound_only`, `state-corrected`, `state-offline`, `scenario-live_chat` and `surface-chatbot_transcript` each declare `method: ["runtime-dom"]` with `expected_outcome: fail`, and each ships a page with no DOM-mutating code at all. A runtime check has nothing to find (cogniumhq/a11y-benchmark#106).
 - The comparison of the corpus move rests on a single run at each revision per tool. It is strong for the five tools whose every cell is identical and for the three reclassified cases that no tool has ever detected; it is one observation for Alfa's single moved cell.
 - `comparison/pins.json` still pins the corpus at `469486a4`, so the run at `30e5f3ea` was made with `--allow-unpinned` and records the deviation in `comparison.json` under `runner.unpinned`. The two recorded items are the corpus revision and the corpus manifest digest; the tool tree was fully pinned and its install check passed.

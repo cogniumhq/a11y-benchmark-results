@@ -26,13 +26,13 @@
   },
   "rerun": {
     "kind": "current-product",
-    "title": "Accessibility benchmark: Cognium Conformis at main on the latest browser-served lane",
+    "title": "Accessibility benchmark: Cognium Autonomous Loop at main on the latest browser-served lane",
     "baseline": "2026-11-02-rerun-v0.1.0-latest-browser-served-conformis-main",
-    "baseline_label": "Conformis 7fa92329",
+    "baseline_label": "Cognium Autonomous Loop 7fa92329",
     "baseline_tools": {
       "cognium": "cognium"
     },
-    "purpose": "This bundle runs Cognium Conformis at `main` (`d4eb53a`) on the same 214 pages, corpus revision and subject declaration as `2026-11-02-rerun-v0.1.0-latest-browser-served-conformis-main`. The product revision, pack versions, browser build and container execution differ from that run; those differences are listed under the environment. No other product was run. The same evening's re-run of the six direct tools matched the 2026-11-02 six-tool columns on every case and is not republished.",
+    "purpose": "This bundle runs Cognium Autonomous Loop at `main` (`d4eb53a`) on the same 214 pages, corpus revision and subject declaration as `2026-11-02-rerun-v0.1.0-latest-browser-served-conformis-main`. The product revision, pack versions, browser build and container execution differ from that run; those differences are listed under the environment. No other product was run. The same evening's re-run of the six direct tools matched the 2026-11-02 six-tool columns on every case and is not republished.",
     "runner": {
       "repository": "cogniumhq/a11y-benchmark",
       "path": "comparison",
@@ -47,7 +47,7 @@
       "note": "The reference scorer of the pinned corpus revision (`check/score.mjs` at `469486a4`, policy `cognium-a11y-scoring/1.0.0`, `--strict`) applied to this bundle's `result.json`. For `7fa92329` it gives 84/207 (40.6%), 84/189 (44.4%) and 0/192.",
       "rows": [
         {
-          "tool": "Cognium Conformis",
+          "tool": "Cognium Autonomous Loop",
           "recall": "82/207 (39.6%)",
           "attempted": "82/189 (43.4%)",
           "false_positives": "0/192 (0.0%)"
@@ -59,7 +59,7 @@
       "Linux x86_64 on the same class of host, with Chromium 149.0.7827.55 (Playwright 1.61.1) instead of Chromium 153.0.8010.12.",
       "Browser passes ran in `mcr.microsoft.com/playwright:v1.61.1-noble@sha256:5b8f294aff9041b7191c34a4bab3ac270157a28774d4b0660e9743297b697e48`. The 2026-11-02 main run used a local stand-in for docker and the host fonts. This run's recorded fonts are the image fonts (WenQuanYi Zen Hei and Liberation Sans).",
       "The corpus server listened on 0.0.0.0:4173 so the container could reach it as host.docker.internal. The subject origin stayed http://127.0.0.1:4173.",
-      "Conformis at `d4eb53a` uses browser driver 0.28.1 and static-html driver 0.4.1 (0.26.1 and 0.3.0 at `7fa92329`), and packs `a11y/html@1.8.0` and `tech/html-aria@1.4.0`.",
+      "Cognium Autonomous Loop at `d4eb53a` uses browser driver 0.28.1 and static-html driver 0.4.1 (0.26.1 and 0.3.0 at `7fa92329`), and packs `a11y/html@1.8.0` and `tech/html-aria@1.4.0`.",
       "This scan ran alone, after the six direct tools had finished. It did not pass `--explore`, `--bench-run` or `--axe-cross-check`."
     ],
     "limits": [

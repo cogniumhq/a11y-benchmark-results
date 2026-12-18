@@ -2,7 +2,7 @@
 
 Raw native outputs are not redistributed in this bundle.
 
-- Cognium Conformis is imported from a sanitized all-pages proofgraph
+- Cognium Autonomous Loop is imported from a sanitized all-pages proofgraph
   projection (`comparison/import-cognium.mjs` in the runner); the private
   proofgraph and runtime are not published. Every row carries the digest of
   the source proofgraph.
