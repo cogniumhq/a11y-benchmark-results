@@ -110,13 +110,25 @@ at `main` (`926dc6eb`, `a11y/html@1.10.0`, `tech/html-aria@1.5.1`) on the same
 214-page case list, **at the same corpus revision `30e5f3ea`** and in the same
 lane (exploration depth 0). It reads 76 of 107 known-defect pages
 target-detected, 107 of 183 declared criteria matched and 107 of 107 corrected
-controls target-clean, with no errors. This is the current Cognium Autonomous Loop
-result for this lane and scope. Because corpus, case list and lane match the
+controls target-clean, with no errors. Because corpus, case list and lane match the
 2026-11-29 bundle, the two may be read as a week's change: two known-defect
 cases gained (`patterns-tooltip`, `scenario-dragging_required`), one lost
 (`scenario-disabled_state`, which the product now routes to a person instead of
 reporting, and which is scored as a miss), and the `scenario-forced_colors`
 false positive closed. The figure is a floor for the same reasons as before.
+
+`2026-12-18-v0.1.0-latest-browser-served-conformis-main` runs Cognium Autonomous Loop
+at `main` (`b4692e3f`, `a11y/html@1.11.0`, `tech/html-aria@1.5.1`) on the same
+214-page case list, **at the same corpus revision `30e5f3ea`** and in the same
+lane (exploration depth 0). It reads 75 of 107 known-defect pages
+target-detected, 105 of 183 declared criteria matched and 107 of 107 corrected
+controls target-clean, with no errors. This is the current Cognium Autonomous Loop
+result for this lane and scope. Against the 2026-12-13 bundle it is one
+known-defect case and two declared criteria lower, all from one deliberate
+change: the static role check no longer takes an element's pointer cursor alone
+as evidence that it is a component, so `patterns-tooltip` loses its only match
+(4.1.2) and `patterns-slider` keeps 2.1.1 but loses 4.1.2. Nothing else
+changed. The figure is a floor for the same reasons as before.
 
 ## Validate
 
