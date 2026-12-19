@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "suite": {
     "name": "latest-browser-served",
     "description": "All definite defect/control cases served by the merged corpus server at the pinned revision; excludes the then-unserved AAA family and pipeline-integrity pages and the native document artifacts. The case list and order are those of the 2026-10-13 published bundle.",
@@ -29,7 +29,7 @@
   "runner": {
     "repository": "cogniumhq/a11y-benchmark",
     "path": "comparison",
-    "revision": "4ac000ce336934226237244903fd715dd112b6ce",
+    "revision": "85b395158537b928107fb0c886b978edf4a31dff",
     "local_changes": false,
     "pins_sha256": "sha256:ffb6da29e535c72056ad85e7b442ee532787606d9e5dc5ec555f885e93775011",
     "package_lock_sha256": "sha256:f5ccf82768fc24e7a232bc44363d2e573868091833b0a71189dcdb06f780a533",
@@ -1917,8 +1917,8 @@
       "version": "a11y/html@1.11.0 + tech/html-aria@1.5.1",
       "source": {
         "kind": "sanitized-import",
-        "generated": "2026-12-18",
-        "view": "all declared comparison pages, as built in the browser",
+        "generated": "2026-12-19",
+        "view": "all declared comparison pages, as built in the browser, with state exploration depth 1; each journey case also scanned as its own subject over its declared steps pages and credited to that case",
         "capture": {
           "digest": "sha256:4728d127e62addd3fdb696678ae96c32de567464c7278a85d7d172ad1a2355bd",
           "fixture_pages": 214,
@@ -1963,7 +1963,7 @@
           },
           "drivers": {
             "browser": "0.34.6",
-            "static-html": "0.4.19"
+            "static-html": "0.4.20"
           },
           "datasets": {
             "data/act-rules-cases": "2026.7.10",
@@ -1973,12 +1973,166 @@
         },
         "conformis": {
           "repository": "cogniumhq/conformis",
-          "revision": "b4692e3f375e5f45d7ca00d3168177c40cf5c320"
+          "revision": "6b5c781a31b0258a5e3977ffbaeed4e676ac724d"
+        },
+        "explore": {
+          "depth": 1,
+          "recorded_by": "report.json `explore`"
+        },
+        "journey_pages": {
+          "suite": "latest-browser-served-journey-pages",
+          "explore": null,
+          "source_view": "one subject per journey case: its declared steps pages, as built in the browser; findings on the site or on those pages are credited to that case",
+          "source_artifact_sha256": "sha256:fa766744db3d4f938f9de24e6a03c85de85ae250be5db18bb86135a513e0212c",
+          "run": {
+            "started_at": "2026-12-19T02:09:51.317Z",
+            "completed_at": "2026-12-19T02:16:32.849Z"
+          },
+          "capture": {
+            "digest": [
+              "live:http://127.0.0.1:21211@2026-12-19T02:09:51.317Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:10:20.355Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:10:50.814Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:11:08.493Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:11:27.277Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:11:56.132Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:12:25.043Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:12:42.085Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:13:00.343Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:13:17.452Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:13:34.568Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:13:52.817Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:14:22.457Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:14:41.030Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:15:09.881Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:15:28.485Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:15:57.198Z",
+              "live:http://127.0.0.1:21211@2026-12-19T02:16:14.530Z"
+            ],
+            "subjects": 18,
+            "fixture_pages": 75,
+            "hydrated_pages": 75,
+            "support_pages": 0,
+            "capture_misses": 0,
+            "reproduced_pages": 75,
+            "run_errors": 0,
+            "outside_the_proofgraph": 0
+          },
+          "subjects": [
+            {
+              "case": "journey-booking-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-booking-broken",
+              "pages": 5,
+              "source_artifact_sha256": "sha256:5981c3962ec68d08e1949d564a007ac92d13a543f4b57ea480c0e16e0dfabf42"
+            },
+            {
+              "case": "journey-booking-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-booking-correct",
+              "pages": 6,
+              "source_artifact_sha256": "sha256:8e99815770d4aa97beb321148119b9eda3ce572dffa5e1354b674c6107e9a860"
+            },
+            {
+              "case": "journey-signin-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-signin-broken",
+              "pages": 3,
+              "source_artifact_sha256": "sha256:e92fbd8938288395e4690ce7f6394d1a9baf3b9fe5cb095f520fc17ac3151939"
+            },
+            {
+              "case": "journey-signin-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-signin-correct",
+              "pages": 4,
+              "source_artifact_sha256": "sha256:e10735c5557c3e6cba42df2d8a4b6918a5bfbd4f29852a03c5123e28af387812"
+            },
+            {
+              "case": "journey-consistent-help-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-consistent-help-broken",
+              "pages": 5,
+              "source_artifact_sha256": "sha256:5340eaaeb3cb430a755c2cf8ed7d620cde80de708a6f8cd55436b7da63545937"
+            },
+            {
+              "case": "journey-consistent-help-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-consistent-help-correct",
+              "pages": 5,
+              "source_artifact_sha256": "sha256:d5ea10d09aa72f9fe58d1365f21166f3fc1939d7c4ea2e281716df337efd07f3"
+            },
+            {
+              "case": "journey-destructive-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-destructive-broken",
+              "pages": 3,
+              "source_artifact_sha256": "sha256:f441e364b256b135f9d8e9147788f6717f65f325a2f601b8e8d2f1a4ed96d167"
+            },
+            {
+              "case": "journey-destructive-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-destructive-correct",
+              "pages": 4,
+              "source_artifact_sha256": "sha256:e0a122c97e2582421a8e9da8543dee733361e81479b0034aaf220d840b807f68"
+            },
+            {
+              "case": "journey-consent-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-consent-broken",
+              "pages": 3,
+              "source_artifact_sha256": "sha256:c2f4e326221beb6cd5d9b84e93bd2ac0e3afbfdc80f06ce1eec89104a94aa183"
+            },
+            {
+              "case": "journey-consent-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-consent-correct",
+              "pages": 3,
+              "source_artifact_sha256": "sha256:3ac76abf0ba7bc39ea4dbeffd8f4b6c48696271f6652d176878ad20663b8294a"
+            },
+            {
+              "case": "journey-navigate-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-navigate-broken",
+              "pages": 4,
+              "source_artifact_sha256": "sha256:97793d18197c359751733c2086256d4a550a7005563a877f048843fc47407b42"
+            },
+            {
+              "case": "journey-navigate-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-navigate-correct",
+              "pages": 5,
+              "source_artifact_sha256": "sha256:cd2f7d0b1c4e9ba868b8fa385d5accb8b7f22cdbd860adcd023d75bd932dfc26"
+            },
+            {
+              "case": "journey-signup-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-signup-broken",
+              "pages": 4,
+              "source_artifact_sha256": "sha256:98b12ed5b9f3d5428887f468ce37ae740498761f7418eff39bf83a3c1ff18752"
+            },
+            {
+              "case": "journey-signup-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-signup-correct",
+              "pages": 5,
+              "source_artifact_sha256": "sha256:06d3c4d93bb627228c8fee78c1d99c5ca229fc4fab244c1643746cdcb3b64716"
+            },
+            {
+              "case": "journey-checkout-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-checkout-broken",
+              "pages": 4,
+              "source_artifact_sha256": "sha256:6451e1ecbbd4019508a0ab5db047cf2f9fcad11bd52174d86f7977530cb877b1"
+            },
+            {
+              "case": "journey-checkout-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-checkout-correct",
+              "pages": 5,
+              "source_artifact_sha256": "sha256:51c3e56177a5857ef3bb63726a00340d11c6e56885d90d6d8a0faa38dee1b362"
+            },
+            {
+              "case": "journey-session-broken",
+              "subject": "a11y-benchmark-journey-pages-journey-session-broken",
+              "pages": 3,
+              "source_artifact_sha256": "sha256:31a5cd64d1d8a1a7b2752aa8938c440d7bdd735c5a7681b1f1b8843e23da3ca7"
+            },
+            {
+              "case": "journey-session-correct",
+              "subject": "a11y-benchmark-journey-pages-journey-session-correct",
+              "pages": 4,
+              "source_artifact_sha256": "sha256:00156d30dafabd20a59f593d3ca41c1dbb52512bda1278279e979b612264ba43"
+            }
+          ]
         }
       },
       "run": {
-        "started_at": "2026-12-18T19:49:10.880Z",
-        "completed_at": "2026-12-18T20:28:40.786Z",
+        "started_at": "2026-12-19T01:17:22.487Z",
+        "completed_at": "2026-12-19T02:09:49.487Z",
         "repeat": 1
       },
       "lineage": {
@@ -1992,15 +2146,15 @@
         "cases": 214,
         "errors": 0,
         "tp_cases": 107,
-        "tp_pages_with_target_findings": 75,
-        "tp_pages_with_other_findings_only": 4,
+        "tp_pages_with_target_findings": 82,
+        "tp_pages_with_other_findings_only": 5,
         "safe_cases": 107,
         "safe_pages_without_target_findings": 107,
         "safe_pages_with_target_findings": 0,
-        "safe_pages_with_other_findings_only": 10,
+        "safe_pages_with_other_findings_only": 14,
         "expected_criteria": 183,
-        "expected_criteria_matched": 105,
-        "manual_review_items": 4819,
+        "expected_criteria_matched": 114,
+        "manual_review_items": 7260,
         "duration_ms": 0
       },
       "traceability": null,
@@ -2015,7 +2169,7 @@
           ],
           "status": "ok",
           "automated_findings": 4,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.3.1",
             "1.4.11",
@@ -2059,7 +2213,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_native_button",
@@ -2071,13 +2225,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-div_text_field",
@@ -2090,7 +2244,7 @@
           ],
           "status": "ok",
           "automated_findings": 6,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "2.1.1",
             "4.1.2"
@@ -2124,7 +2278,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_native_text_field",
@@ -2137,13 +2291,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-div_date_fields",
@@ -2154,7 +2308,7 @@
           ],
           "status": "ok",
           "automated_findings": 6,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "2.1.1",
             "4.1.2"
@@ -2187,7 +2341,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_native_date_fields",
@@ -2198,13 +2352,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-div_travellers",
@@ -2215,7 +2369,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "2.1.1",
             "4.1.2"
@@ -2248,7 +2402,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_native_travellers",
@@ -2259,13 +2413,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 60,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-div_checkbox",
@@ -2277,7 +2431,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "2.1.1",
             "4.1.2"
@@ -2311,7 +2465,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_native_checkbox",
@@ -2323,13 +2477,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-div_fare_cards",
@@ -2340,7 +2494,7 @@
           ],
           "status": "ok",
           "automated_findings": 9,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "2.1.1",
             "4.1.2"
@@ -2373,7 +2527,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_native_fare_options",
@@ -2384,13 +2538,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-role_tab_no_tablist",
@@ -2402,7 +2556,7 @@
           ],
           "status": "ok",
           "automated_findings": 12,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.3.1",
             "2.1.1",
@@ -2444,7 +2598,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_roving_tabindex",
@@ -2456,13 +2610,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_custom_button",
@@ -2474,13 +2628,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-focus_not_visible",
@@ -2491,7 +2645,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [
             "2.4.7"
           ],
@@ -2509,7 +2663,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_focus_visible",
@@ -2520,13 +2674,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-focus_obscured",
@@ -2537,7 +2691,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "2.4.11",
             "2.4.7"
@@ -2563,7 +2717,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "keyboard-safe_focus_not_obscured",
@@ -2574,13 +2728,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "capture-client_mounted",
@@ -2592,7 +2746,7 @@
           ],
           "status": "ok",
           "automated_findings": 8,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.3.1",
             "1.4.11",
@@ -2650,7 +2804,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "capture-safe_server_rendered",
@@ -2662,13 +2816,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "capture-link_heavy",
@@ -2679,13 +2833,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-viewport_no_zoom",
@@ -2696,7 +2850,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [
             "1.4.4"
           ],
@@ -2714,7 +2868,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_viewport",
@@ -2725,13 +2879,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-img_no_alt",
@@ -2742,7 +2896,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [
             "1.1.1"
           ],
@@ -2760,7 +2914,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_img",
@@ -2771,13 +2925,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-anim_no_reduced_motion",
@@ -2788,7 +2942,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "2.2.2"
           ],
@@ -2806,7 +2960,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_anim_reduced_motion",
@@ -2817,13 +2971,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-field_no_visible_label",
@@ -2834,7 +2988,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "3.3.2"
           ],
@@ -2852,7 +3006,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_field_visible_label",
@@ -2863,13 +3017,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-lang_missing",
@@ -2880,7 +3034,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [
             "3.1.1"
           ],
@@ -2898,7 +3052,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_lang_declared",
@@ -2909,13 +3063,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-page_title_missing",
@@ -2926,7 +3080,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [
             "2.4.2"
           ],
@@ -2944,7 +3098,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_page_title",
@@ -2955,13 +3109,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-text_low_contrast",
@@ -2972,7 +3126,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [
             "1.4.3"
           ],
@@ -2990,7 +3144,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_text_contrast",
@@ -3001,13 +3155,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-input_purpose_missing",
@@ -3018,7 +3172,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.3.5"
           ],
@@ -3036,7 +3190,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_input_purpose",
@@ -3047,13 +3201,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-route_field_relationship",
@@ -3064,7 +3218,7 @@
           ],
           "status": "ok",
           "automated_findings": 4,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.3.1",
             "3.3.2"
@@ -3090,7 +3244,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_route_field_relationship",
@@ -3101,13 +3255,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-ambiguous_link_purpose",
@@ -3118,7 +3272,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "2.4.4"
           ],
@@ -3136,7 +3290,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_link_purpose",
@@ -3147,13 +3301,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-vague_heading_and_label",
@@ -3164,13 +3318,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "static-safe_descriptive_heading_and_label",
@@ -3181,13 +3335,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-server_html",
@@ -3199,7 +3353,7 @@
           ],
           "status": "ok",
           "automated_findings": 5,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "1.3.1",
@@ -3251,7 +3405,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-client_js",
@@ -3263,7 +3417,7 @@
           ],
           "status": "ok",
           "automated_findings": 5,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "1.3.1",
@@ -3315,7 +3469,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-client_js_delayed",
@@ -3327,7 +3481,7 @@
           ],
           "status": "ok",
           "automated_findings": 5,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "1.3.1",
@@ -3379,7 +3533,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-iframe_same_origin",
@@ -3391,7 +3545,7 @@
           ],
           "status": "ok",
           "automated_findings": 5,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "1.3.1",
@@ -3441,7 +3595,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-iframe_srcdoc",
@@ -3453,7 +3607,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "2.1.1",
@@ -3488,7 +3642,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-iframe_sandboxed",
@@ -3500,7 +3654,7 @@
           ],
           "status": "ok",
           "automated_findings": 5,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "1.3.1",
@@ -3550,7 +3704,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-iframe_nested",
@@ -3562,7 +3716,7 @@
           ],
           "status": "ok",
           "automated_findings": 5,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "1.3.1",
@@ -3612,7 +3766,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-shadow_dom_open",
@@ -3624,7 +3778,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "2.1.1"
@@ -3658,7 +3812,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-shadow_dom_closed",
@@ -3670,7 +3824,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.1.1",
             "2.1.1"
@@ -3697,7 +3851,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-web_component",
@@ -3709,7 +3863,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "2.1.1"
@@ -3743,7 +3897,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "delivery-progressive_enhancement",
@@ -3755,7 +3909,7 @@
           ],
           "status": "ok",
           "automated_findings": 5,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.1.1",
             "1.3.1",
@@ -3807,7 +3961,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-disclosure",
@@ -3818,13 +3972,14 @@
             "2.1.1"
           ],
           "status": "ok",
-          "automated_findings": 4,
-          "manual_review_items": 21,
+          "automated_findings": 5,
+          "manual_review_items": 53,
           "found_criteria": [
             "1.3.1",
             "1.4.11",
             "2.1.1",
-            "4.1.2"
+            "4.1.2",
+            "4.1.3"
           ],
           "matched_expected_criteria": [
             "4.1.2",
@@ -3836,6 +3991,13 @@
               "count": 1,
               "criteria": [
                 "4.1.2"
+              ]
+            },
+            {
+              "rule": "AX-09/4.1.3",
+              "count": 1,
+              "criteria": [
+                "4.1.3"
               ]
             },
             {
@@ -3863,7 +4025,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_disclosure",
@@ -3875,13 +4037,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 59,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-accordion",
@@ -3893,7 +4055,7 @@
           ],
           "status": "ok",
           "automated_findings": 6,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "2.1.1",
             "4.1.2"
@@ -3926,7 +4088,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_accordion",
@@ -3938,13 +4100,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-tabs",
@@ -3957,7 +4119,7 @@
           ],
           "status": "ok",
           "automated_findings": 8,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.3.1",
             "2.1.1",
@@ -3999,7 +4161,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_tabs",
@@ -4012,13 +4174,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-dialog",
@@ -4030,13 +4192,14 @@
             "2.4.3"
           ],
           "status": "ok",
-          "automated_findings": 4,
-          "manual_review_items": 21,
+          "automated_findings": 10,
+          "manual_review_items": 53,
           "found_criteria": [
             "1.3.1",
             "1.4.11",
             "2.1.1",
-            "4.1.2"
+            "4.1.2",
+            "4.1.3"
           ],
           "matched_expected_criteria": [
             "4.1.2",
@@ -4045,13 +4208,27 @@
           "findings": [
             {
               "rule": "AX-05/4.1.2",
-              "count": 1,
+              "count": 2,
               "criteria": [
                 "4.1.2"
               ]
             },
             {
+              "rule": "AX-09/4.1.3",
+              "count": 1,
+              "criteria": [
+                "4.1.3"
+              ]
+            },
+            {
               "rule": "AX-10/2.1.1",
+              "count": 2,
+              "criteria": [
+                "2.1.1"
+              ]
+            },
+            {
+              "rule": "AX-10/2.1.1-layer",
               "count": 1,
               "criteria": [
                 "2.1.1"
@@ -4059,14 +4236,14 @@
             },
             {
               "rule": "AX-10/2.1.1-operable",
-              "count": 1,
+              "count": 2,
               "criteria": [
                 "2.1.1"
               ]
             },
             {
               "rule": "AX-15/1.4.11-forced",
-              "count": 1,
+              "count": 2,
               "criteria": [
                 "1.3.1",
                 "1.4.11"
@@ -4075,7 +4252,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_dialog",
@@ -4088,13 +4265,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-combobox",
@@ -4105,11 +4282,12 @@
             "2.1.1"
           ],
           "status": "ok",
-          "automated_findings": 3,
-          "manual_review_items": 21,
+          "automated_findings": 6,
+          "manual_review_items": 53,
           "found_criteria": [
             "2.1.1",
-            "4.1.2"
+            "4.1.2",
+            "4.1.3"
           ],
           "matched_expected_criteria": [
             "4.1.2",
@@ -4124,8 +4302,15 @@
               ]
             },
             {
-              "rule": "AX-10/2.1.1",
+              "rule": "AX-09/4.1.3",
               "count": 1,
+              "criteria": [
+                "4.1.3"
+              ]
+            },
+            {
+              "rule": "AX-10/2.1.1",
+              "count": 3,
               "criteria": [
                 "2.1.1"
               ]
@@ -4140,7 +4325,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_combobox",
@@ -4152,13 +4337,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-menu",
@@ -4169,13 +4354,14 @@
             "2.1.1"
           ],
           "status": "ok",
-          "automated_findings": 4,
-          "manual_review_items": 22,
+          "automated_findings": 7,
+          "manual_review_items": 55,
           "found_criteria": [
             "1.3.1",
             "1.4.11",
             "2.1.1",
-            "4.1.2"
+            "4.1.2",
+            "4.1.3"
           ],
           "matched_expected_criteria": [
             "4.1.2",
@@ -4190,8 +4376,15 @@
               ]
             },
             {
-              "rule": "AX-10/2.1.1",
+              "rule": "AX-09/4.1.3",
               "count": 1,
+              "criteria": [
+                "4.1.3"
+              ]
+            },
+            {
+              "rule": "AX-10/2.1.1",
+              "count": 3,
               "criteria": [
                 "2.1.1"
               ]
@@ -4214,7 +4407,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_menu",
@@ -4226,13 +4419,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-switch",
@@ -4243,9 +4436,11 @@
             "2.1.1"
           ],
           "status": "ok",
-          "automated_findings": 3,
-          "manual_review_items": 22,
+          "automated_findings": 5,
+          "manual_review_items": 42,
           "found_criteria": [
+            "1.4.1",
+            "1.4.3",
             "2.1.1",
             "4.1.2"
           ],
@@ -4274,11 +4469,25 @@
               "criteria": [
                 "2.1.1"
               ]
+            },
+            {
+              "rule": "AX-15/1.4.3",
+              "count": 1,
+              "criteria": [
+                "1.4.3"
+              ]
+            },
+            {
+              "rule": "AX-38/1.4.1-state",
+              "count": 1,
+              "criteria": [
+                "1.4.1"
+              ]
             }
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_switch",
@@ -4290,13 +4499,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 43,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-alert",
@@ -4307,13 +4516,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 60,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_alert",
@@ -4324,13 +4533,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 58,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-table",
@@ -4341,13 +4550,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_table",
@@ -4358,13 +4567,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-tooltip",
@@ -4375,24 +4584,14 @@
             "1.4.13"
           ],
           "status": "ok",
-          "automated_findings": 1,
+          "automated_findings": 0,
           "manual_review_items": 22,
-          "found_criteria": [
-            "2.1.1"
-          ],
+          "found_criteria": [],
           "matched_expected_criteria": [],
-          "findings": [
-            {
-              "rule": "AX-10/2.1.1-inventory-static",
-              "count": 1,
-              "criteria": [
-                "2.1.1"
-              ]
-            }
-          ],
+          "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_tooltip",
@@ -4404,13 +4603,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-breadcrumb",
@@ -4422,7 +4621,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.3.1"
           ],
@@ -4440,7 +4639,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_breadcrumb",
@@ -4452,13 +4651,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-slider",
@@ -4469,7 +4668,7 @@
             "2.1.1"
           ],
           "status": "ok",
-          "automated_findings": 3,
+          "automated_findings": 2,
           "manual_review_items": 23,
           "found_criteria": [
             "2.1.1",
@@ -4487,13 +4686,6 @@
               ]
             },
             {
-              "rule": "AX-10/2.1.1-inventory-static",
-              "count": 1,
-              "criteria": [
-                "2.1.1"
-              ]
-            },
-            {
               "rule": "AX-23/2.5.7",
               "count": 1,
               "criteria": [
@@ -4503,7 +4695,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_slider",
@@ -4515,13 +4707,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-listbox",
@@ -4533,7 +4725,7 @@
           ],
           "status": "ok",
           "automated_findings": 6,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "2.1.1",
             "4.1.2"
@@ -4567,7 +4759,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_listbox",
@@ -4579,7 +4771,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [
             "3.3.2"
           ],
@@ -4595,7 +4787,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-form-errors",
@@ -4608,7 +4800,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "1.3.5",
             "3.3.1"
@@ -4634,7 +4826,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_form-errors",
@@ -4647,7 +4839,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 20,
+          "manual_review_items": 19,
           "found_criteria": [
             "1.3.5"
           ],
@@ -4663,7 +4855,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-required-fields",
@@ -4675,7 +4867,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.3.1",
             "1.3.5",
@@ -4710,7 +4902,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_required-fields",
@@ -4722,7 +4914,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.3.5"
           ],
@@ -4738,7 +4930,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-media-captions",
@@ -4750,7 +4942,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "1.2.2",
             "1.2.3"
@@ -4777,7 +4969,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "patterns-safe_media-captions",
@@ -4789,13 +4981,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-error_color_only",
@@ -4807,7 +4999,7 @@
           ],
           "status": "ok",
           "automated_findings": 4,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "1.3.5",
             "3.3.1",
@@ -4841,7 +5033,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-safe_error_color_only",
@@ -4853,7 +5045,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "1.3.5"
           ],
@@ -4869,7 +5061,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-status_color_only",
@@ -4880,13 +5072,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-safe_status_color_only",
@@ -4897,13 +5089,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-link_color_only",
@@ -4914,7 +5106,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.4.1"
           ],
@@ -4932,7 +5124,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-safe_link_color_only",
@@ -4943,13 +5135,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-chart_series_color_only",
@@ -4960,13 +5152,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-safe_chart_series_color_only",
@@ -4977,13 +5169,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-selection_color_only",
@@ -4994,14 +5186,26 @@
             "4.1.2"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 24,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
+          "automated_findings": 1,
+          "manual_review_items": 43,
+          "found_criteria": [
+            "1.4.1"
+          ],
+          "matched_expected_criteria": [
+            "1.4.1"
+          ],
+          "findings": [
+            {
+              "rule": "AX-38/1.4.1-state",
+              "count": 1,
+              "criteria": [
+                "1.4.1"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-safe_selection_color_only",
@@ -5013,13 +5217,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 41,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-placeholder_contrast",
@@ -5030,7 +5234,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.4.3",
             "3.3.2"
@@ -5056,7 +5260,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-safe_placeholder_contrast",
@@ -5067,13 +5271,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-disabled_state",
@@ -5084,13 +5288,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-safe_disabled_state",
@@ -5101,13 +5305,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-required_color_only",
@@ -5119,7 +5323,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.3.1",
             "1.3.5",
@@ -5153,7 +5357,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "color-safe_required_color_only",
@@ -5165,7 +5369,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.3.5"
           ],
@@ -5181,7 +5385,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-video_no_captions",
@@ -5192,7 +5396,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "1.2.2",
             "1.2.3"
@@ -5218,29 +5422,12 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-safe_video_no_captions",
           "mode": "safe",
           "path": "media/safe_video_no_captions.html",
-          "expected_criteria": [
-            "1.2.2"
-          ],
-          "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
-          "duration_ms": null,
-          "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
-        },
-        {
-          "id": "media-safe_captions_present_but_poor",
-          "mode": "safe",
-          "path": "media/safe_captions_present_but_poor.html",
           "expected_criteria": [
             "1.2.2"
           ],
@@ -5252,7 +5439,24 @@
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
+        },
+        {
+          "id": "media-safe_captions_present_but_poor",
+          "mode": "safe",
+          "path": "media/safe_captions_present_but_poor.html",
+          "expected_criteria": [
+            "1.2.2"
+          ],
+          "status": "ok",
+          "automated_findings": 0,
+          "manual_review_items": 21,
+          "found_criteria": [],
+          "matched_expected_criteria": [],
+          "findings": [],
+          "duration_ms": null,
+          "imported": true,
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-audio_no_transcript",
@@ -5263,7 +5467,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.2.1"
           ],
@@ -5281,7 +5485,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-safe_audio_no_transcript",
@@ -5292,13 +5496,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-safe_video_no_audio_description",
@@ -5310,13 +5514,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 20,
+          "manual_review_items": 19,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-live_no_captions",
@@ -5327,13 +5531,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-safe_live_no_captions",
@@ -5344,13 +5548,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-alert_by_sound_only",
@@ -5362,13 +5566,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-safe_alert_by_sound_only",
@@ -5380,13 +5584,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 57,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-autoplay_no_control",
@@ -5397,7 +5601,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.4.2"
           ],
@@ -5415,7 +5619,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-safe_autoplay_no_control",
@@ -5426,18 +5630,35 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "media-captions_unlabelled_track",
           "mode": "safe",
           "path": "media/captions_unlabelled_track.html",
+          "expected_criteria": [
+            "1.2.2"
+          ],
+          "status": "ok",
+          "automated_findings": 0,
+          "manual_review_items": 21,
+          "found_criteria": [],
+          "matched_expected_criteria": [],
+          "findings": [],
+          "duration_ms": null,
+          "imported": true,
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
+        },
+        {
+          "id": "media-safe_captions_unlabelled_track",
+          "mode": "safe",
+          "path": "media/safe_captions_unlabelled_track.html",
           "expected_criteria": [
             "1.2.2"
           ],
@@ -5449,24 +5670,7 @@
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
-        },
-        {
-          "id": "media-safe_captions_unlabelled_track",
-          "mode": "safe",
-          "path": "media/safe_captions_unlabelled_track.html",
-          "expected_criteria": [
-            "1.2.2"
-          ],
-          "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
-          "duration_ms": null,
-          "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-loading",
@@ -5476,10 +5680,9 @@
             "4.1.3"
           ],
           "status": "ok",
-          "automated_findings": 2,
+          "automated_findings": 1,
           "manual_review_items": 21,
           "found_criteria": [
-            "2.1.1",
             "4.1.3"
           ],
           "matched_expected_criteria": [
@@ -5492,18 +5695,11 @@
               "criteria": [
                 "4.1.3"
               ]
-            },
-            {
-              "rule": "AX-10/2.1.1-inventory-static",
-              "count": 1,
-              "criteria": [
-                "2.1.1"
-              ]
             }
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_loading",
@@ -5514,13 +5710,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-empty",
@@ -5532,13 +5728,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_empty",
@@ -5550,13 +5746,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-invalid",
@@ -5568,7 +5764,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "3.3.1"
           ],
@@ -5586,7 +5782,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_invalid",
@@ -5598,13 +5794,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-corrected",
@@ -5615,13 +5811,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_corrected",
@@ -5632,13 +5828,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-submitted",
@@ -5650,7 +5846,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "4.1.3"
           ],
@@ -5668,7 +5864,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_submitted",
@@ -5680,13 +5876,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-error",
@@ -5698,13 +5894,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_error",
@@ -5716,13 +5912,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-offline",
@@ -5734,7 +5930,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.4.3"
           ],
@@ -5750,7 +5946,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_offline",
@@ -5762,13 +5958,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-permission-denied",
@@ -5780,13 +5976,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_permission-denied",
@@ -5798,13 +5994,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-timed-out",
@@ -5816,7 +6012,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "1.4.3",
             "2.2.1",
@@ -5851,7 +6047,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_timed-out",
@@ -5863,13 +6059,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-busy",
@@ -5880,13 +6076,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "state-safe_busy",
@@ -5897,13 +6093,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "journey-booking-broken",
@@ -5916,14 +6112,52 @@
             "2.4.3"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
+          "automated_findings": 4,
+          "manual_review_items": 140,
+          "found_criteria": [
+            "1.3.5",
+            "3.2.3"
+          ],
+          "matched_expected_criteria": [
+            "3.2.3"
+          ],
+          "findings": [
+            {
+              "rule": "AX-14/1.3.5-missing",
+              "count": 2,
+              "criteria": [
+                "1.3.5"
+              ]
+            },
+            {
+              "rule": "AX-29/3.2.3",
+              "count": 2,
+              "criteria": [
+                "3.2.3"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "1.3.5",
+              "3.2.3"
+            ],
+            "automated_findings": 4,
+            "manual_review_items": 118,
+            "credited": [
+              "1.3.5",
+              "3.2.3"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-booking-broken",
+              "steps_pages": 5,
+              "site_anchored_findings": 2,
+              "page_anchored_findings": 2
+            }
+          }
         },
         {
           "id": "journey-booking-correct",
@@ -5936,14 +6170,40 @@
             "2.4.3"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
+          "automated_findings": 1,
+          "manual_review_items": 165,
+          "found_criteria": [
+            "1.3.5"
+          ],
           "matched_expected_criteria": [],
-          "findings": [],
+          "findings": [
+            {
+              "rule": "AX-14/1.3.5-missing",
+              "count": 1,
+              "criteria": [
+                "1.3.5"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "1.3.5"
+            ],
+            "automated_findings": 1,
+            "manual_review_items": 143,
+            "credited": [
+              "1.3.5"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-booking-correct",
+              "steps_pages": 6,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 1
+            }
+          }
         },
         {
           "id": "journey-signin-broken",
@@ -5955,8 +6215,8 @@
             "2.1.1"
           ],
           "status": "ok",
-          "automated_findings": 2,
-          "manual_review_items": 21,
+          "automated_findings": 4,
+          "manual_review_items": 91,
           "found_criteria": [
             "1.3.5",
             "3.3.8"
@@ -5967,14 +6227,14 @@
           "findings": [
             {
               "rule": "AX-14/1.3.5-missing",
-              "count": 1,
+              "count": 2,
               "criteria": [
                 "1.3.5"
               ]
             },
             {
               "rule": "AX-20/3.3.8",
-              "count": 1,
+              "count": 2,
               "criteria": [
                 "3.3.8"
               ]
@@ -5982,7 +6242,22 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "1.3.5",
+              "3.3.8"
+            ],
+            "automated_findings": 2,
+            "manual_review_items": 71,
+            "credited": [],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-signin-broken",
+              "steps_pages": 3,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 2
+            }
+          }
         },
         {
           "id": "journey-signin-correct",
@@ -5995,13 +6270,25 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 115,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [],
+            "automated_findings": 0,
+            "manual_review_items": 95,
+            "credited": [],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-signin-correct",
+              "steps_pages": 4,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-consistent-help-broken",
@@ -6013,14 +6300,74 @@
             "3.2.4"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
+          "automated_findings": 16,
+          "manual_review_items": 143,
+          "found_criteria": [
+            "2.4.5",
+            "3.2.3",
+            "3.2.4",
+            "3.2.6"
+          ],
+          "matched_expected_criteria": [
+            "3.2.6",
+            "3.2.3",
+            "3.2.4"
+          ],
+          "findings": [
+            {
+              "rule": "AX-21/3.2.6",
+              "count": 10,
+              "criteria": [
+                "3.2.6"
+              ]
+            },
+            {
+              "rule": "AX-29/2.4.5",
+              "count": 2,
+              "criteria": [
+                "2.4.5"
+              ]
+            },
+            {
+              "rule": "AX-29/3.2.3",
+              "count": 2,
+              "criteria": [
+                "3.2.3"
+              ]
+            },
+            {
+              "rule": "AX-29/3.2.4",
+              "count": 2,
+              "criteria": [
+                "3.2.4"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "2.4.5",
+              "3.2.3",
+              "3.2.4",
+              "3.2.6"
+            ],
+            "automated_findings": 16,
+            "manual_review_items": 121,
+            "credited": [
+              "2.4.5",
+              "3.2.3",
+              "3.2.4",
+              "3.2.6"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-consistent-help-broken",
+              "steps_pages": 5,
+              "site_anchored_findings": 16,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-consistent-help-correct",
@@ -6032,14 +6379,40 @@
             "3.2.4"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
+          "automated_findings": 2,
+          "manual_review_items": 143,
+          "found_criteria": [
+            "2.4.5"
+          ],
           "matched_expected_criteria": [],
-          "findings": [],
+          "findings": [
+            {
+              "rule": "AX-29/2.4.5",
+              "count": 2,
+              "criteria": [
+                "2.4.5"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "2.4.5"
+            ],
+            "automated_findings": 2,
+            "manual_review_items": 121,
+            "credited": [
+              "2.4.5"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-consistent-help-correct",
+              "steps_pages": 5,
+              "site_anchored_findings": 2,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-destructive-broken",
@@ -6051,14 +6424,40 @@
             "2.4.3"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
+          "automated_findings": 3,
+          "manual_review_items": 95,
+          "found_criteria": [
+            "2.4.5"
+          ],
           "matched_expected_criteria": [],
-          "findings": [],
+          "findings": [
+            {
+              "rule": "AX-29/2.4.5",
+              "count": 3,
+              "criteria": [
+                "2.4.5"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "2.4.5"
+            ],
+            "automated_findings": 3,
+            "manual_review_items": 73,
+            "credited": [
+              "2.4.5"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-destructive-broken",
+              "steps_pages": 3,
+              "site_anchored_findings": 3,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-destructive-correct",
@@ -6071,13 +6470,25 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 119,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [],
+            "automated_findings": 0,
+            "manual_review_items": 97,
+            "credited": [],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-destructive-correct",
+              "steps_pages": 4,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-consent-broken",
@@ -6089,12 +6500,13 @@
             "1.3.1"
           ],
           "status": "ok",
-          "automated_findings": 4,
-          "manual_review_items": 22,
+          "automated_findings": 9,
+          "manual_review_items": 93,
           "found_criteria": [
             "1.3.1",
             "1.4.11",
             "2.1.1",
+            "2.4.5",
             "4.1.2"
           ],
           "matched_expected_criteria": [
@@ -6111,30 +6523,56 @@
             },
             {
               "rule": "AX-10/2.1.1",
-              "count": 1,
+              "count": 2,
               "criteria": [
                 "2.1.1"
               ]
             },
             {
               "rule": "AX-10/2.1.1-operable",
-              "count": 1,
+              "count": 2,
               "criteria": [
                 "2.1.1"
               ]
             },
             {
               "rule": "AX-15/1.4.11-forced",
-              "count": 1,
+              "count": 2,
               "criteria": [
                 "1.3.1",
                 "1.4.11"
+              ]
+            },
+            {
+              "rule": "AX-29/2.4.5",
+              "count": 2,
+              "criteria": [
+                "2.4.5"
               ]
             }
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "1.3.1",
+              "1.4.11",
+              "2.1.1",
+              "2.4.5"
+            ],
+            "automated_findings": 5,
+            "manual_review_items": 72,
+            "credited": [
+              "2.4.5"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-consent-broken",
+              "steps_pages": 3,
+              "site_anchored_findings": 2,
+              "page_anchored_findings": 3
+            }
+          }
         },
         {
           "id": "journey-consent-correct",
@@ -6146,14 +6584,48 @@
             "1.3.1"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
+          "automated_findings": 4,
+          "manual_review_items": 135,
+          "found_criteria": [
+            "2.4.5",
+            "4.1.3"
+          ],
           "matched_expected_criteria": [],
-          "findings": [],
+          "findings": [
+            {
+              "rule": "AX-09/4.1.3",
+              "count": 2,
+              "criteria": [
+                "4.1.3"
+              ]
+            },
+            {
+              "rule": "AX-29/2.4.5",
+              "count": 2,
+              "criteria": [
+                "2.4.5"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "2.4.5"
+            ],
+            "automated_findings": 2,
+            "manual_review_items": 73,
+            "credited": [
+              "2.4.5"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-consent-correct",
+              "steps_pages": 3,
+              "site_anchored_findings": 2,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-navigate-broken",
@@ -6164,14 +6636,42 @@
             "3.2.4"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
+          "automated_findings": 2,
+          "manual_review_items": 119,
+          "found_criteria": [
+            "2.4.5"
+          ],
+          "matched_expected_criteria": [
+            "2.4.5"
+          ],
+          "findings": [
+            {
+              "rule": "AX-29/2.4.5",
+              "count": 2,
+              "criteria": [
+                "2.4.5"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "2.4.5"
+            ],
+            "automated_findings": 2,
+            "manual_review_items": 97,
+            "credited": [
+              "2.4.5"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-navigate-broken",
+              "steps_pages": 4,
+              "site_anchored_findings": 2,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-navigate-correct",
@@ -6183,13 +6683,25 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 141,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [],
+            "automated_findings": 0,
+            "manual_review_items": 120,
+            "credited": [],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-navigate-correct",
+              "steps_pages": 5,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-signup-broken",
@@ -6201,8 +6713,83 @@
             "3.3.1"
           ],
           "status": "ok",
+          "automated_findings": 4,
+          "manual_review_items": 114,
+          "found_criteria": [
+            "1.3.5"
+          ],
+          "matched_expected_criteria": [],
+          "findings": [
+            {
+              "rule": "AX-14/1.3.5-missing",
+              "count": 4,
+              "criteria": [
+                "1.3.5"
+              ]
+            }
+          ],
+          "duration_ms": null,
+          "imported": true,
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "1.3.5"
+            ],
+            "automated_findings": 3,
+            "manual_review_items": 94,
+            "credited": [],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-signup-broken",
+              "steps_pages": 4,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 3
+            }
+          }
+        },
+        {
+          "id": "journey-signup-correct",
+          "mode": "safe",
+          "path": "journeys/signup/correct/index.html",
+          "expected_criteria": [
+            "3.3.7",
+            "3.3.4",
+            "3.3.1"
+          ],
+          "status": "ok",
+          "automated_findings": 0,
+          "manual_review_items": 138,
+          "found_criteria": [],
+          "matched_expected_criteria": [],
+          "findings": [],
+          "duration_ms": null,
+          "imported": true,
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [],
+            "automated_findings": 0,
+            "manual_review_items": 118,
+            "credited": [],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-signup-correct",
+              "steps_pages": 5,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 0
+            }
+          }
+        },
+        {
+          "id": "journey-checkout-broken",
+          "mode": "tp",
+          "path": "journeys/checkout/broken/index.html",
+          "expected_criteria": [
+            "3.3.4",
+            "3.3.7",
+            "2.4.5",
+            "3.2.3"
+          ],
+          "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 21,
+          "manual_review_items": 118,
           "found_criteria": [
             "1.3.5"
           ],
@@ -6218,46 +6805,23 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
-        },
-        {
-          "id": "journey-signup-correct",
-          "mode": "safe",
-          "path": "journeys/signup/correct/index.html",
-          "expected_criteria": [
-            "3.3.7",
-            "3.3.4",
-            "3.3.1"
-          ],
-          "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 21,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
-          "duration_ms": null,
-          "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
-        },
-        {
-          "id": "journey-checkout-broken",
-          "mode": "tp",
-          "path": "journeys/checkout/broken/index.html",
-          "expected_criteria": [
-            "3.3.4",
-            "3.3.7",
-            "2.4.5",
-            "3.2.3"
-          ],
-          "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
-          "duration_ms": null,
-          "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "1.3.5"
+            ],
+            "automated_findings": 1,
+            "manual_review_items": 96,
+            "credited": [
+              "1.3.5"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-checkout-broken",
+              "steps_pages": 4,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 1
+            }
+          }
         },
         {
           "id": "journey-checkout-correct",
@@ -6271,13 +6835,25 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 141,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [],
+            "automated_findings": 0,
+            "manual_review_items": 119,
+            "credited": [],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-checkout-correct",
+              "steps_pages": 5,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 0
+            }
+          }
         },
         {
           "id": "journey-session-broken",
@@ -6289,16 +6865,24 @@
             "3.3.7"
           ],
           "status": "ok",
-          "automated_findings": 1,
-          "manual_review_items": 21,
+          "automated_findings": 3,
+          "manual_review_items": 91,
           "found_criteria": [
-            "1.3.5"
+            "1.3.5",
+            "4.1.3"
           ],
           "matched_expected_criteria": [],
           "findings": [
             {
-              "rule": "AX-14/1.3.5-missing",
+              "rule": "AX-09/4.1.3-phrase",
               "count": 1,
+              "criteria": [
+                "4.1.3"
+              ]
+            },
+            {
+              "rule": "AX-14/1.3.5-missing",
+              "count": 2,
               "criteria": [
                 "1.3.5"
               ]
@@ -6306,7 +6890,24 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "1.3.5",
+              "4.1.3"
+            ],
+            "automated_findings": 2,
+            "manual_review_items": 71,
+            "credited": [
+              "4.1.3"
+            ],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-session-broken",
+              "steps_pages": 3,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 2
+            }
+          }
         },
         {
           "id": "journey-session-correct",
@@ -6318,8 +6919,8 @@
             "3.3.7"
           ],
           "status": "ok",
-          "automated_findings": 1,
-          "manual_review_items": 21,
+          "automated_findings": 3,
+          "manual_review_items": 113,
           "found_criteria": [
             "1.3.5"
           ],
@@ -6327,7 +6928,7 @@
           "findings": [
             {
               "rule": "AX-14/1.3.5-missing",
-              "count": 1,
+              "count": 3,
               "criteria": [
                 "1.3.5"
               ]
@@ -6335,7 +6936,21 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+          "journey_pages": {
+            "found_criteria": [
+              "1.3.5"
+            ],
+            "automated_findings": 2,
+            "manual_review_items": 93,
+            "credited": [],
+            "attribution": {
+              "subject": "a11y-benchmark-journey-pages-journey-session-correct",
+              "steps_pages": 4,
+              "site_anchored_findings": 0,
+              "page_anchored_findings": 2
+            }
+          }
         },
         {
           "id": "scenario-keyboard_trap",
@@ -6345,14 +6960,34 @@
             "2.1.2"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 22,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
+          "automated_findings": 2,
+          "manual_review_items": 56,
+          "found_criteria": [
+            "2.1.2",
+            "2.4.3"
+          ],
+          "matched_expected_criteria": [
+            "2.1.2"
+          ],
+          "findings": [
+            {
+              "rule": "AX-08/2.1.2",
+              "count": 1,
+              "criteria": [
+                "2.1.2"
+              ]
+            },
+            {
+              "rule": "AX-08/2.4.3",
+              "count": 1,
+              "criteria": [
+                "2.4.3"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_keyboard_trap",
@@ -6362,14 +6997,24 @@
             "2.1.2"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 24,
-          "found_criteria": [],
+          "automated_findings": 2,
+          "manual_review_items": 55,
+          "found_criteria": [
+            "2.4.3"
+          ],
           "matched_expected_criteria": [],
-          "findings": [],
+          "findings": [
+            {
+              "rule": "AX-08/2.4.3-submit-order",
+              "count": 2,
+              "criteria": [
+                "2.4.3"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-overlay_focus_trap",
@@ -6379,14 +7024,34 @@
             "2.4.3"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 22,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
+          "automated_findings": 2,
+          "manual_review_items": 54,
+          "found_criteria": [
+            "2.4.3",
+            "4.1.2"
+          ],
+          "matched_expected_criteria": [
+            "2.4.3"
+          ],
+          "findings": [
+            {
+              "rule": "AX-08/2.4.3-layer-entry",
+              "count": 1,
+              "criteria": [
+                "2.4.3"
+              ]
+            },
+            {
+              "rule": "AX-09/4.1.2-layer-exposed",
+              "count": 1,
+              "criteria": [
+                "4.1.2"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_overlay_focus_trap",
@@ -6397,13 +7062,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 52,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-async_validation",
@@ -6415,6 +7080,54 @@
           ],
           "status": "ok",
           "automated_findings": 1,
+          "manual_review_items": 20,
+          "found_criteria": [
+            "4.1.3"
+          ],
+          "matched_expected_criteria": [
+            "4.1.3"
+          ],
+          "findings": [
+            {
+              "rule": "AX-09/4.1.3-phrase",
+              "count": 1,
+              "criteria": [
+                "4.1.3"
+              ]
+            }
+          ],
+          "duration_ms": null,
+          "imported": true,
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
+        },
+        {
+          "id": "scenario-safe_async_validation",
+          "mode": "safe",
+          "path": "scenarios/safe_async_validation.html",
+          "expected_criteria": [
+            "4.1.3",
+            "3.3.1"
+          ],
+          "status": "ok",
+          "automated_findings": 0,
+          "manual_review_items": 21,
+          "found_criteria": [],
+          "matched_expected_criteria": [],
+          "findings": [],
+          "duration_ms": null,
+          "imported": true,
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
+        },
+        {
+          "id": "scenario-infinite_scroll",
+          "mode": "tp",
+          "path": "scenarios/infinite_scroll.html",
+          "expected_criteria": [
+            "2.4.3",
+            "4.1.3"
+          ],
+          "status": "ok",
+          "automated_findings": 1,
           "manual_review_items": 21,
           "found_criteria": [
             "4.1.3"
@@ -6433,55 +7146,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
-        },
-        {
-          "id": "scenario-safe_async_validation",
-          "mode": "safe",
-          "path": "scenarios/safe_async_validation.html",
-          "expected_criteria": [
-            "4.1.3",
-            "3.3.1"
-          ],
-          "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 22,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
-          "duration_ms": null,
-          "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
-        },
-        {
-          "id": "scenario-infinite_scroll",
-          "mode": "tp",
-          "path": "scenarios/infinite_scroll.html",
-          "expected_criteria": [
-            "2.4.3",
-            "4.1.3"
-          ],
-          "status": "ok",
-          "automated_findings": 1,
-          "manual_review_items": 22,
-          "found_criteria": [
-            "4.1.3"
-          ],
-          "matched_expected_criteria": [
-            "4.1.3"
-          ],
-          "findings": [
-            {
-              "rule": "AX-09/4.1.3-phrase",
-              "count": 1,
-              "criteria": [
-                "4.1.3"
-              ]
-            }
-          ],
-          "duration_ms": null,
-          "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_infinite_scroll",
@@ -6493,13 +7158,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-data_dashboard",
@@ -6511,7 +7176,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.1.1"
           ],
@@ -6529,7 +7194,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_data_dashboard",
@@ -6541,13 +7206,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-meaningful_sequence",
@@ -6558,7 +7223,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.3.2"
           ],
@@ -6576,7 +7241,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_meaningful_sequence",
@@ -6587,18 +7252,36 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-live_chat",
           "mode": "tp",
           "path": "scenarios/live_chat.html",
+          "expected_criteria": [
+            "4.1.3",
+            "1.3.1"
+          ],
+          "status": "ok",
+          "automated_findings": 0,
+          "manual_review_items": 21,
+          "found_criteria": [],
+          "matched_expected_criteria": [],
+          "findings": [],
+          "duration_ms": null,
+          "imported": true,
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
+        },
+        {
+          "id": "scenario-safe_live_chat",
+          "mode": "safe",
+          "path": "scenarios/safe_live_chat.html",
           "expected_criteria": [
             "4.1.3",
             "1.3.1"
@@ -6611,25 +7294,7 @@
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
-        },
-        {
-          "id": "scenario-safe_live_chat",
-          "mode": "safe",
-          "path": "scenarios/safe_live_chat.html",
-          "expected_criteria": [
-            "4.1.3",
-            "1.3.1"
-          ],
-          "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 23,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
-          "duration_ms": null,
-          "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-text_spacing",
@@ -6640,7 +7305,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.4.12"
           ],
@@ -6658,7 +7323,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_text_spacing",
@@ -6669,13 +7334,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-forced_colors",
@@ -6687,13 +7352,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_forced_colors",
@@ -6705,13 +7370,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-orientation_lock",
@@ -6723,7 +7388,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "1.3.1",
             "1.3.4"
@@ -6749,7 +7414,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_orientation_lock",
@@ -6761,13 +7426,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-rtl_mixed_language",
@@ -6778,7 +7443,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "3.1.2"
           ],
@@ -6796,7 +7461,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_rtl_mixed_language",
@@ -6807,13 +7472,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-label_in_name",
@@ -6824,7 +7489,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "2.5.3"
           ],
@@ -6842,7 +7507,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_label_in_name",
@@ -6853,13 +7518,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-dragging_required",
@@ -6870,7 +7535,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "2.5.7"
           ],
@@ -6888,7 +7553,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_dragging_required",
@@ -6899,13 +7564,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-touch_targets",
@@ -6917,7 +7582,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "2.5.8"
           ],
@@ -6935,7 +7600,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_touch_targets",
@@ -6947,13 +7612,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-pointer_cancellation",
@@ -6964,7 +7629,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "2.5.2"
           ],
@@ -6982,7 +7647,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_pointer_cancellation",
@@ -6993,13 +7658,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 42,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-change_on_focus",
@@ -7010,7 +7675,7 @@
           ],
           "status": "ok",
           "automated_findings": 3,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [
             "2.1.1",
             "2.4.7",
@@ -7044,7 +7709,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_change_on_focus",
@@ -7055,13 +7720,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 55,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-change_on_input",
@@ -7071,14 +7736,34 @@
             "3.2.2"
           ],
           "status": "ok",
-          "automated_findings": 0,
-          "manual_review_items": 22,
-          "found_criteria": [],
-          "matched_expected_criteria": [],
-          "findings": [],
+          "automated_findings": 2,
+          "manual_review_items": 55,
+          "found_criteria": [
+            "3.2.2",
+            "4.1.3"
+          ],
+          "matched_expected_criteria": [
+            "3.2.2"
+          ],
+          "findings": [
+            {
+              "rule": "AX-09/3.2.2",
+              "count": 1,
+              "criteria": [
+                "3.2.2"
+              ]
+            },
+            {
+              "rule": "AX-09/4.1.3",
+              "count": 1,
+              "criteria": [
+                "4.1.3"
+              ]
+            }
+          ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_change_on_input",
@@ -7089,13 +7774,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 55,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-error_suggestion",
@@ -7106,13 +7791,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_error_suggestion",
@@ -7123,13 +7808,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-disabled_state",
@@ -7141,13 +7826,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_disabled_state",
@@ -7159,13 +7844,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-motion_actuation",
@@ -7176,7 +7861,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "2.5.4"
           ],
@@ -7194,7 +7879,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "scenario-safe_motion_actuation",
@@ -7205,13 +7890,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-email_table_layout",
@@ -7223,7 +7908,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [
             "1.1.1",
             "1.3.1"
@@ -7250,7 +7935,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-safe_email_table_layout",
@@ -7262,13 +7947,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-email_contrast_darkmode",
@@ -7279,13 +7964,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-safe_email_contrast_darkmode",
@@ -7296,13 +7981,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-epub_no_metadata",
@@ -7313,13 +7998,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-safe_epub_no_metadata",
@@ -7330,13 +8015,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-authoring_generates_bad_markup",
@@ -7348,7 +8033,7 @@
           ],
           "status": "ok",
           "automated_findings": 8,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "1.1.1",
             "1.3.1",
@@ -7400,7 +8085,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-safe_authoring_generates_bad_markup",
@@ -7412,13 +8097,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 23,
+          "manual_review_items": 22,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-chatbot_transcript",
@@ -7431,7 +8116,7 @@
           ],
           "status": "ok",
           "automated_findings": 8,
-          "manual_review_items": 21,
+          "manual_review_items": 20,
           "found_criteria": [
             "1.3.1",
             "1.4.11",
@@ -7475,7 +8160,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "surface-safe_chatbot_transcript",
@@ -7488,13 +8173,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 21,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-flash_10hz_large_area",
@@ -7506,7 +8191,7 @@
           ],
           "status": "ok",
           "automated_findings": 2,
-          "manual_review_items": 20,
+          "manual_review_items": 53,
           "found_criteria": [
             "1.3.3",
             "2.3.1"
@@ -7532,7 +8217,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-safe_flash_10hz_large_area",
@@ -7544,7 +8229,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 20,
+          "manual_review_items": 31,
           "found_criteria": [
             "1.3.3"
           ],
@@ -7560,7 +8245,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-red_flash",
@@ -7571,7 +8256,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 20,
+          "manual_review_items": 31,
           "found_criteria": [
             "2.3.1"
           ],
@@ -7589,7 +8274,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-safe_red_flash",
@@ -7600,7 +8285,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 20,
+          "manual_review_items": 31,
           "found_criteria": [
             "1.3.3"
           ],
@@ -7616,7 +8301,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-safe_flash_small_area",
@@ -7627,13 +8312,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 24,
+          "manual_review_items": 23,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-three_flashes_exactly",
@@ -7645,7 +8330,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 20,
+          "manual_review_items": 53,
           "found_criteria": [
             "1.3.3"
           ],
@@ -7661,7 +8346,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-safe_three_flashes_exactly",
@@ -7673,7 +8358,7 @@
           ],
           "status": "ok",
           "automated_findings": 1,
-          "manual_review_items": 20,
+          "manual_review_items": 31,
           "found_criteria": [
             "1.3.3"
           ],
@@ -7689,7 +8374,7 @@
           ],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-animation_from_interaction",
@@ -7700,13 +8385,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 21,
+          "manual_review_items": 40,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         },
         {
           "id": "flash-safe_animation_from_interaction",
@@ -7717,13 +8402,13 @@
           ],
           "status": "ok",
           "automated_findings": 0,
-          "manual_review_items": 22,
+          "manual_review_items": 56,
           "found_criteria": [],
           "matched_expected_criteria": [],
           "findings": [],
           "duration_ms": null,
           "imported": true,
-          "source_output_sha256": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505"
+          "source_output_sha256": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5"
         }
       ]
     }

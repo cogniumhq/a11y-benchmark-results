@@ -7,7 +7,7 @@
       "id": "cognium-conformis",
       "name": "Cognium Autonomous Loop",
       "vendor": "Cognium",
-      "version": "git:b4692e3f375e5f45d7ca00d3168177c40cf5c320; a11y/html@1.11.0 + tech/html-aria@1.5.1",
+      "version": "git:6b5c781a31b0258a5e3977ffbaeed4e676ac724d; a11y/html@1.11.0 + tech/html-aria@1.5.1",
       "surface_type": "site-scanner",
       "measurement_lane": "automated",
       "execution_status": "executed",
@@ -19,7 +19,7 @@
         "independence": "independent-engine",
         "wrapper_of": null
       },
-      "metric_treatment": "Measured as the Cognium Autonomous Loop site-scanner configuration at main over all 214 declared entry pages, zero flows, exploration depth 0, without the optional axe-core cross-check; browser passes ran in the pinned Playwright image (see method.md).",
+      "metric_treatment": "Measured as the Cognium Autonomous Loop site-scanner configuration at main over all 214 declared entry pages at exploration depth 1, with each of the 18 journey cases also scanned as its own subject over its declared steps pages at depth 0, zero flows, without the optional axe-core cross-check; browser passes ran in the pinned Playwright image (see method.md).",
       "sources": [
         "https://github.com/cogniumhq/conformis"
       ]

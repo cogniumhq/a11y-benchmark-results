@@ -118,17 +118,23 @@ reporting, and which is scored as a miss), and the `scenario-forced_colors`
 false positive closed. The figure is a floor for the same reasons as before.
 
 `2026-12-18-v0.1.0-latest-browser-served-conformis-main` runs Cognium Autonomous Loop
-at `main` (`b4692e3f`, `a11y/html@1.11.0`, `tech/html-aria@1.5.1`) on the same
-214-page case list, **at the same corpus revision `30e5f3ea`** and in the same
-lane (exploration depth 0). It reads 75 of 107 known-defect pages
-target-detected, 105 of 183 declared criteria matched and 107 of 107 corrected
-controls target-clean, with no errors. This is the current Cognium Autonomous Loop
-result for this lane and scope. Against the 2026-12-13 bundle it is one
-known-defect case and two declared criteria lower, all from one deliberate
-change: the static role check no longer takes an element's pointer cursor alone
-as evidence that it is a component, so `patterns-tooltip` loses its only match
-(4.1.2) and `patterns-slider` keeps 2.1.1 but loses 4.1.2. Nothing else
-changed. The figure is a floor for the same reasons as before.
+at `main` (`6b5c781a`, `a11y/html@1.11.0`, `tech/html-aria@1.5.1`) on the same
+214-case list, **at the same corpus revision `30e5f3ea`**, on lane
+`latest-browser-served` **at exploration depth 1 with journey subjects**. It reads
+82 of 107 known-defect pages target-detected, 114 of 183 declared criteria
+matched and 107 of 107 corrected controls target-clean, with no errors. This is
+the current Cognium Autonomous Loop result for this lane and scope. It is the
+first bundle of this lane measured the new way: since a11y-benchmark#150 and #151
+the lane explores one level of state after each page loads and credits each of
+its 18 journey cases from a scan of its own steps pages, where the 2026-12-13
+bundle was scanned at depth 0 without them. The two are therefore not like for
+like. Of the +6 known-defect cases against 76 of 107, +7 come from the method (+4
+from exploration, +3 from the journey subjects) and −1 from the product
+(`patterns-tooltip`, which a deliberate change to the static role check no
+longer reports; `patterns-slider` keeps 2.1.1 but loses 4.1.2 by the same
+change). `journey-checkout-broken` is not credited (see the bundle's limits).
+The figure is still a floor: five known-defect cases cannot be passed by any
+tool, and the journey subjects are scanned without exploration or flows.
 
 ## Validate
 

@@ -437,7 +437,7 @@
       "tools": [
         {
           "name": "Cognium Autonomous Loop",
-          "version": "git:b4692e3f375e5f45d7ca00d3168177c40cf5c320; a11y/html@1.11.0 + tech/html-aria@1.5.1"
+          "version": "git:6b5c781a31b0258a5e3977ffbaeed4e676ac724d; a11y/html@1.11.0 + tech/html-aria@1.5.1"
         }
       ],
       "supersedes": null,

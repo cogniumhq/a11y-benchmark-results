@@ -8,19 +8,19 @@
   },
   "run": {
     "id": "2026-12-18-v0.1.0-latest-browser-served-conformis-main-cognium",
-    "started_at": "2026-12-18T19:49:10.880Z",
-    "completed_at": "2026-12-18T20:28:40.786Z",
+    "started_at": "2026-12-19T01:17:22.487Z",
+    "completed_at": "2026-12-19T02:09:49.487Z",
     "repeat": 1,
     "tool": {
       "name": "Cognium Autonomous Loop",
-      "version": "git:b4692e3f375e5f45d7ca00d3168177c40cf5c320; a11y/html@1.11.0 + tech/html-aria@1.5.1",
+      "version": "git:6b5c781a31b0258a5e3977ffbaeed4e676ac724d; a11y/html@1.11.0 + tech/html-aria@1.5.1",
       "engine_family": "Conformis a11y/html and tech/html-aria",
       "tool_surface": "site scan with subject-declared entry pages",
       "independence": "independent-engine"
     },
     "environment": {
       "os": "linux/x64",
-      "runtime": "Cognium Autonomous Loop browser driver 0.34.6; static-html driver 0.4.19",
+      "runtime": "Cognium Autonomous Loop browser driver 0.34.6; static-html driver 0.4.20",
       "browser": "Chromium",
       "browser_version": "149.0.7827.55",
       "viewport": {
@@ -51,7 +51,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -65,7 +65,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -89,7 +89,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -103,7 +103,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -127,7 +127,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -141,7 +141,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -155,7 +155,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -179,7 +179,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -193,7 +193,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -207,7 +207,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -231,7 +231,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -255,7 +255,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -279,7 +279,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -303,7 +303,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -327,7 +327,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -341,7 +341,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -365,7 +365,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -379,7 +379,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -403,7 +403,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -427,7 +427,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -451,7 +451,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -465,7 +465,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -489,7 +489,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -503,7 +503,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -527,7 +527,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -541,7 +541,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -565,7 +565,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -589,7 +589,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -613,7 +613,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -637,7 +637,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -661,7 +661,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -675,7 +675,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -699,7 +699,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -713,7 +713,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -737,7 +737,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -761,7 +761,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -785,7 +785,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -809,7 +809,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -833,7 +833,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -857,7 +857,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -881,7 +881,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -905,7 +905,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -929,7 +929,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -953,7 +953,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -977,7 +977,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1001,7 +1001,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1025,7 +1025,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1049,7 +1049,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1073,7 +1073,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1097,7 +1097,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1121,7 +1121,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1145,7 +1145,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1169,7 +1169,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1193,7 +1193,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1217,7 +1217,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1241,7 +1241,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1265,7 +1265,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1289,7 +1289,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1303,7 +1303,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1327,7 +1327,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1341,7 +1341,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1365,7 +1365,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1379,7 +1379,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1403,7 +1403,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1417,7 +1417,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1441,7 +1441,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1455,7 +1455,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1479,7 +1479,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1493,7 +1493,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1517,7 +1517,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1531,7 +1531,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1555,7 +1555,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1569,7 +1569,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1593,7 +1593,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1607,7 +1607,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1631,7 +1631,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1645,7 +1645,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1669,7 +1669,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1683,7 +1683,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1707,7 +1707,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1721,7 +1721,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1745,7 +1745,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1759,7 +1759,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1783,7 +1783,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1797,7 +1797,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1821,7 +1821,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1835,7 +1835,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1859,7 +1859,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1873,7 +1873,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1887,7 +1887,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1911,7 +1911,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1925,7 +1925,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1939,7 +1939,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -1958,26 +1958,26 @@
           "criterion": "4.1.2",
           "native_rule_id": "AX-05/4.1.2",
           "verdict": "fail",
-          "findings": 1,
+          "findings": 2,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         },
         {
           "criterion": "2.1.1",
-          "native_rule_id": "AX-10/2.1.1 | AX-10/2.1.1-operable",
+          "native_rule_id": "AX-10/2.1.1 | AX-10/2.1.1-layer | AX-10/2.1.1-operable",
           "verdict": "fail",
-          "findings": 2,
+          "findings": 5,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -1991,7 +1991,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2015,7 +2015,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2029,7 +2029,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2043,7 +2043,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2067,7 +2067,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2076,12 +2076,12 @@
           "criterion": "2.1.1",
           "native_rule_id": "AX-10/2.1.1 | AX-10/2.1.1-operable",
           "verdict": "fail",
-          "findings": 2,
+          "findings": 4,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2105,7 +2105,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2119,7 +2119,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2143,7 +2143,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2152,12 +2152,12 @@
           "criterion": "2.1.1",
           "native_rule_id": "AX-10/2.1.1 | AX-10/2.1.1-operable",
           "verdict": "fail",
-          "findings": 2,
+          "findings": 4,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2181,7 +2181,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2195,7 +2195,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2219,7 +2219,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2233,7 +2233,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2257,7 +2257,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2271,7 +2271,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2295,7 +2295,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2319,7 +2319,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2343,7 +2343,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2367,7 +2367,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2391,7 +2391,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2405,7 +2405,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2429,7 +2429,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2443,7 +2443,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2467,7 +2467,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2481,7 +2481,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2505,7 +2505,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2519,7 +2519,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2543,21 +2543,21 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
         },
         {
           "criterion": "2.1.1",
-          "native_rule_id": "AX-10/2.1.1 | AX-10/2.1.1-inventory-static",
+          "native_rule_id": "AX-10/2.1.1",
           "verdict": "fail",
-          "findings": 2,
+          "findings": 1,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2581,7 +2581,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2595,7 +2595,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2619,7 +2619,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2633,7 +2633,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2657,7 +2657,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2671,7 +2671,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2695,7 +2695,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2709,7 +2709,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2723,7 +2723,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2747,7 +2747,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2761,7 +2761,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2775,7 +2775,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2799,7 +2799,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2813,7 +2813,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2837,7 +2837,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2851,7 +2851,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2875,7 +2875,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2889,7 +2889,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2913,7 +2913,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2927,7 +2927,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2951,7 +2951,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -2965,7 +2965,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -2989,7 +2989,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3003,7 +3003,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3027,7 +3027,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3051,7 +3051,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3075,7 +3075,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -3099,7 +3099,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3123,7 +3123,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3147,7 +3147,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3160,19 +3160,19 @@
       "status": "completed",
       "declared_state": "suite-declared page or flow state",
       "state_reached": true,
-      "target_observability": "unknown",
+      "target_observability": "observed",
       "outcomes": [
         {
           "criterion": "1.4.1",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-38/1.4.1-state",
+          "verdict": "fail",
+          "findings": 1,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         },
@@ -3185,7 +3185,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3209,7 +3209,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3223,7 +3223,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3247,7 +3247,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -3271,7 +3271,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3295,7 +3295,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3319,7 +3319,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3343,7 +3343,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3357,7 +3357,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -3381,7 +3381,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3395,7 +3395,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3419,7 +3419,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -3443,7 +3443,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3467,7 +3467,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3491,7 +3491,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -3515,7 +3515,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3539,7 +3539,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3553,7 +3553,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3577,7 +3577,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3601,7 +3601,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3625,7 +3625,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3639,7 +3639,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3663,7 +3663,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3677,7 +3677,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3701,7 +3701,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -3725,7 +3725,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3749,7 +3749,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3773,7 +3773,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3797,7 +3797,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -3821,7 +3821,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3845,7 +3845,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3859,7 +3859,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3883,7 +3883,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3897,7 +3897,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3921,7 +3921,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -3935,7 +3935,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3959,7 +3959,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3973,7 +3973,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -3997,7 +3997,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4021,7 +4021,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4045,7 +4045,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -4059,7 +4059,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4083,7 +4083,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4097,7 +4097,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4121,7 +4121,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4135,7 +4135,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4159,7 +4159,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4173,7 +4173,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4197,7 +4197,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4211,7 +4211,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4235,7 +4235,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4249,7 +4249,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4273,7 +4273,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4287,7 +4287,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4311,7 +4311,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4325,7 +4325,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4349,7 +4349,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -4363,7 +4363,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -4387,7 +4387,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4401,7 +4401,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4425,7 +4425,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4449,7 +4449,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4462,19 +4462,19 @@
       "status": "completed",
       "declared_state": "suite-declared page or flow state",
       "state_reached": true,
-      "target_observability": "unknown",
+      "target_observability": "observed",
       "outcomes": [
         {
           "criterion": "3.2.3",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-29/3.2.3",
+          "verdict": "fail",
+          "findings": 2,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         },
@@ -4487,7 +4487,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4501,7 +4501,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4515,7 +4515,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4539,7 +4539,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4553,7 +4553,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4567,7 +4567,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4581,7 +4581,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4600,12 +4600,12 @@
           "criterion": "3.3.8",
           "native_rule_id": "AX-20/3.3.8",
           "verdict": "fail",
-          "findings": 1,
+          "findings": 2,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -4619,7 +4619,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4633,7 +4633,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4657,7 +4657,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4671,7 +4671,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4685,7 +4685,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4698,47 +4698,47 @@
       "status": "completed",
       "declared_state": "suite-declared page or flow state",
       "state_reached": true,
-      "target_observability": "unknown",
+      "target_observability": "observed",
       "outcomes": [
         {
           "criterion": "3.2.6",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-21/3.2.6",
+          "verdict": "fail",
+          "findings": 10,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         },
         {
           "criterion": "3.2.3",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-29/3.2.3",
+          "verdict": "fail",
+          "findings": 2,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         },
         {
           "criterion": "3.2.4",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-29/3.2.4",
+          "verdict": "fail",
+          "findings": 2,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         }
@@ -4761,7 +4761,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4775,7 +4775,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4789,7 +4789,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4813,7 +4813,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4827,7 +4827,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4841,7 +4841,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4865,7 +4865,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4879,7 +4879,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4893,7 +4893,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4912,12 +4912,12 @@
           "criterion": "2.1.1",
           "native_rule_id": "AX-10/2.1.1 | AX-10/2.1.1-operable",
           "verdict": "fail",
-          "findings": 2,
+          "findings": 4,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -4931,7 +4931,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4940,12 +4940,12 @@
           "criterion": "1.3.1",
           "native_rule_id": "AX-15/1.4.11-forced",
           "verdict": "fail",
-          "findings": 1,
+          "findings": 2,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -4969,7 +4969,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4983,7 +4983,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -4997,7 +4997,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5010,19 +5010,19 @@
       "status": "completed",
       "declared_state": "suite-declared page or flow state",
       "state_reached": true,
-      "target_observability": "unknown",
+      "target_observability": "observed",
       "outcomes": [
         {
           "criterion": "2.4.5",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-29/2.4.5",
+          "verdict": "fail",
+          "findings": 2,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         },
@@ -5035,7 +5035,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5059,7 +5059,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5073,7 +5073,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5097,7 +5097,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5111,7 +5111,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5125,7 +5125,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5149,7 +5149,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5163,7 +5163,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5177,7 +5177,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5201,7 +5201,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5215,7 +5215,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5229,7 +5229,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5243,7 +5243,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5267,7 +5267,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5281,7 +5281,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5295,7 +5295,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5309,7 +5309,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5333,7 +5333,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5347,7 +5347,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5361,7 +5361,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5385,7 +5385,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5399,7 +5399,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5413,7 +5413,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5426,19 +5426,19 @@
       "status": "completed",
       "declared_state": "suite-declared page or flow state",
       "state_reached": true,
-      "target_observability": "unknown",
+      "target_observability": "observed",
       "outcomes": [
         {
           "criterion": "2.1.2",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-08/2.1.2",
+          "verdict": "fail",
+          "findings": 1,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         }
@@ -5461,7 +5461,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5474,19 +5474,19 @@
       "status": "completed",
       "declared_state": "suite-declared page or flow state",
       "state_reached": true,
-      "target_observability": "unknown",
+      "target_observability": "observed",
       "outcomes": [
         {
           "criterion": "2.4.3",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-08/2.4.3-layer-entry",
+          "verdict": "fail",
+          "findings": 1,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         }
@@ -5509,7 +5509,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5533,7 +5533,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -5547,7 +5547,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5571,7 +5571,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5585,7 +5585,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5609,7 +5609,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5623,7 +5623,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -5647,7 +5647,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5661,7 +5661,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5685,7 +5685,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -5699,7 +5699,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5723,7 +5723,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5737,7 +5737,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5761,7 +5761,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -5785,7 +5785,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5809,7 +5809,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5823,7 +5823,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5847,7 +5847,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5861,7 +5861,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5885,7 +5885,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -5909,7 +5909,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5933,7 +5933,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5947,7 +5947,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5971,7 +5971,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -5985,7 +5985,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6009,7 +6009,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6023,7 +6023,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6047,7 +6047,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6061,7 +6061,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6085,7 +6085,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6109,7 +6109,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6133,7 +6133,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6157,7 +6157,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6181,7 +6181,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6205,7 +6205,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6229,7 +6229,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6243,7 +6243,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6267,7 +6267,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6281,7 +6281,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6305,7 +6305,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6329,7 +6329,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6353,7 +6353,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6377,7 +6377,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6390,19 +6390,19 @@
       "status": "completed",
       "declared_state": "suite-declared page or flow state",
       "state_reached": true,
-      "target_observability": "unknown",
+      "target_observability": "observed",
       "outcomes": [
         {
           "criterion": "3.2.2",
-          "native_rule_id": "no-mapped-native-rule",
-          "verdict": "cannot-tell",
-          "findings": 0,
+          "native_rule_id": "AX-09/3.2.2",
+          "verdict": "fail",
+          "findings": 1,
           "examined_count": null,
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
-              "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
+              "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
         }
@@ -6425,7 +6425,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6449,7 +6449,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6473,7 +6473,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6497,7 +6497,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6511,7 +6511,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6535,7 +6535,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6549,7 +6549,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6573,7 +6573,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6597,7 +6597,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6621,7 +6621,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6635,7 +6635,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6659,7 +6659,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6673,7 +6673,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6697,7 +6697,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6721,7 +6721,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6745,7 +6745,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6769,7 +6769,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6793,7 +6793,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6807,7 +6807,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6831,7 +6831,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6845,7 +6845,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6869,7 +6869,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6883,7 +6883,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6897,7 +6897,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6921,7 +6921,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6935,7 +6935,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6949,7 +6949,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -6973,7 +6973,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -6987,7 +6987,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7011,7 +7011,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7025,7 +7025,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7049,7 +7049,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "SHA-256 digest of the native per-case output used for this mapped finding."
             }
           ]
@@ -7073,7 +7073,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7097,7 +7097,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7121,7 +7121,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7135,7 +7135,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7159,7 +7159,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7173,7 +7173,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7197,7 +7197,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
@@ -7221,7 +7221,7 @@
           "evidence": [
             {
               "type": "digest",
-              "digest": "sha256:76b27a262875ad9c4e9aacb4fac00dd2e27ce646acdd05debee4c8d166d60505",
+              "digest": "sha256:1b85f5e28c6454fc5c56cd1747d0d0760ddbfae42f23c016505acf9b2c1261b5",
               "note": "No finding mapped to this declared criterion; cannot-tell is preserved instead of claiming pass."
             }
           ]
